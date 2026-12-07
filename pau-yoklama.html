@@ -2796,6 +2796,8 @@ if(document.readyState==='complete')setTimeout(go,300);else window.addEventListe
 </script>
 </head>
 <body>
+<div id="pk-splash"><b>PAÜ Tıp · Yoklama</b><div class="sk"></div><div class="sk" style="width:min(240px,55vw)"></div><div class="sk" style="width:min(280px,62vw)"></div></div>
+<style>#pk-splash{position:fixed;inset:0;z-index:2147483000;background:#f1f5f9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}#pk-splash b{font:800 1.25rem system-ui,Arial;color:#002d72}#pk-splash .sk{width:min(320px,70vw);height:14px;border-radius:7px;background:#e2e8f0}</style>
 
 <script id="pk-auth">
 /* pk-auth: Firebase Auth (REST) + veritabanı isteklerine otomatik ?auth= ekleme.
@@ -5119,7 +5121,7 @@ const FB_CFG={
 const PROFS_SEED={"aakinci@pau.edu.tr":{name:"AYKUT AKINCI",email:"aakinci@pau.edu.tr"},"aatigan@pau.edu.tr":{name:"AYHAN ATIGAN",email:"aatigan@pau.edu.tr"},"aaydemir@pau.edu.tr":{name:"AHMET NADİR AYDEMİR",email:"aaydemir@pau.edu.tr"},"aber@pau.edu.tr":{name:"AYŞEN BUKET ER URGANCI",email:"aber@pau.edu.tr"},"abuber@pau.edu.tr":{name:"AHMET BÜBER",email:"abuber@pau.edu.tr"},"acagdasy@pau.edu.tr":{name:"ALİ ÇAĞDAŞ YÖRÜKOĞLU",email:"acagdasy@pau.edu.tr"},"acaliskan@pau.edu.tr":{name:"AHMET ÇALIŞKAN",email:"acaliskan@pau.edu.tr"},"ademiray@pau.edu.tr":{name:"AYDIN DEMİRAY",email:"ademiray@pau.edu.tr"},"adiguzel@pau.edu.tr":{name:"ESAT ADIGÜZEL",email:"adiguzel@pau.edu.tr"},"aeraydin@pau.edu.tr":{name:"AYTEN ERAYDIN",email:"aeraydin@pau.edu.tr"},"aergin@pau.edu.tr":{name:"AHMET ERGİN",email:"aergin@pau.edu.tr"},"agakaslan@pau.edu.tr":{name:"ATİKE GÖKÇEN DEMİRAY",email:"agakaslan@pau.edu.tr"},"agultekin@pau.edu.tr":{name:"AZİZ GÜLTEKİN",email:"agultekin@pau.edu.tr"},"akaftan@pau.edu.tr":{name:"HAVANE ASUMAN KAFTAN TELLİOĞLU",email:"akaftan@pau.edu.tr"},"akenar@pau.edu.tr":{name:"AYŞE NUR İNCİ KENAR",email:"akenar@pau.edu.tr"},"akis@pau.edu.tr":{name:"ARGÜN KIŞ",email:"akis@pau.edu.tr"},"akoseler@pau.edu.tr":{name:"AYLİN KÖSELER",email:"akoseler@pau.edu.tr"},"akurtulus@pau.edu.tr":{name:"AYŞE KURTULUŞ DERELİ",email:"akurtulus@pau.edu.tr"},"akutluhan@pau.edu.tr":{name:"AHMET KUTLUHAN",email:"akutluhan@pau.edu.tr"},"alpakman@pau.edu.tr":{name:"ALP AKMAN",email:"alpakman@pau.edu.tr"},"amavunduk@pau.edu.tr":{name:"AVNİ MURAT AVUNDUK",email:"amavunduk@pau.edu.tr"},"amete@pau.edu.tr":{name:"ASLI METE YILDIZ",email:"amete@pau.edu.tr"},"ametin@pau.edu.tr":{name:"AHMET METİN",email:"ametin@pau.edu.tr"},"aoskay@pau.edu.tr":{name:"ALTEN OSKAY",email:"aoskay@pau.edu.tr"},"aozaydin@pau.edu.tr":{name:"ALEV ATIGAN",email:"aozaydin@pau.edu.tr"},"aozden@pau.edu.tr":{name:"AKIN ÖZDEN",email:"aozden@pau.edu.tr"},"atakany@pau.edu.tr":{name:"ATAKAN YILMAZ",email:"atakany@pau.edu.tr"},"auatilan@pau.edu.tr":{name:"AHMET UĞUR ATILAN",email:"auatilan@pau.edu.tr"},"ayaren@pau.edu.tr":{name:"ARZU YAREN",email:"ayaren@pau.edu.tr"},"ayilmaz@pau.edu.tr":{name:"AHMET YILMAZ",email:"ayilmaz@pau.edu.tr"},"aysegulcort@pau.edu.tr":{name:"AYŞEGÜL ÇÖRT",email:"aysegulcort@pau.edu.tr"},"baltalar@pau.edu.tr":{name:"AHMET BALTALARLI",email:"baltalar@pau.edu.tr"},"barisa@pau.edu.tr":{name:"BARIŞ ALBUZ",email:"barisa@pau.edu.tr"},"bayramo@pau.edu.tr":{name:"BAYRAM ÖZHAN",email:"bayramo@pau.edu.tr"},"bbasay@pau.edu.tr":{name:"BÜRGE KABUKÇU BAŞAY",email:"bbasay@pau.edu.tr"},"bdursun@pau.edu.tr":{name:"BELDA DURSUN",email:"bdursun@pau.edu.tr"},"berdur@pau.edu.tr":{name:"BÜLENT ERDUR",email:"berdur@pau.edu.tr"},"beyzasahin@pau.edu.tr":{name:"BEYZA ŞAHİN",email:"beyzasahin@pau.edu.tr"},"bkaleli@pau.edu.tr":{name:"MEHMET BABÜR KALELİ",email:"bkaleli@pau.edu.tr"},"bkoluman@pau.edu.tr":{name:"BAŞAK ÜNVER KOLUMAN",email:"bkoluman@pau.edu.tr"},"bozgurd@pau.edu.tr":{name:"BARIŞ ÖZGÜR DÖNMEZ",email:"bozgurd@pau.edu.tr"},"bsahinoglu@pau.edu.tr":{name:"BÜŞRA ŞAHİNOĞLU",email:"bsahinoglu@pau.edu.tr"},"btaskoylu@pau.edu.tr":{name:"BURCU YAPAR TAŞKÖYLÜ",email:"btaskoylu@pau.edu.tr"},"btopuz@pau.edu.tr":{name:"BÜLENT TOPUZ",email:"btopuz@pau.edu.tr"},"byagci@pau.edu.tr":{name:"AHMET BAKİ YAĞCI",email:"byagci@pau.edu.tr"},"byucens@pau.edu.tr":{name:"BENGÜ YÜCENS",email:"byucens@pau.edu.tr"},"byuzbasi@pau.edu.tr":{name:"BESTE KİPÇAK YÜZBAŞI",email:"byuzbasi@pau.edu.tr"},"cagri@pau.edu.tr":{name:"ÇAĞRI ERGİN",email:"cagri@pau.edu.tr"},"cerdem@pau.edu.tr":{name:"CEREN ERDEM",email:"cerdem@pau.edu.tr"},"certunc@pau.edu.tr":{name:"CANAN ERTUNÇ ARSLAN",email:"certunc@pau.edu.tr"},"cihank@pau.edu.tr":{name:"CİHAN KABUKÇU",email:"cihank@pau.edu.tr"},"cokara@pau.edu.tr":{name:"CÜNEYT ORHAN KARA",email:"cokara@pau.edu.tr"},"concel@pau.edu.tr":{name:"ÇAĞATAY HİLMİ ÖNCEL",email:"concel@pau.edu.tr"},"ctelciler@pau.edu.tr":{name:"COŞKUN TELCİLER",email:"ctelciler@pau.edu.tr"},"dakin@pau.edu.tr":{name:"DAVUT AKIN",email:"dakin@pau.edu.tr"},"ddkasim@pau.edu.tr":{name:"DEMET DÖNDÜ KASIM",email:"ddkasim@pau.edu.tr"},"ddursunoglu@pau.edu.tr":{name:"DURSUN DURSUNOĞLU",email:"ddursunoglu@pau.edu.tr"},"demirkan@pau.edu.tr":{name:"AHMET FAHİR DEMİRKAN",email:"demirkan@pau.edu.tr"},"deryakilic@pau.edu.tr":{name:"DERYA KILIÇ GÜLER",email:"deryakilic@pau.edu.tr"},"dherek@pau.edu.tr":{name:"DUYGU HEREK",email:"dherek@pau.edu.tr"},"dkaraer@pau.edu.tr":{name:"DERYA KARAER",email:"dkaraer@pau.edu.tr"},"dokur@pau.edu.tr":{name:"DİCLE ŞENER OKUR",email:"dokur@pau.edu.tr"},"dsayin@pau.edu.tr":{name:"DİLEK SAYIN",email:"dsayin@pau.edu.tr"},"ealatas@pau.edu.tr":{name:"SÜLEYMAN ERKAN ALATAŞ",email:"ealatas@pau.edu.tr"},"earpaci@pau.edu.tr":{name:"ENVER ARPACI",email:"earpaci@pau.edu.tr"},"eavci@pau.edu.tr":{name:"ESİN AVCI ÇİÇEK",email:"eavci@pau.edu.tr"},"ebrua@pau.edu.tr":{name:"EBRU ARIK YILMAZ",email:"ebrua@pau.edu.tr"},"ecomut@pau.edu.tr":{name:"ERDEM ÇOMUT",email:"ecomut@pau.edu.tr"},"edegirmenci@pau.edu.tr":{name:"EYLEM TEKE",email:"edegirmenci@pau.edu.tr"},"eegemen@pau.edu.tr":{name:"EMRAH EGEMEN",email:"eegemen@pau.edu.tr"},"eeturanli@pau.edu.tr":{name:"EŞE EDA TURANLI",email:"eeturanli@pau.edu.tr"},"egorkemg@pau.edu.tr":{name:"ERDAL GÖRKEM GAVCAR",email:"egorkemg@pau.edu.tr"},"ekaragur@pau.edu.tr":{name:"EGE RIZA KARAGÜR",email:"ekaragur@pau.edu.tr"},"ekilicarslan@pau.edu.tr":{name:"EMEL KILIÇARSLAN",email:"ekilicarslan@pau.edu.tr"},"ekoyuncu@pau.edu.tr":{name:"ECE KOYUNCU",email:"ekoyuncu@pau.edu.tr"},"ektoprak@pau.edu.tr":{name:"EMİNE KILIÇ TOPRAK",email:"ektoprak@pau.edu.tr"},"emreatmaca@pau.edu.tr":{name:"EMRE ATMACA",email:"emreatmaca@pau.edu.tr"},"eonder@pau.edu.tr":{name:"ELİF ÖNDER",email:"eonder@pau.edu.tr"},"erdemm@pau.edu.tr":{name:"ERDEM MENGİ",email:"erdemm@pau.edu.tr"},"ergunmete@pau.edu.tr":{name:"ERGUN METE",email:"ergunmete@pau.edu.tr"},"esagtas@pau.edu.tr":{name:"ERGİN SAĞTAŞ",email:"esagtas@pau.edu.tr"},"etomatir@pau.edu.tr":{name:"ERKAN TOMATIR",email:"etomatir@pau.edu.tr"},"eugurlu@pau.edu.tr":{name:"ERHAN UĞURLU",email:"eugurlu@pau.edu.tr"},"eyupa@pau.edu.tr":{name:"EYÜP ASLAN",email:"eyupa@pau.edu.tr"},"fardic@pau.edu.tr":{name:"FÜSUN ARDIÇ",email:"fardic@pau.edu.tr"},"fatih_yakar@pau.edu.tr":{name:"FATİH YAKAR",email:"fatih_yakar@pau.edu.tr"},"fbir@pau.edu.tr":{name:"FERDA BİR",email:"fbir@pau.edu.tr"},"fikris@pau.edu.tr":{name:"FİKRİ SELÇUK ŞİMŞEK",email:"fikris@pau.edu.tr"},"fkaya@pau.edu.tr":{name:"FATMA KAYA",email:"fkaya@pau.edu.tr"},"fnardic@pau.edu.tr":{name:"FAZIL NECDET ARDIÇ",email:"fnardic@pau.edu.tr"},"ftumkaya@pau.edu.tr":{name:"FUNDA TÜMKAYA",email:"ftumkaya@pau.edu.tr"},"fulutas@pau.edu.tr":{name:"FİRDEVS ULUTAŞ",email:"fulutas@pau.edu.tr"},"gabban@pau.edu.tr":{name:"GÜLÇİN METE",email:"gabban@pau.edu.tr"},"gacikgoz@pau.edu.tr":{name:"GİZEM SULTAN AÇIKGÖZ MERT",email:"gacikgoz@pau.edu.tr"},"gcagliyan@pau.edu.tr":{name:"GÜLSÜM AKGÜN ÇAĞLIYAN",email:"gcagliyan@pau.edu.tr"},"gcinar@pau.edu.tr":{name:"GÖKHAN ÇINAR",email:"gcinar@pau.edu.tr"},"gcontuk@pau.edu.tr":{name:"GAZİ CONTUK",email:"gcontuk@pau.edu.tr"},"ggokoz@pau.edu.tr":{name:"GAMZE GÖKÖZ DOĞU",email:"ggokoz@pau.edu.tr"},"ggundogdu@pau.edu.tr":{name:"GÜLŞAH GÜNDOĞDU",email:"ggundogdu@pau.edu.tr"},"ggungor@pau.edu.tr":{name:"GÜLAY GÜNGÖR",email:"ggungor@pau.edu.tr"},"gkiter@pau.edu.tr":{name:"GÖKSEL ALTINIŞIK ERGUR",email:"gkiter@pau.edu.tr"},"gonem@pau.edu.tr":{name:"GÖKHAN ÖNEM",email:"gonem@pau.edu.tr"},"gozturk@pau.edu.tr":{name:"GÖKHAN ÖZTÜRK",email:"gozturk@pau.edu.tr"},"gtopel@pau.edu.tr":{name:"GÖZDE TOPEL",email:"gtopel@pau.edu.tr"},"gulinf@pau.edu.tr":{name:"GÜLİN FINDIKOĞLU ERGİN",email:"gulinf@pau.edu.tr"},"gurbuzakcay@pau.edu.tr":{name:"GÜRBÜZ AKÇAY",email:"gurbuzakcay@pau.edu.tr"},"gvarma@pau.edu.tr":{name:"GÜLFİZAR SÖZERİ VARMA",email:"gvarma@pau.edu.tr"},"gyaylali@pau.edu.tr":{name:"GÜZİN FİDAN YAYLALI",email:"gyaylali@pau.edu.tr"},"hakca@pau.edu.tr":{name:"HAKAN AKÇA",email:"hakca@pau.edu.tr"},"halilyilmaz@pau.edu.tr":{name:"HALİL YILMAZ",email:"halilyilmaz@pau.edu.tr"},"halkan@pau.edu.tr":{name:"HAKAN ALKAN",email:"halkan@pau.edu.tr"},"hatalay@pau.edu.tr":{name:"HABİP ATALAY",email:"hatalay@pau.edu.tr"},"haybek@pau.edu.tr":{name:"HÜLYA AYBEK",email:"haybek@pau.edu.tr"},"hcinar@pau.edu.tr":{name:"HAMZA ÇINAR",email:"hcinar@pau.edu.tr"},"hcsorkun@pau.edu.tr":{name:"HÜLYA ÇETİN",email:"hcsorkun@pau.edu.tr"},"hicengiz@pau.edu.tr":{name:"Halil İbrahim CENGİZ",email:"hicengiz@pau.edu.tr"},"hkubraa@pau.edu.tr":{name:"HATİCE KÜBRA ATA ÖZTÜRK",email:"hkubraa@pau.edu.tr"},"hsaginc@pau.edu.tr":{name:"HALİL SAĞINÇ",email:"hsaginc@pau.edu.tr"},"hsaslan@pau.edu.tr":{name:"HALİL SERDAR ASLAN",email:"hsaslan@pau.edu.tr"},"hsenol@pau.edu.tr":{name:"HANDE ŞENOL",email:"hsenol@pau.edu.tr"},"hstekin@pau.edu.tr":{name:"HÜLYA SUNGURTEKİN",email:"hstekin@pau.edu.tr"},"htanriverdi@pau.edu.tr":{name:"HALİL TANRIVERDİ",email:"htanriverdi@pau.edu.tr"},"huseyinkaya@pau.edu.tr":{name:"HÜSEYİN KAYA",email:"huseyinkaya@pau.edu.tr"},"iacikbas@pau.edu.tr":{name:"İBRAHİM AÇIKBAŞ",email:"iacikbas@pau.edu.tr"},"iakbudak@pau.edu.tr":{name:"İSMAİL HAKKI AKBUDAK",email:"iakbudak@pau.edu.tr"},"ibaris@pau.edu.tr":{name:"CANSU BARIŞ MOĞUL",email:"ibaris@pau.edu.tr"},"icuneyit@pau.edu.tr":{name:"İBRAHİM CÜNEYİT",email:"icuneyit@pau.edu.tr"},"idogukilic@pau.edu.tr":{name:"İSMAİL DOĞU KILIÇ",email:"idogukilic@pau.edu.tr"},"idrisa@pau.edu.tr":{name:"İDRİS AYHAN",email:"idrisa@pau.edu.tr"},"igirisgen@pau.edu.tr":{name:"İLKNUR GİRİŞGEN",email:"igirisgen@pau.edu.tr"},"igokalan@pau.edu.tr":{name:"BAHRİYE İNCİ GÖKALAN KARA",email:"igokalan@pau.edu.tr"},"igoksin@pau.edu.tr":{name:"İBRAHİM GÖKŞİN",email:"igoksin@pau.edu.tr"},"ihaticea@pau.edu.tr":{name:"İLKNUR HATİCE AKBUDAK",email:"ihaticea@pau.edu.tr"},"ikaleli@pau.edu.tr":{name:"İLKNUR KALELİ",email:"ikaleli@pau.edu.tr"},"ikiraz@pau.edu.tr":{name:"İLKER KİRAZ",email:"ikiraz@pau.edu.tr"},"iozdel@pau.edu.tr":{name:"OSMAN İSMAİL ÖZDEL",email:"iozdel@pau.edu.tr"},"isemerci@pau.edu.tr":{name:"İPEK BÜBER",email:"isemerci@pau.edu.tr"},"itekin@pau.edu.tr":{name:"IŞIK TEKİN",email:"itekin@pau.edu.tr"},"itoprak@pau.edu.tr":{name:"İBRAHİM TOPRAK",email:"itoprak@pau.edu.tr"},"iturkcuer@pau.edu.tr":{name:"İBRAHİM TÜRKÇÜER",email:"iturkcuer@pau.edu.tr"},"ivfenkci@pau.edu.tr":{name:"İBRAHİM VEYSEL FENKCİ",email:"ivfenkci@pau.edu.tr"},"kacar@pau.edu.tr":{name:"KEMALETTİN ACAR",email:"kacar@pau.edu.tr"},"kalver@pau.edu.tr":{name:"KADİR HAN ALVER",email:"kalver@pau.edu.tr"},"kcoyan@pau.edu.tr":{name:"KENAN ÇOYAN",email:"kcoyan@pau.edu.tr"},"kkaraer@pau.edu.tr":{name:"KADRİ KARAER",email:"kkaraer@pau.edu.tr"},"kkaya@pau.edu.tr":{name:"KÜŞAT KAYA",email:"kkaya@pau.edu.tr"},"kkucuker@pau.edu.tr":{name:"KÜŞAT KÜÇÜKER",email:"kkucuker@pau.edu.tr"},"madali@pau.edu.tr":{name:"MEHMET KORAY ADALI",email:"madali@pau.edu.tr"},"mahaberal@pau.edu.tr":{name:"MİKTAT ARİF HABERAL",email:"mahaberal@pau.edu.tr"},"maktas@pau.edu.tr":{name:"MERVE AKTAŞ TERZİOĞLU",email:"maktas@pau.edu.tr"},"malpua@pau.edu.tr":{name:"MEHMET ALPUA",email:"malpua@pau.edu.tr"},"mbduran@pau.edu.tr":{name:"MESUT BERKAN DURAN",email:"mbduran@pau.edu.tr"},"mbor@pau.edu.tr":{name:"ZEKİYE MELEK KÜÇÜKATAY",email:"mbor@pau.edu.tr"},"mcayir@pau.edu.tr":{name:"MUSTAFA ÇAĞDAŞ ÇAYIR",email:"mcayir@pau.edu.tr"},"mceri@pau.edu.tr":{name:"MEVLÜT ÇERİ",email:"mceri@pau.edu.tr"},"mceyhanb@pau.edu.tr":{name:"MELİKE CEYHAN BALCI ŞENGÜL",email:"mceyhanb@pau.edu.tr"},"mdemir@pau.edu.tr":{name:"MELEK DEMİR",email:"mdemir@pau.edu.tr"},"mdkarakoc@pau.edu.tr":{name:"METİN DENİZ KARAKOÇ",email:"mdkarakoc@pau.edu.tr"},"mecoskun@pau.edu.tr":{name:"MEHMET ERDAL COŞKUN",email:"mecoskun@pau.edu.tr"},"mehmeto@pau.edu.tr":{name:"MEHMET BÜLENT ÖZDEMİR",email:"mehmeto@pau.edu.tr"},"mert@pau.edu.tr":{name:"MERT ÖZEN",email:"mert@pau.edu.tr"},"merves@pau.edu.tr":{name:"MERVE SARIKAYA",email:"merves@pau.edu.tr"},"mgakinci@pau.edu.tr":{name:"MELTEM GÜNEŞ AKINCI",email:"mgakinci@pau.edu.tr"},"mkilinc@pau.edu.tr":{name:"MEHMET KILINÇ",email:"mkilinc@pau.edu.tr"},"mkutlu@pau.edu.tr":{name:"MURAT KUTLU",email:"mkutlu@pau.edu.tr"},"moto@pau.edu.tr":{name:"MURAT OTO",email:"moto@pau.edu.tr"},"mozdemir@pau.edu.tr":{name:"ÖZMET MUHAMMET ALİ ÖZDEMİR",email:"mozdemir@pau.edu.tr"},"msengul@pau.edu.tr":{name:"MUSTAFA ŞENGÜL",email:"msengul@pau.edu.tr"},"mseyit@pau.edu.tr":{name:"MURAT SEYİT",email:"mseyit@pau.edu.tr"},"msunal@pau.edu.tr":{name:"MURAT SERKANT ÜNAL",email:"msunal@pau.edu.tr"},"muhammedd@pau.edu.tr":{name:"MUHAMMET FATİH DOĞAN",email:"muhammedd@pau.edu.tr"},"muhammetarslan@pau.edu.tr":{name:"MUHAMMET ARSLAN",email:"muhammetarslan@pau.edu.tr"},"muhammeto@pau.edu.tr":{name:"MUHAMMET BURAK ÖZKAN",email:"muhammeto@pau.edu.tr"},"munevvery@pau.edu.tr":{name:"MÜNEVVER YILMAZ",email:"munevvery@pau.edu.tr"},"mustafacelik@pau.edu.tr":{name:"MUSTAFA ÇELİK",email:"mustafacelik@pau.edu.tr"},"mustafayilmaz@pau.edu.tr":{name:"MUSTAFA YILMAZ",email:"mustafayilmaz@pau.edu.tr"},"myigit@pau.edu.tr":{name:"MURAT YİĞİT",email:"myigit@pau.edu.tr"},"myucens@pau.edu.tr":{name:"MEHMET YÜCENS",email:"myucens@pau.edu.tr"},"nakkaya@pau.edu.tr":{name:"NURAY AKKAYA",email:"nakkaya@pau.edu.tr"},"ncil@pau.edu.tr":{name:"NAZLI ÇİL",email:"ncil@pau.edu.tr"},"ncorduk@pau.edu.tr":{name:"NERGÜL ÇÖRDÜK",email:"ncorduk@pau.edu.tr"},"ndemirkan@pau.edu.tr":{name:"NEŞE DEMİRKAN",email:"ndemirkan@pau.edu.tr"},"ndursunoglu@pau.edu.tr":{name:"NEŞE DURSUNOĞLU",email:"ndursunoglu@pau.edu.tr"},"necmiyildiz@pau.edu.tr":{name:"NECMETTİN YILDIZ",email:"necmiyildiz@pau.edu.tr"},"nemre@pau.edu.tr":{name:"NİLÜFER EMRE",email:"nemre@pau.edu.tr"},"nergin@pau.edu.tr":{name:"NESRİN ERGİN",email:"nergin@pau.edu.tr"},"nevina@pau.edu.tr":{name:"NEVİN ALAYVAZ ASLAN",email:"nevina@pau.edu.tr"},"nguler@pau.edu.tr":{name:"NİL GÜLER",email:"nguler@pau.edu.tr"},"nilgune@pau.edu.tr":{name:"NİLGÜN OKTAR ERDOĞAN",email:"nilgune@pau.edu.tr"},"nkeskin@pau.edu.tr":{name:"NAZAN KESKİN",email:"nkeskin@pau.edu.tr"},"nmeydanacimis@pau.edu.tr":{name:"NURHAN MEYDAN",email:"nmeydanacimis@pau.edu.tr"},"nok@pau.edu.tr":{name:"NUSRET ÖK",email:"nok@pau.edu.tr"},"nsabir@pau.edu.tr":{name:"NURAN A. SABİR AKKOYUNLU",email:"nsabir@pau.edu.tr"},"nyalcin@pau.edu.tr":{name:"NAGİHAN YALÇIN",email:"nyalcin@pau.edu.tr"},"nyigit@pau.edu.tr":{name:"NİLÜFER YİĞİT",email:"nyigit@pau.edu.tr"},"obakay@pau.edu.tr":{name:"ÖZGE SEVİL KARSTARLI BAKAY",email:"obakay@pau.edu.tr"},"obasay@pau.edu.tr":{name:"ÖMER BAŞAY",email:"obasay@pau.edu.tr"},"obirsen@pau.edu.tr":{name:"ONUR BİRSEN",email:"obirsen@pau.edu.tr"},"ocetin@pau.edu.tr":{name:"GÖKHAN OZAN ÇETİN",email:"ocetin@pau.edu.tr"},"ociftci@pau.edu.tr":{name:"OSMAN ÇİFTÇİ",email:"ociftci@pau.edu.tr"},"oerkek@pau.edu.tr":{name:"ÖZGEN KILIÇ ERKEK",email:"oerkek@pau.edu.tr"},"oguler@pau.edu.tr":{name:"ÖMER TOLGA GÜLER",email:"oguler@pau.edu.tr"},"olcaygungor@pau.edu.tr":{name:"OLCAY GÜNGÖR",email:"olcaygungor@pau.edu.tr"},"oltuncay@pau.edu.tr":{name:"ÖMER LEVENT TUNCAY",email:"oltuncay@pau.edu.tr"},"ooztekin@pau.edu.tr":{name:"ÖZER ÖZTEKİN",email:"ooztekin@pau.edu.tr"},"oparca@pau.edu.tr":{name:"OSMAN PARÇA",email:"oparca@pau.edu.tr"},"osevinc@pau.edu.tr":{name:"ÖZGÜR SEVİNÇ",email:"osevinc@pau.edu.tr"},"otokgun@pau.edu.tr":{name:"ONUR TOKGÜN",email:"otokgun@pau.edu.tr"},"otopak@pau.edu.tr":{name:"OSMAN ZÜLKİF TOPAK",email:"otopak@pau.edu.tr"},"otopuz@pau.edu.tr":{name:"OYA TOPUZ",email:"otopuz@pau.edu.tr"},"ouzunlu@pau.edu.tr":{name:"OSMAN UZUNLU",email:"ouzunlu@pau.edu.tr"},"ozlemcan@pau.edu.tr":{name:"ÖZLEM KOŞAR CAN",email:"ozlemcan@pau.edu.tr"},"ozsahin@pau.edu.tr":{name:"AYSUN ÖZŞAHİN",email:"ozsahin@pau.edu.tr"},"pbbaltalarli@pau.edu.tr":{name:"PAPATYA BAHAR BALTALARLI",email:"pbbaltalarli@pau.edu.tr"},"pcakmak@pau.edu.tr":{name:"PINAR ÇAKMAK",email:"pcakmak@pau.edu.tr"},"rherbay@pau.edu.tr":{name:"RIZA HAKAN ERBAY",email:"rherbay@pau.edu.tr"},"rhozcan@pau.edu.tr":{name:"RAMAZAN HAKAN ÖZCAN",email:"rhozcan@pau.edu.tr"},"rkutlubay@pau.edu.tr":{name:"RECEP KUTLUBAY",email:"rkutlubay@pau.edu.tr"},"sahabettinc@pau.edu.tr":{name:"ŞAHABETTİN ÇETİN",email:"sahabettinc@pau.edu.tr"},"saltincik@pau.edu.tr":{name:"SELDA AYÇA ALTINCIK",email:"saltincik@pau.edu.tr"},"samety@pau.edu.tr":{name:"SAMET YILMAZ",email:"samety@pau.edu.tr"},"sbardak@pau.edu.tr":{name:"ŞEFİKA BARDAK",email:"sbardak@pau.edu.tr"},"sbir@pau.edu.tr":{name:"LEVENT SİNAN BİR",email:"sbir@pau.edu.tr"},"scivlan@pau.edu.tr":{name:"SERKAN CİVLAN",email:"scivlan@pau.edu.tr"},"seheri@pau.edu.tr":{name:"SEHER İLHAN",email:"seheri@pau.edu.tr"},"seldas@pau.edu.tr":{name:"SELDA ŞİMŞEK",email:"seldas@pau.edu.tr"},"selimt@pau.edu.tr":{name:"SELİM TÜMKAYA",email:"selimt@pau.edu.tr"},"seling@pau.edu.tr":{name:"SELİN YAKARIŞIK",email:"seling@pau.edu.tr"},"selmat@pau.edu.tr":{name:"SELMA TEKİN",email:"selmat@pau.edu.tr"},"sennilay@pau.edu.tr":{name:"NİLAY ŞEN",email:"sennilay@pau.edu.tr"},"sevday@pau.edu.tr":{name:"SEVDA YILMAZ",email:"sevday@pau.edu.tr"},"sevilz@pau.edu.tr":{name:"SEVİL ZENCİR",email:"sevilz@pau.edu.tr"},"sevinbaser@pau.edu.tr":{name:"SEVİN BAŞER ÖNCEL",email:"sevinbaser@pau.edu.tr"},"sfenkci@pau.edu.tr":{name:"SEMİN MELAHAT FENKCİ",email:"sfenkci@pau.edu.tr"},"sgok@pau.edu.tr":{name:"SONER GÖK",email:"sgok@pau.edu.tr"},"sgoksin@pau.edu.tr":{name:"ŞULE GÖKŞİN",email:"sgoksin@pau.edu.tr"},"shacioglu@pau.edu.tr":{name:"SİBEL HACIOĞLU",email:"shacioglu@pau.edu.tr"},"sibelyalcin@pau.edu.tr":{name:"SİBEL ÖNER YALÇIN",email:"sibelyalcin@pau.edu.tr"},"sinanc@pau.edu.tr":{name:"SİNAN ÇELEN",email:"sinanc@pau.edu.tr"},"soner@pau.edu.tr":{name:"SEDEF ZELİHA ÖNER",email:"soner@pau.edu.tr"},"sonur@pau.edu.tr":{name:"ŞULE ONUR",email:"sonur@pau.edu.tr"},"sozdamar@pau.edu.tr":{name:"SAİM ÖZDAMAR",email:"sozdamar@pau.edu.tr"},"spakyer@pau.edu.tr":{name:"ŞAHİKA PINAR AKYER",email:"spakyer@pau.edu.tr"},"ssecilo@pau.edu.tr":{name:"SUNA SEÇİL ÖZTÜRK DENİZ",email:"ssecilo@pau.edu.tr"},"sskutlu@pau.edu.tr":{name:"SELDA SAYIN KUTLU",email:"sskutlu@pau.edu.tr"},"stopsakal@pau.edu.tr":{name:"ŞENAY TOPSAKAL",email:"stopsakal@pau.edu.tr"},"sturkucar@pau.edu.tr":{name:"SERKAN TÜRKUÇAR",email:"sturkucar@pau.edu.tr"},"suleyman@pau.edu.tr":{name:"SÜLEYMAN DEMİR",email:"suleyman@pau.edu.tr"},"sun@pau.edu.tr":{name:"SITKI ÜN",email:"sun@pau.edu.tr"},"suzun@pau.edu.tr":{name:"SÜLEYMAN UTKU UZUN",email:"suzun@pau.edu.tr"},"takyol@pau.edu.tr":{name:"TUNAHAN AKYOL",email:"takyol@pau.edu.tr"},"tbecerir@pau.edu.tr":{name:"TÜLAY BECERİR",email:"tbecerir@pau.edu.tr"},"tdurak@pau.edu.tr":{name:"TANER DURAK",email:"tdurak@pau.edu.tr"},"tevran@pau.edu.tr":{name:"TURAN EVRAN",email:"tevran@pau.edu.tr"},"tkoca@pau.edu.tr":{name:"TUĞBA GÜRSOY KOCA",email:"tkoca@pau.edu.tr"},"tomatir@pau.edu.tr":{name:"AYŞE GAYE TOMATIR",email:"tomatir@pau.edu.tr"},"tsari@pau.edu.tr":{name:"TUĞBA SARI",email:"tsari@pau.edu.tr"},"tsengoz@pau.edu.tr":{name:"TARIK ŞENGÖZ",email:"tsengoz@pau.edu.tr"},"tturan@pau.edu.tr":{name:"TAHİR TURAN",email:"tturan@pau.edu.tr"},"ttuzun@pau.edu.tr":{name:"TÜRKAN TÜZÜN",email:"ttuzun@pau.edu.tr"},"tugurlu@pau.edu.tr":{name:"TUĞÇE TOKER UĞURLU",email:"tugurlu@pau.edu.tr"},"ualtug@pau.edu.tr":{name:"ÜMÜT ALTUĞ",email:"ualtug@pau.edu.tr"},"ucabus@pau.edu.tr":{name:"ÜMİT ÇABUŞ",email:"ucabus@pau.edu.tr"},"udere@pau.edu.tr":{name:"ÜMİT AKIN DERE",email:"udere@pau.edu.tr"},"uguryilmaz@pau.edu.tr":{name:"UĞUR YILMAZ",email:"uguryilmaz@pau.edu.tr"},"ukarasu@pau.edu.tr":{name:"UĞUR KARASU",email:"ukarasu@pau.edu.tr"},"ukutluana@pau.edu.tr":{name:"UFUK KUTLUANA",email:"ukutluana@pau.edu.tr"},"uozgen@pau.edu.tr":{name:"UTKU ÖZGEN",email:"uozgen@pau.edu.tr"},"usungurtekin@pau.edu.tr":{name:"UĞUR SUNGURTEKİN",email:"usungurtekin@pau.edu.tr"},"vcakmak@pau.edu.tr":{name:"VEFA ÇAKMAK",email:"vcakmak@pau.edu.tr"},"vcitisli@pau.edu.tr":{name:"VELİ ÇITIŞLI",email:"vcitisli@pau.edu.tr"},"vcobankara@pau.edu.tr":{name:"VELİ ÇOBANKARA",email:"vcobankara@pau.edu.tr"},"vkaydin@pau.edu.tr":{name:"VELİ KAAN AYDIN",email:"vkaydin@pau.edu.tr"},"vkucukatay@pau.edu.tr":{name:"VURAL KÜÇÜKATAY",email:"vkucukatay@pau.edu.tr"},"yadali@pau.edu.tr":{name:"YASEMİN ADALI",email:"yadali@pau.edu.tr"},"ydodurga@pau.edu.tr":{name:"YAVUZ DODURGA",email:"ydodurga@pau.edu.tr"},"yenli@pau.edu.tr":{name:"YAŞAR ENLİ",email:"yenli@pau.edu.tr"},"yetkiny@pau.edu.tr":{name:"YETKİN YILDIZ",email:"yetkiny@pau.edu.tr"},"ykarakaya@pau.edu.tr":{name:"YELİZ ARMAN KARAKAYA",email:"ykarakaya@pau.edu.tr"},"ykecelioglu@pau.edu.tr":{name:"YASİR KEÇELİOĞLU",email:"ykecelioglu@pau.edu.tr"},"yozlulerden@pau.edu.tr":{name:"YUSUF ÖZLÜLERDEN",email:"yozlulerden@pau.edu.tr"},"ytyaylali@pau.edu.tr":{name:"YALIN TOLGA YAYLALI",email:"ytyaylali@pau.edu.tr"},"zaybek@pau.edu.tr":{name:"ZAFER AYBEK",email:"zaybek@pau.edu.tr"},"zgdemircioglu@pau.edu.tr":{name:"ZEYNEP GÜL DEMİRCİOĞLU",email:"zgdemircioglu@pau.edu.tr"},"zmduman@pau.edu.tr":{name:"ZİHNİ MERT DUMAN",email:"zmduman@pau.edu.tr"}};
 
 /* ── GLOBALS ── */
-const APP_VERSION='v303';
+const APP_VERSION='v307';
 let db,curUser=null,isAdmin=false,isProfessor=false,isSorumlu=false;
 let curUserFaculty='tip'; // 'tip' | 'diger'
 let terms=[],curTerm=null,allSessions=[];
@@ -11441,7 +11443,12 @@ function _pkTaskWeek(donem,blokName,taskName){
         if(N(bl[bi].name)!==bn)continue;
         const ord=(window._tsTaskOrder&&window._tsTaskOrder[dk+'_'+bi])||bl[bi].tasks.map((_,i)=>i);
         const seq=ord.filter(i=>i<bl[bi].tasks.length);
-        for(let k=0;k<seq.length;k++){if(N(bl[bi].tasks[seq[k]].name)===tn)return k+1;}
+        const ex=((window._tsExtraTasksData||{})[dk]||{})[bi]||{};
+        const items=seq.map(i=>({n:bl[bi].tasks[i].name,key:bi+'_'+i}));
+        Object.keys(ex).sort((a,b)=>(ex[a].createdAt||0)-(ex[b].createdAt||0)).forEach(id=>items.push({n:ex[id].name||'',key:'ext_'+bi+'_'+id}));
+        const isS=r=>{const sc=((window._tsSecmeliData||{})[dk]||{})[r.key];return /se[çc]meli/i.test(r.n||'')||!!(sc&&sc.enabled)};
+        const all=items.filter(isS).concat(items.filter(r=>!isS(r)));
+        for(let k=0;k<all.length;k++){if(N(all[k].n)===tn)return k+1;}
       }
     }
   }catch(e){}
@@ -12944,7 +12951,7 @@ function renderHist(){
   }
   list.innerHTML=past.map(s=>{
     const cnt=s.attendance?Object.keys(s.attendance).length:0;
-    return`<li class="lrow" style="cursor:pointer" onclick="showRptDetail(${attrJ(s.code)})">
+    return`<li class="lrow ${typeof _pkSt==='function'?_pkSt(s):''}" style="cursor:pointer" onclick="showRptDetail(${attrJ(s.code)})">
       <div class="lname">
         <div class="n">${esc(s.name||'—')}${s.dept?`<span class="bdg binfo" style="font-size:.58rem;margin-left:6px;vertical-align:middle">${esc(s.dept)}</span>`:''}${s.emailSent?'<span class="bdg bacc" style="font-size:.58rem;margin-left:4px;vertical-align:middle">✉ Mail</span>':''}</div>
         <div class="m">${dayN(s.date)} ${fmtDate(s.date)} ${s.time||''} · ${esc(_dispProf(s))}</div>
@@ -18167,7 +18174,7 @@ window.addEventListener('beforeunload',function(e){
 const $=id=>document.getElementById(id);
 const safe=(n,f)=>{try{f()}catch(e){console.warn('pak:'+n,e)}};
 const LS={g(k,d){try{const v=localStorage.getItem(k);return v===null?d:v}catch{return d}},s(k,v){try{localStorage.setItem(k,v)}catch{}}};
-const PK_VER='v303';
+const PK_VER='v307';
 /* 1) giriş ekranı: boş daire yerine iki logo */
 safe('login-logos',()=>{
   const p=$('sess-login-prompt');if(!p)return;
@@ -28382,6 +28389,9 @@ window._pkElig=function(s,no){try{var gr=s.groupRoster;if(!gr||!Object.keys(gr).
   var out=ord.map(function(ti,pos){return {kind:'s',ti:ti,pos:pos,key:bi+'_'+ti,name:nameOf(bi,ti)}});
   var ex=((window._tsExtraTasksData||{})[DK]||{})[bi]||{};
   Object.keys(ex).sort(function(a,b2){return (ex[a].createdAt||0)-(ex[b2].createdAt||0)}).forEach(function(id){out.push({kind:'x',id:id,key:'ext_'+bi+'_'+id,name:ex[id].name||'',pos:out.length})});
+  /* Seçmeli satırlar her zaman en üstte */
+  var isS=function(r){var sc=secOf(r.key);return /se[çc]meli/i.test(r.name||'')||!!(sc&&sc.enabled)};
+  out=out.filter(isS).concat(out.filter(function(r){return !isS(r)}));
   return out;
  }
  function chips(key){return sorU(key).map(function(u){return '<span class="ch">'+E(pname(u))+'<b data-act="hrm" data-k="'+E(key)+'" data-u="'+E(u)+'" title="Çıkar">✕</b></span>'}).join('')}
@@ -28877,16 +28887,16 @@ html[data-theme="dark"] .pk115-box .r.o{color:#fcd34d}
 <style id="pk-pack118-css">
 #pk118-m{position:fixed;inset:0;z-index:100003;background:rgba(0,20,60,.55);display:none;align-items:center;justify-content:center;padding:12px}
 #pk118-m.on{display:flex}
-#pk118-m .bx{background:var(--bg-card,#fff);color:var(--fg);border-radius:16px;width:100%;max-width:640px;max-height:88vh;display:flex;flex-direction:column;border:1px solid var(--border);overflow:hidden}
-#pk118-m .hd{padding:14px 16px;border-bottom:1px solid var(--border);display:flex;gap:10px;align-items:center}#pk118-m .hd b{flex:1;font-size:1.05rem}
-#pk118-m .bd{padding:10px 14px;overflow:auto;display:grid;gap:10px}
-#pk118-m .it{border:1.5px solid var(--border);border-radius:12px;padding:10px 12px;display:grid;gap:4px}
-#pk118-m .it .n{font-weight:800;font-size:.95rem}
-#pk118-m .it .m{font-size:.78rem;color:var(--fg2)}
-#pk118-m .it .a{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
-#pk118-m .it button{padding:9px 16px;border-radius:10px;border:0;font:inherit;font-weight:700;cursor:pointer}
-#pk118-m .cl{background:#dc2626;color:#fff}#pk118-m .cn{background:var(--bg3);color:var(--fg)}
-#pk118-m .em{text-align:center;padding:26px 10px;color:var(--fg2);font-weight:700}
+#pk118-m .p118bx{background:var(--bg-card,#fff);color:var(--fg);border-radius:16px;width:100%;max-width:640px;max-height:88vh;display:flex;flex-direction:column;border:1px solid var(--border);overflow:hidden}
+#pk118-m .p118hd{padding:14px 16px;border-bottom:1px solid var(--border);display:flex;gap:10px;align-items:center}#pk118-m .p118hd b{flex:1;font-size:1.05rem}
+#pk118-m .p118bd{padding:10px 14px;overflow:auto;display:grid;gap:10px}
+#pk118-m .p118it{border:1.5px solid var(--border);border-radius:12px;padding:10px 12px;display:grid;gap:4px}
+#pk118-m .p118it .p118n{font-weight:800;font-size:.95rem}
+#pk118-m .p118it .p118m{font-size:.78rem;color:var(--fg2)}
+#pk118-m .p118it .p118a{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+#pk118-m .p118it button{padding:9px 16px;border-radius:10px;border:0;font:inherit;font-weight:700;cursor:pointer}
+#pk118-m .p118cl{background:#dc2626;color:#fff}#pk118-m .p118cn{background:var(--bg3);color:var(--fg)}
+#pk118-m .p118em{text-align:center;padding:26px 10px;color:var(--fg2);font-weight:700}
 </style>
 <script id="pk-pack118">
 (function(){
@@ -28899,23 +28909,23 @@ html[data-theme="dark"] .pk115-box .r.o{color:#fcd34d}
  }
  async function load(){
   var m=modal();
-  m.innerHTML='<div class="bx"><div class="hd"><b>🟢 Açık oturumlar</b><button type="button" class="cn" style="padding:7px 14px;border:0;border-radius:10px;font:inherit;font-weight:700;cursor:pointer;background:var(--bg3);color:var(--fg)" onclick="pk118Open()">↻ Yenile</button><button type="button" style="padding:7px 14px;border:0;border-radius:10px;font:inherit;font-weight:700;cursor:pointer;background:var(--bg3);color:var(--fg)" onclick="document.getElementById(\'pk118-m\').classList.remove(\'on\')">✕</button></div><div class="bd" id="pk118-bd"><div class="em">Yükleniyor…</div></div></div>';
+  m.innerHTML='<div class="p118bx"><div class="p118hd"><b>🟢 Açık oturumlar</b><button type="button" class="p118cn" style="padding:7px 14px;border:0;border-radius:10px;font:inherit;font-weight:700;cursor:pointer;background:var(--bg3);color:var(--fg)" onclick="pk118Open()">↻ Yenile</button><button type="button" style="padding:7px 14px;border:0;border-radius:10px;font:inherit;font-weight:700;cursor:pointer;background:#e5e7eb;color:#111827;font-size:1rem;min-width:44px" onclick="document.getElementById(\'pk118-m\').classList.remove(\'on\')" aria-label="Kapat">✕</button></div><div class="p118bd" id="pk118-bd"><div class="p118em">Yükleniyor…</div></div></div>';
   m.classList.add('on');
   var bd=$('pk118-bd');
   try{
    var all=await fbGet('/sessions')||{};
    var L=Object.keys(all).map(function(k){var s=all[k];if(s&&!s.code)s.code=k;return s}).filter(function(s){return s&&s.active===true&&mine(s)}).sort(function(a,b){return (b.createdAt||0)-(a.createdAt||0)});
-   if(!L.length){bd.innerHTML='<div class="em">✅ Açık oturum yok</div>';return}
+   if(!L.length){bd.innerHTML='<div class="p118em">✅ Açık oturum yok</div>';return}
    bd.innerHTML=L.map(function(s){
     var att=Object.values(s.attendance||{}).filter(function(a){return a&&!a.absent&&!a.groupStart}).length;
     var since=s.createdAt?Math.max(0,Math.round((Date.now()-s.createdAt)/60000)):0;
     var old=since>180;
-    return '<div class="it" data-c="'+E(s.code)+'"><div class="n">'+E(s.name||s.courseName||s.code)+'</div>'
-     +'<div class="m">👨‍🏫 '+E(s.profName||s.profEmail||'—')+' · 🔑 '+E(s.code)+'</div>'
-     +'<div class="m">✅ '+att+' katıldı · ⏱ '+(since>=60?Math.floor(since/60)+' sa '+(since%60)+' dk':since+' dk')+' önce açıldı'+(old?' · <b style="color:#dc2626">uzun süredir açık</b>':'')+'</div>'
-     +'<div class="a"><button type="button" class="cl" onclick="pk118Close(this,\''+E(s.code)+'\')">🛑 Kapat</button></div></div>';
+    return '<div class="p118it" data-c="'+E(s.code)+'"><div class="p118n">'+E(s.name||s.courseName||s.code)+'</div>'
+     +'<div class="p118m">👨‍🏫 '+E(s.profName||s.profEmail||'—')+' · 🔑 '+E(s.code)+'</div>'
+     +'<div class="p118m">✅ '+att+' katıldı · ⏱ '+(since>=60?Math.floor(since/60)+' sa '+(since%60)+' dk':since+' dk')+' önce açıldı'+(old?' · <b style="color:#dc2626">uzun süredir açık</b>':'')+'</div>'
+     +'<div class="p118a"><button type="button" class="p118cl" onclick="pk118Close(this,\''+E(s.code)+'\')">🛑 Kapat</button></div></div>';
    }).join('');
-  }catch(e){bd.innerHTML='<div class="em">Liste alınamadı: '+E(e&&e.message||e)+'</div>'}
+  }catch(e){bd.innerHTML='<div class="p118em">Liste alınamadı: '+E(e&&e.message||e)+'</div>'}
  }
  window.pk118Open=load;
  window.pk118Close=function(btn,code){
@@ -28924,7 +28934,7 @@ html[data-theme="dark"] .pk115-box .r.o{color:#fcd34d}
   fetch(FB_CFG.databaseURL+'/sessions/'+code+'.json',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({active:false,closedAt:Date.now(),closedBy:'remote_'+((curUser&&curUser.email)||'')})})
   .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);try{_auditLog(code,'session_closed',{reason:'remote'})}catch(e){}
    try{activeSessions=activeSessions.filter(function(x){return x.code!==code})}catch(e){}
-   var it=btn.closest('.it');if(it)it.innerHTML='<div class="n">✅ Kapatıldı</div><div class="m">Yoklama "Onay bekleyen" listesine düştü. Onaylayıp mail göndermeyi unutmayın.</div>';
+   var it=btn.closest('.p118it');if(it)it.innerHTML='<div class="p118n">✅ Kapatıldı</div><div class="p118m">Yoklama "Onay bekleyen" listesine düştü. Onaylayıp mail göndermeyi unutmayın.</div>';
    try{showToast('🛑','Oturum kapatıldı',code,'ok',3500)}catch(e){}
   }).catch(function(e){btn.disabled=false;btn.dataset.sure='';btn.textContent='🛑 Kapat';try{showToast('❌','Kapatılamadı',String(e&&e.message||e),'err',4000)}catch(x){}});
  };
@@ -28941,6 +28951,190 @@ html[data-theme="dark"] .pk115-box .r.o{color:#fcd34d}
    b.insertBefore(x,b.firstChild);
   }catch(e){}
  },1500);
+})();
+</script>
+<style id="pk-pack119-css">
+/* 1) Büyük yazı ve düğmeler */
+#view-session input:not([type=checkbox]):not([type=radio]),#view-session select{min-height:46px;font-size:1rem}
+#view-session .form-row label{font-size:.92rem;font-weight:700}
+#crbtn{min-height:54px;font-size:1.15rem;font-weight:800;border-radius:12px}
+#pk81-bar .btn,#pk118-top .btn{min-height:42px;font-size:.88rem}
+#view-student input:not([type=checkbox]):not([type=radio]){min-height:50px;font-size:16px}
+#view-student .btn.bp,#view-student .bfull{min-height:54px;font-size:1.1rem;font-weight:800}
+#rv-confirm-btn{min-height:50px;font-size:1rem!important;padding:12px 24px!important}
+#rv-mail-btn{min-height:44px}
+/* 3) Telefon uyumu */
+@media(max-width:700px){
+ #rv-confirm-btn{order:-1;flex:1 1 100%}
+ #rv-confirm-btn,#rv-mail-btn,#rv-den-wrap{flex:1 1 45%;justify-content:center;text-align:center}
+ #rv-confirm-btn{flex-basis:100%}
+ #pk68-rej .r{flex-direction:column;align-items:stretch}
+ #pk68-rej .r .btn{min-height:44px;width:100%}
+ #pk118-m .p118bx{max-height:94vh}
+ #pk118-m .p118it button{width:100%}
+ #pk119-tiles{flex-direction:column}
+ #pk119-tiles .t{flex:none!important}
+}
+/* 4) Ana işlem düğmeleri */
+#pk119-tiles{display:flex;gap:10px;margin:0 0 14px;flex-wrap:wrap}
+#pk119-tiles .t{flex:1 1 140px;min-height:92px;border:0;border-radius:16px;color:#fff;font:inherit;font-weight:800;font-size:1.02rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:12px;box-shadow:0 3px 10px rgba(0,30,80,.18)}
+#pk119-tiles .t i{font-style:normal;font-size:1.5rem}
+#pk119-tiles .t small{font-weight:600;opacity:.92;font-size:.78rem}
+#pk119-tiles .a{background:#0072ce}#pk119-tiles .b{background:#15803d}#pk119-tiles .c{background:#b45309}
+#pk119-sum{font-size:.78rem;color:var(--fg2);margin:2px 0 6px 2px;font-weight:600}
+/* 5) Durum renkleri */
+.lrow.pk-st-open{border-left:5px solid #15803d;padding-left:8px}
+.lrow.pk-st-den{border-left:5px solid #b45309;padding-left:8px;background:color-mix(in srgb,#f59e0b 9%,transparent)}
+.lrow.pk-st-pend{border-left:5px solid #dc2626;padding-left:8px;background:color-mix(in srgb,#dc2626 6%,transparent)}
+.lrow.pk-st-ok{border-left:5px solid color-mix(in srgb,#15803d 55%,transparent);padding-left:8px}
+.act-card-v2{border:2px solid #15803d!important}
+.pk-stb{display:inline-block;font-size:.64rem;font-weight:800;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:middle;color:#fff}
+.pk-stb.open{background:#15803d}.pk-stb.den{background:#b45309}.pk-stb.pend{background:#dc2626}
+/* 6) Açılış iskeleti */
+#pk-splash{position:fixed;inset:0;z-index:2147483000;background:var(--bg,#f1f5f9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .25s}
+#pk-splash.off{opacity:0;pointer-events:none}
+#pk-splash b{font-size:1.25rem;color:#002d72}
+#pk-splash .sk{width:min(320px,70vw);height:14px;border-radius:7px;background:linear-gradient(90deg,#e2e8f0,#f8fafc,#e2e8f0);background-size:200% 100%;animation:pk119s 1.1s linear infinite}
+@keyframes pk119s{to{background-position:-200% 0}}
+</style>
+<script id="pk-pack119">
+(function(){
+ 'use strict';
+ var $=function(i){return document.getElementById(i)};
+ /* 5) durum sınıfı: Geçmiş listesi için */
+ window._pkSt=function(s){
+  try{
+   if(!s)return '';
+   if(s.active)return 'pk-st-open';
+   if(s.deneme)return 'pk-st-den';
+   if(!s.confirmed)return 'pk-st-pend';
+   return 'pk-st-ok';
+  }catch(e){return ''}
+ };
+ /* 2) Sade başlatma: amfi + tarih/saat gelişmişe taşınır */
+ function simplify(){
+  try{
+   var adv=$('adv-section');if(!adv||adv.getAttribute('data-pk119'))return;
+   var cls=$('new-classroom'),dt=$('new-date');if(!cls||!dt)return;
+   var r1=cls.closest('.form-row'),r2=dt.closest('.form-grid');
+   if(!r1||!r2)return;
+   var box=document.createElement('div');box.id='pk119-moved';
+   adv.insertBefore(box,adv.firstChild);
+   [r1,r2].forEach(function(e){box.appendChild(e)});
+   adv.setAttribute('data-pk119','1');
+   var btn=$('adv-toggle');
+   if(btn&&!$('pk119-sum')){var s=document.createElement('div');s.id='pk119-sum';btn.parentNode.insertBefore(s,btn.nextSibling)}
+  }catch(e){}
+ }
+ function summary(){
+  try{
+   var s=$('pk119-sum');if(!s)return;
+   var c=$('new-classroom'),d=$('new-date'),t=$('new-time');
+   var am=c&&c.value&&c.options[c.selectedIndex]?c.options[c.selectedIndex].text:'Amfi seçilmedi';
+   var dd=d&&d.value?d.value.split('-').reverse().join('.'):'';
+   s.textContent='📍 '+am+(dd?' · 📅 '+dd:'')+(t&&t.value?' · 🕐 '+t.value:'');
+  }catch(e){}
+ }
+ /* 4) Ana işlem düğmeleri */
+ function mine(s){try{if(isAdmin)return true;var me=curUser||{};return s.profUid===me.uid||s.createdByUid===me.uid||(s.profEmail&&s.profEmail===me.email)}catch(e){return false}}
+ function counts(){
+  var o=0,p=0;
+  try{(allSessions||[]).forEach(function(s){
+   if(!s||!mine(s))return;
+   if(s.active===true)o++;
+   else if(s.active===false&&!s.confirmed&&!s.deneme){
+    var n=Object.values(s.attendance||{}).filter(function(a){return a&&!a.absent&&!a.groupStart}).length;if(n)p++;
+   }
+  })}catch(e){}
+  return [o,p];
+ }
+ function tiles(){
+  try{
+   var v=$('view-session');if(!v||typeof curUser==='undefined'||!curUser)return;
+   var old=$('pk118-top');if(old)old.remove();
+   var t=$('pk119-tiles');
+   if(!t){
+    t=document.createElement('div');t.id='pk119-tiles';
+    t.innerHTML='<button type="button" class="t a" id="pk119-a"><i>▶</i>Yoklama Başlat</button>'
+     +'<button type="button" class="t b" id="pk119-b"><i>🟢</i>Açık Oturumlar<small id="pk119-bn"></small></button>'
+     +'<button type="button" class="t c" id="pk119-c"><i>⏳</i>Onay Bekleyen<small id="pk119-cn"></small></button>';
+    v.insertBefore(t,v.firstChild);
+    $('pk119-a').onclick=function(){var e=$('new-course')||$('crbtn');if(e)e.scrollIntoView({behavior:'smooth',block:'center'})};
+    $('pk119-b').onclick=function(){if(window.pk118Open)window.pk118Open()};
+    $('pk119-c').onclick=function(){try{nav('myatt')}catch(e){}};
+   }
+   var c=counts();
+   $('pk119-bn').textContent=c[0]?c[0]+' açık':'açık oturum yok';
+   $('pk119-cn').textContent=c[1]?c[1]+' yoklama':'bekleyen yok';
+  }catch(e){}
+ }
+ setInterval(function(){simplify();summary();tiles()},1500);
+ /* 5) Aktif oturum kartına rozet yok; geçmişte sınıflar yukarıdaki _pkSt ile */
+ /* 6) Açılış iskeleti kaldır */
+ function off(){var s=$('pk-splash');if(s){s.classList.add('off');setTimeout(function(){if(s.parentNode)s.remove()},400)}}
+ if(document.readyState==='complete')setTimeout(off,150);else window.addEventListener('load',function(){setTimeout(off,250)});
+ setTimeout(off,3500);
+})();
+</script>
+<script id="pk-pack120">
+(function(){
+ 'use strict';
+ var $=function(i){return document.getElementById(i)};
+ var OPT={
+  'cerrahi':['Fizyoloji - Beyin Sinir Cer.','Nükleer Tıp - Göğüs Hastalıkları-2'],
+  'dahiliye':['Göğüs Hastalıkları-1 - Olgularla Enfeksiyon','Biyokimya - Yoğun Bakım'],
+  'kadin':['Anatomi - Gebelik Fizyolojisi','Genetik Nadir Hastalıklar']
+ };
+ var N=function(x){return String(x||'').toLocaleLowerCase('tr').replace(/[^a-z0-9ğüşıöç]+/g,' ').trim()};
+ function blockKey(name){var n=N(name);if(n.indexOf('cerrahi')===0)return 'cerrahi';if(n.indexOf('dahiliye')===0)return 'dahiliye';if(n.indexOf('kad')===0&&n.indexOf('do')>0)return 'kadin';return ''}
+ function cur(){
+  var d=document.querySelector('#pk112 .dn .bt.on[data-d]'),b=document.querySelector('#pk112 .dn .bt.on[data-b]');
+  if(!d||!b)return null;
+  return {dk:d.getAttribute('data-d'),bi:+b.getAttribute('data-b'),bn:b.textContent.replace(/^\S+\s/,'')};
+ }
+ function toast(i,t,m,k){try{showToast(i,t,m||'',k||'ok',4500)}catch(e){}}
+ async function run(btn){
+  var c=cur();if(!c)return;var bk=blockKey(c.bn);if(!bk)return;
+  btn.disabled=true;btn.textContent='Ekleniyor…';
+  try{
+   var dk=c.dk,bi=c.bi,bl=(DONEM_DATA[dk]||[])[bi];
+   var key=null;
+   (bl.tasks||[]).forEach(function(t,i){if(!key&&/se[çc]meli/i.test(t.name||''))key=bi+'_'+i});
+   window._tsExtraTasksData=window._tsExtraTasksData||{};
+   var ex=((window._tsExtraTasksData[dk]=window._tsExtraTasksData[dk]||{})[bi]=window._tsExtraTasksData[dk][bi]||{});
+   if(!key){Object.keys(ex).forEach(function(id){if(!key&&/se[çc]meli/i.test(ex[id].name||''))key='ext_'+bi+'_'+id})}
+   if(!key){
+    var id='t'+Date.now(),td={name:'Seçmeli Task',createdAt:Date.now()};
+    ex[id]=td;await fbPut('/donem-task-extra/'+dk+'/'+bi+'/'+id,td);key='ext_'+bi+'_'+id;
+   }
+   window._tsSecmeliData=window._tsSecmeliData||{};window._tsSecmeliData[dk]=window._tsSecmeliData[dk]||{};
+   var curv=window._tsSecmeliData[dk][key]||{enabled:true,secenekler:[]};
+   var have=(curv.secenekler||[]).map(function(s){return N(s.name)});
+   var add=OPT[bk].filter(function(n){return have.indexOf(N(n))<0});
+   var sec=(curv.secenekler||[]).concat(add.map(function(n,i){return {id:'s'+(Date.now()+i),name:n}}));
+   var nv=Object.assign({},curv,{enabled:true,secenekler:sec});
+   window._tsSecmeliData[dk][key]=nv;
+   await fbPut('/donem-task-secmeli/'+dk+'/'+key,nv);
+   toast('✅','Seçmeli dersler eklendi',add.length?add.length+' seçenek eklendi.':'Hepsi zaten ekliydi.');
+   var tb=document.querySelector('#pk112 .dn .bt[data-b="'+bi+'"]');if(tb)tb.click();
+  }catch(e){toast('❌','Eklenemedi',String(e&&e.message||e),'err')}
+  finally{btn.disabled=false;btn.dataset.sure='';btn.textContent='📥 Seçmeli derslerini ekle'}
+ }
+ setInterval(function(){
+  try{
+   var root=$('pk112');if(!root)return;
+   var c=cur();var bk=c?blockKey(c.bn):'';
+   var old=$('pk120-bar');
+   if(!bk){if(old)old.remove();return}
+   if(old&&old.getAttribute('data-k')===c.dk+'_'+c.bi)return;
+   if(old)old.remove();
+   var d=document.createElement('div');d.id='pk120-bar';d.setAttribute('data-k',c.dk+'_'+c.bi);
+   d.style.cssText='margin:10px 0;padding:10px 12px;border:1.5px dashed #0072ce;border-radius:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap';
+   d.innerHTML='<button type="button" class="bt p" id="pk120-b" style="min-height:42px">📥 Seçmeli derslerini ekle</button><small style="flex:1;min-width:200px">'+OPT[bk].map(function(x){return '• '+x}).join('<br>')+'<br>Bu dersler tek hafta içindedir; Seçmeli Task\'a seçenek olarak eklenir.</small>';
+   var tw=root.querySelector('.tw');(tw||root).parentNode.insertBefore(d,tw||root);
+   $('pk120-b').onclick=function(){var b=this;if(b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='Veritabanına yazılacak. Emin misiniz? Tekrar basın';setTimeout(function(){if(b.isConnected&&!b.disabled){b.dataset.sure='';b.textContent='📥 Seçmeli derslerini ekle'}},6000);return}run(b)};
+  }catch(e){}
+ },1200);
 })();
 </script>
 </body>
