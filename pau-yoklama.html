@@ -3828,6 +3828,10 @@ html.pk-fs-lg{font-size:112%}html.pk-fs-xl{font-size:124%}
           <input type="checkbox" id="new-idreq" style="width:auto">
           <label for="new-idreq" style="margin:0;cursor:pointer">🪪 Kimlik doğrulama gerektir</label>
         </div>
+        <div class="form-row" id="new-ring-row" style="display:flex;align-items:center;gap:10px">
+          <input type="checkbox" id="new-ringreq" style="width:auto">
+          <label for="new-ringreq" style="margin:0;cursor:pointer">🕐 Halka kodu kullan <span style="font-size:.68rem;color:var(--fg3)">(isteğe bağlı · projeksiyonda halka çıkar, öğrenci yanan numaraya dokunur · her 10 sn. değişir)</span></label>
+        </div>
         <div class="form-row" style="display:flex;align-items:center;gap:10px">
           <input type="checkbox" id="new-loc" style="width:auto" onchange="_onLocToggle()">
           <label for="new-loc" style="margin:0;cursor:pointer">📍 Sınıf konumunu bu cihazdan kaydet <span style="font-size:.68rem;color:var(--fg3)">(amfi seçilmediyse)</span></label>
@@ -4251,10 +4255,10 @@ html.pk-fs-lg{font-size:112%}html.pk-fs-xl{font-size:124%}
       <label>🧪 Ders Türü</label>
       <select id="nc-tur">
         <option value="">— Seçin —</option>
-        <option value="Teorik">Teorik (sunum, seminer)</option>
-        <option value="Pratik">Pratik (poliklinik, ameliyathane, klinik beceri)</option>
+        <option value="Teorik">Sunum (teorik, seminer)</option>
+        <option value="Pratik">Uygulama (poliklinik, ameliyathane, klinik beceri)</option>
       </select>
-      <div style="font-size:.7rem;color:var(--fg3);margin-top:4px">Devam oranı Teorik ve Pratik için ayrı hesaplanır.</div>
+      <div style="font-size:.7rem;color:var(--fg3);margin-top:4px">Devam oranı Sunum ve Pratik için ayrı hesaplanır.</div>
     </div>
     <!-- Öğretim Üyesi -->
     <div class="form-row">
@@ -5112,7 +5116,7 @@ const FB_CFG={
 const PROFS_SEED={"aakinci@pau.edu.tr":{name:"AYKUT AKINCI",email:"aakinci@pau.edu.tr"},"aatigan@pau.edu.tr":{name:"AYHAN ATIGAN",email:"aatigan@pau.edu.tr"},"aaydemir@pau.edu.tr":{name:"AHMET NADİR AYDEMİR",email:"aaydemir@pau.edu.tr"},"aber@pau.edu.tr":{name:"AYŞEN BUKET ER URGANCI",email:"aber@pau.edu.tr"},"abuber@pau.edu.tr":{name:"AHMET BÜBER",email:"abuber@pau.edu.tr"},"acagdasy@pau.edu.tr":{name:"ALİ ÇAĞDAŞ YÖRÜKOĞLU",email:"acagdasy@pau.edu.tr"},"acaliskan@pau.edu.tr":{name:"AHMET ÇALIŞKAN",email:"acaliskan@pau.edu.tr"},"ademiray@pau.edu.tr":{name:"AYDIN DEMİRAY",email:"ademiray@pau.edu.tr"},"adiguzel@pau.edu.tr":{name:"ESAT ADIGÜZEL",email:"adiguzel@pau.edu.tr"},"aeraydin@pau.edu.tr":{name:"AYTEN ERAYDIN",email:"aeraydin@pau.edu.tr"},"aergin@pau.edu.tr":{name:"AHMET ERGİN",email:"aergin@pau.edu.tr"},"agakaslan@pau.edu.tr":{name:"ATİKE GÖKÇEN DEMİRAY",email:"agakaslan@pau.edu.tr"},"agultekin@pau.edu.tr":{name:"AZİZ GÜLTEKİN",email:"agultekin@pau.edu.tr"},"akaftan@pau.edu.tr":{name:"HAVANE ASUMAN KAFTAN TELLİOĞLU",email:"akaftan@pau.edu.tr"},"akenar@pau.edu.tr":{name:"AYŞE NUR İNCİ KENAR",email:"akenar@pau.edu.tr"},"akis@pau.edu.tr":{name:"ARGÜN KIŞ",email:"akis@pau.edu.tr"},"akoseler@pau.edu.tr":{name:"AYLİN KÖSELER",email:"akoseler@pau.edu.tr"},"akurtulus@pau.edu.tr":{name:"AYŞE KURTULUŞ DERELİ",email:"akurtulus@pau.edu.tr"},"akutluhan@pau.edu.tr":{name:"AHMET KUTLUHAN",email:"akutluhan@pau.edu.tr"},"alpakman@pau.edu.tr":{name:"ALP AKMAN",email:"alpakman@pau.edu.tr"},"amavunduk@pau.edu.tr":{name:"AVNİ MURAT AVUNDUK",email:"amavunduk@pau.edu.tr"},"amete@pau.edu.tr":{name:"ASLI METE YILDIZ",email:"amete@pau.edu.tr"},"ametin@pau.edu.tr":{name:"AHMET METİN",email:"ametin@pau.edu.tr"},"aoskay@pau.edu.tr":{name:"ALTEN OSKAY",email:"aoskay@pau.edu.tr"},"aozaydin@pau.edu.tr":{name:"ALEV ATIGAN",email:"aozaydin@pau.edu.tr"},"aozden@pau.edu.tr":{name:"AKIN ÖZDEN",email:"aozden@pau.edu.tr"},"atakany@pau.edu.tr":{name:"ATAKAN YILMAZ",email:"atakany@pau.edu.tr"},"auatilan@pau.edu.tr":{name:"AHMET UĞUR ATILAN",email:"auatilan@pau.edu.tr"},"ayaren@pau.edu.tr":{name:"ARZU YAREN",email:"ayaren@pau.edu.tr"},"ayilmaz@pau.edu.tr":{name:"AHMET YILMAZ",email:"ayilmaz@pau.edu.tr"},"aysegulcort@pau.edu.tr":{name:"AYŞEGÜL ÇÖRT",email:"aysegulcort@pau.edu.tr"},"baltalar@pau.edu.tr":{name:"AHMET BALTALARLI",email:"baltalar@pau.edu.tr"},"barisa@pau.edu.tr":{name:"BARIŞ ALBUZ",email:"barisa@pau.edu.tr"},"bayramo@pau.edu.tr":{name:"BAYRAM ÖZHAN",email:"bayramo@pau.edu.tr"},"bbasay@pau.edu.tr":{name:"BÜRGE KABUKÇU BAŞAY",email:"bbasay@pau.edu.tr"},"bdursun@pau.edu.tr":{name:"BELDA DURSUN",email:"bdursun@pau.edu.tr"},"berdur@pau.edu.tr":{name:"BÜLENT ERDUR",email:"berdur@pau.edu.tr"},"beyzasahin@pau.edu.tr":{name:"BEYZA ŞAHİN",email:"beyzasahin@pau.edu.tr"},"bkaleli@pau.edu.tr":{name:"MEHMET BABÜR KALELİ",email:"bkaleli@pau.edu.tr"},"bkoluman@pau.edu.tr":{name:"BAŞAK ÜNVER KOLUMAN",email:"bkoluman@pau.edu.tr"},"bozgurd@pau.edu.tr":{name:"BARIŞ ÖZGÜR DÖNMEZ",email:"bozgurd@pau.edu.tr"},"bsahinoglu@pau.edu.tr":{name:"BÜŞRA ŞAHİNOĞLU",email:"bsahinoglu@pau.edu.tr"},"btaskoylu@pau.edu.tr":{name:"BURCU YAPAR TAŞKÖYLÜ",email:"btaskoylu@pau.edu.tr"},"btopuz@pau.edu.tr":{name:"BÜLENT TOPUZ",email:"btopuz@pau.edu.tr"},"byagci@pau.edu.tr":{name:"AHMET BAKİ YAĞCI",email:"byagci@pau.edu.tr"},"byucens@pau.edu.tr":{name:"BENGÜ YÜCENS",email:"byucens@pau.edu.tr"},"byuzbasi@pau.edu.tr":{name:"BESTE KİPÇAK YÜZBAŞI",email:"byuzbasi@pau.edu.tr"},"cagri@pau.edu.tr":{name:"ÇAĞRI ERGİN",email:"cagri@pau.edu.tr"},"cerdem@pau.edu.tr":{name:"CEREN ERDEM",email:"cerdem@pau.edu.tr"},"certunc@pau.edu.tr":{name:"CANAN ERTUNÇ ARSLAN",email:"certunc@pau.edu.tr"},"cihank@pau.edu.tr":{name:"CİHAN KABUKÇU",email:"cihank@pau.edu.tr"},"cokara@pau.edu.tr":{name:"CÜNEYT ORHAN KARA",email:"cokara@pau.edu.tr"},"concel@pau.edu.tr":{name:"ÇAĞATAY HİLMİ ÖNCEL",email:"concel@pau.edu.tr"},"ctelciler@pau.edu.tr":{name:"COŞKUN TELCİLER",email:"ctelciler@pau.edu.tr"},"dakin@pau.edu.tr":{name:"DAVUT AKIN",email:"dakin@pau.edu.tr"},"ddkasim@pau.edu.tr":{name:"DEMET DÖNDÜ KASIM",email:"ddkasim@pau.edu.tr"},"ddursunoglu@pau.edu.tr":{name:"DURSUN DURSUNOĞLU",email:"ddursunoglu@pau.edu.tr"},"demirkan@pau.edu.tr":{name:"AHMET FAHİR DEMİRKAN",email:"demirkan@pau.edu.tr"},"deryakilic@pau.edu.tr":{name:"DERYA KILIÇ GÜLER",email:"deryakilic@pau.edu.tr"},"dherek@pau.edu.tr":{name:"DUYGU HEREK",email:"dherek@pau.edu.tr"},"dkaraer@pau.edu.tr":{name:"DERYA KARAER",email:"dkaraer@pau.edu.tr"},"dokur@pau.edu.tr":{name:"DİCLE ŞENER OKUR",email:"dokur@pau.edu.tr"},"dsayin@pau.edu.tr":{name:"DİLEK SAYIN",email:"dsayin@pau.edu.tr"},"ealatas@pau.edu.tr":{name:"SÜLEYMAN ERKAN ALATAŞ",email:"ealatas@pau.edu.tr"},"earpaci@pau.edu.tr":{name:"ENVER ARPACI",email:"earpaci@pau.edu.tr"},"eavci@pau.edu.tr":{name:"ESİN AVCI ÇİÇEK",email:"eavci@pau.edu.tr"},"ebrua@pau.edu.tr":{name:"EBRU ARIK YILMAZ",email:"ebrua@pau.edu.tr"},"ecomut@pau.edu.tr":{name:"ERDEM ÇOMUT",email:"ecomut@pau.edu.tr"},"edegirmenci@pau.edu.tr":{name:"EYLEM TEKE",email:"edegirmenci@pau.edu.tr"},"eegemen@pau.edu.tr":{name:"EMRAH EGEMEN",email:"eegemen@pau.edu.tr"},"eeturanli@pau.edu.tr":{name:"EŞE EDA TURANLI",email:"eeturanli@pau.edu.tr"},"egorkemg@pau.edu.tr":{name:"ERDAL GÖRKEM GAVCAR",email:"egorkemg@pau.edu.tr"},"ekaragur@pau.edu.tr":{name:"EGE RIZA KARAGÜR",email:"ekaragur@pau.edu.tr"},"ekilicarslan@pau.edu.tr":{name:"EMEL KILIÇARSLAN",email:"ekilicarslan@pau.edu.tr"},"ekoyuncu@pau.edu.tr":{name:"ECE KOYUNCU",email:"ekoyuncu@pau.edu.tr"},"ektoprak@pau.edu.tr":{name:"EMİNE KILIÇ TOPRAK",email:"ektoprak@pau.edu.tr"},"emreatmaca@pau.edu.tr":{name:"EMRE ATMACA",email:"emreatmaca@pau.edu.tr"},"eonder@pau.edu.tr":{name:"ELİF ÖNDER",email:"eonder@pau.edu.tr"},"erdemm@pau.edu.tr":{name:"ERDEM MENGİ",email:"erdemm@pau.edu.tr"},"ergunmete@pau.edu.tr":{name:"ERGUN METE",email:"ergunmete@pau.edu.tr"},"esagtas@pau.edu.tr":{name:"ERGİN SAĞTAŞ",email:"esagtas@pau.edu.tr"},"etomatir@pau.edu.tr":{name:"ERKAN TOMATIR",email:"etomatir@pau.edu.tr"},"eugurlu@pau.edu.tr":{name:"ERHAN UĞURLU",email:"eugurlu@pau.edu.tr"},"eyupa@pau.edu.tr":{name:"EYÜP ASLAN",email:"eyupa@pau.edu.tr"},"fardic@pau.edu.tr":{name:"FÜSUN ARDIÇ",email:"fardic@pau.edu.tr"},"fatih_yakar@pau.edu.tr":{name:"FATİH YAKAR",email:"fatih_yakar@pau.edu.tr"},"fbir@pau.edu.tr":{name:"FERDA BİR",email:"fbir@pau.edu.tr"},"fikris@pau.edu.tr":{name:"FİKRİ SELÇUK ŞİMŞEK",email:"fikris@pau.edu.tr"},"fkaya@pau.edu.tr":{name:"FATMA KAYA",email:"fkaya@pau.edu.tr"},"fnardic@pau.edu.tr":{name:"FAZIL NECDET ARDIÇ",email:"fnardic@pau.edu.tr"},"ftumkaya@pau.edu.tr":{name:"FUNDA TÜMKAYA",email:"ftumkaya@pau.edu.tr"},"fulutas@pau.edu.tr":{name:"FİRDEVS ULUTAŞ",email:"fulutas@pau.edu.tr"},"gabban@pau.edu.tr":{name:"GÜLÇİN METE",email:"gabban@pau.edu.tr"},"gacikgoz@pau.edu.tr":{name:"GİZEM SULTAN AÇIKGÖZ MERT",email:"gacikgoz@pau.edu.tr"},"gcagliyan@pau.edu.tr":{name:"GÜLSÜM AKGÜN ÇAĞLIYAN",email:"gcagliyan@pau.edu.tr"},"gcinar@pau.edu.tr":{name:"GÖKHAN ÇINAR",email:"gcinar@pau.edu.tr"},"gcontuk@pau.edu.tr":{name:"GAZİ CONTUK",email:"gcontuk@pau.edu.tr"},"ggokoz@pau.edu.tr":{name:"GAMZE GÖKÖZ DOĞU",email:"ggokoz@pau.edu.tr"},"ggundogdu@pau.edu.tr":{name:"GÜLŞAH GÜNDOĞDU",email:"ggundogdu@pau.edu.tr"},"ggungor@pau.edu.tr":{name:"GÜLAY GÜNGÖR",email:"ggungor@pau.edu.tr"},"gkiter@pau.edu.tr":{name:"GÖKSEL ALTINIŞIK ERGUR",email:"gkiter@pau.edu.tr"},"gonem@pau.edu.tr":{name:"GÖKHAN ÖNEM",email:"gonem@pau.edu.tr"},"gozturk@pau.edu.tr":{name:"GÖKHAN ÖZTÜRK",email:"gozturk@pau.edu.tr"},"gtopel@pau.edu.tr":{name:"GÖZDE TOPEL",email:"gtopel@pau.edu.tr"},"gulinf@pau.edu.tr":{name:"GÜLİN FINDIKOĞLU ERGİN",email:"gulinf@pau.edu.tr"},"gurbuzakcay@pau.edu.tr":{name:"GÜRBÜZ AKÇAY",email:"gurbuzakcay@pau.edu.tr"},"gvarma@pau.edu.tr":{name:"GÜLFİZAR SÖZERİ VARMA",email:"gvarma@pau.edu.tr"},"gyaylali@pau.edu.tr":{name:"GÜZİN FİDAN YAYLALI",email:"gyaylali@pau.edu.tr"},"hakca@pau.edu.tr":{name:"HAKAN AKÇA",email:"hakca@pau.edu.tr"},"halilyilmaz@pau.edu.tr":{name:"HALİL YILMAZ",email:"halilyilmaz@pau.edu.tr"},"halkan@pau.edu.tr":{name:"HAKAN ALKAN",email:"halkan@pau.edu.tr"},"hatalay@pau.edu.tr":{name:"HABİP ATALAY",email:"hatalay@pau.edu.tr"},"haybek@pau.edu.tr":{name:"HÜLYA AYBEK",email:"haybek@pau.edu.tr"},"hcinar@pau.edu.tr":{name:"HAMZA ÇINAR",email:"hcinar@pau.edu.tr"},"hcsorkun@pau.edu.tr":{name:"HÜLYA ÇETİN",email:"hcsorkun@pau.edu.tr"},"hicengiz@pau.edu.tr":{name:"Halil İbrahim CENGİZ",email:"hicengiz@pau.edu.tr"},"hkubraa@pau.edu.tr":{name:"HATİCE KÜBRA ATA ÖZTÜRK",email:"hkubraa@pau.edu.tr"},"hsaginc@pau.edu.tr":{name:"HALİL SAĞINÇ",email:"hsaginc@pau.edu.tr"},"hsaslan@pau.edu.tr":{name:"HALİL SERDAR ASLAN",email:"hsaslan@pau.edu.tr"},"hsenol@pau.edu.tr":{name:"HANDE ŞENOL",email:"hsenol@pau.edu.tr"},"hstekin@pau.edu.tr":{name:"HÜLYA SUNGURTEKİN",email:"hstekin@pau.edu.tr"},"htanriverdi@pau.edu.tr":{name:"HALİL TANRIVERDİ",email:"htanriverdi@pau.edu.tr"},"huseyinkaya@pau.edu.tr":{name:"HÜSEYİN KAYA",email:"huseyinkaya@pau.edu.tr"},"iacikbas@pau.edu.tr":{name:"İBRAHİM AÇIKBAŞ",email:"iacikbas@pau.edu.tr"},"iakbudak@pau.edu.tr":{name:"İSMAİL HAKKI AKBUDAK",email:"iakbudak@pau.edu.tr"},"ibaris@pau.edu.tr":{name:"CANSU BARIŞ MOĞUL",email:"ibaris@pau.edu.tr"},"icuneyit@pau.edu.tr":{name:"İBRAHİM CÜNEYİT",email:"icuneyit@pau.edu.tr"},"idogukilic@pau.edu.tr":{name:"İSMAİL DOĞU KILIÇ",email:"idogukilic@pau.edu.tr"},"idrisa@pau.edu.tr":{name:"İDRİS AYHAN",email:"idrisa@pau.edu.tr"},"igirisgen@pau.edu.tr":{name:"İLKNUR GİRİŞGEN",email:"igirisgen@pau.edu.tr"},"igokalan@pau.edu.tr":{name:"BAHRİYE İNCİ GÖKALAN KARA",email:"igokalan@pau.edu.tr"},"igoksin@pau.edu.tr":{name:"İBRAHİM GÖKŞİN",email:"igoksin@pau.edu.tr"},"ihaticea@pau.edu.tr":{name:"İLKNUR HATİCE AKBUDAK",email:"ihaticea@pau.edu.tr"},"ikaleli@pau.edu.tr":{name:"İLKNUR KALELİ",email:"ikaleli@pau.edu.tr"},"ikiraz@pau.edu.tr":{name:"İLKER KİRAZ",email:"ikiraz@pau.edu.tr"},"iozdel@pau.edu.tr":{name:"OSMAN İSMAİL ÖZDEL",email:"iozdel@pau.edu.tr"},"isemerci@pau.edu.tr":{name:"İPEK BÜBER",email:"isemerci@pau.edu.tr"},"itekin@pau.edu.tr":{name:"IŞIK TEKİN",email:"itekin@pau.edu.tr"},"itoprak@pau.edu.tr":{name:"İBRAHİM TOPRAK",email:"itoprak@pau.edu.tr"},"iturkcuer@pau.edu.tr":{name:"İBRAHİM TÜRKÇÜER",email:"iturkcuer@pau.edu.tr"},"ivfenkci@pau.edu.tr":{name:"İBRAHİM VEYSEL FENKCİ",email:"ivfenkci@pau.edu.tr"},"kacar@pau.edu.tr":{name:"KEMALETTİN ACAR",email:"kacar@pau.edu.tr"},"kalver@pau.edu.tr":{name:"KADİR HAN ALVER",email:"kalver@pau.edu.tr"},"kcoyan@pau.edu.tr":{name:"KENAN ÇOYAN",email:"kcoyan@pau.edu.tr"},"kkaraer@pau.edu.tr":{name:"KADRİ KARAER",email:"kkaraer@pau.edu.tr"},"kkaya@pau.edu.tr":{name:"KÜŞAT KAYA",email:"kkaya@pau.edu.tr"},"kkucuker@pau.edu.tr":{name:"KÜŞAT KÜÇÜKER",email:"kkucuker@pau.edu.tr"},"madali@pau.edu.tr":{name:"MEHMET KORAY ADALI",email:"madali@pau.edu.tr"},"mahaberal@pau.edu.tr":{name:"MİKTAT ARİF HABERAL",email:"mahaberal@pau.edu.tr"},"maktas@pau.edu.tr":{name:"MERVE AKTAŞ TERZİOĞLU",email:"maktas@pau.edu.tr"},"malpua@pau.edu.tr":{name:"MEHMET ALPUA",email:"malpua@pau.edu.tr"},"mbduran@pau.edu.tr":{name:"MESUT BERKAN DURAN",email:"mbduran@pau.edu.tr"},"mbor@pau.edu.tr":{name:"ZEKİYE MELEK KÜÇÜKATAY",email:"mbor@pau.edu.tr"},"mcayir@pau.edu.tr":{name:"MUSTAFA ÇAĞDAŞ ÇAYIR",email:"mcayir@pau.edu.tr"},"mceri@pau.edu.tr":{name:"MEVLÜT ÇERİ",email:"mceri@pau.edu.tr"},"mceyhanb@pau.edu.tr":{name:"MELİKE CEYHAN BALCI ŞENGÜL",email:"mceyhanb@pau.edu.tr"},"mdemir@pau.edu.tr":{name:"MELEK DEMİR",email:"mdemir@pau.edu.tr"},"mdkarakoc@pau.edu.tr":{name:"METİN DENİZ KARAKOÇ",email:"mdkarakoc@pau.edu.tr"},"mecoskun@pau.edu.tr":{name:"MEHMET ERDAL COŞKUN",email:"mecoskun@pau.edu.tr"},"mehmeto@pau.edu.tr":{name:"MEHMET BÜLENT ÖZDEMİR",email:"mehmeto@pau.edu.tr"},"mert@pau.edu.tr":{name:"MERT ÖZEN",email:"mert@pau.edu.tr"},"merves@pau.edu.tr":{name:"MERVE SARIKAYA",email:"merves@pau.edu.tr"},"mgakinci@pau.edu.tr":{name:"MELTEM GÜNEŞ AKINCI",email:"mgakinci@pau.edu.tr"},"mkilinc@pau.edu.tr":{name:"MEHMET KILINÇ",email:"mkilinc@pau.edu.tr"},"mkutlu@pau.edu.tr":{name:"MURAT KUTLU",email:"mkutlu@pau.edu.tr"},"moto@pau.edu.tr":{name:"MURAT OTO",email:"moto@pau.edu.tr"},"mozdemir@pau.edu.tr":{name:"ÖZMET MUHAMMET ALİ ÖZDEMİR",email:"mozdemir@pau.edu.tr"},"msengul@pau.edu.tr":{name:"MUSTAFA ŞENGÜL",email:"msengul@pau.edu.tr"},"mseyit@pau.edu.tr":{name:"MURAT SEYİT",email:"mseyit@pau.edu.tr"},"msunal@pau.edu.tr":{name:"MURAT SERKANT ÜNAL",email:"msunal@pau.edu.tr"},"muhammedd@pau.edu.tr":{name:"MUHAMMET FATİH DOĞAN",email:"muhammedd@pau.edu.tr"},"muhammetarslan@pau.edu.tr":{name:"MUHAMMET ARSLAN",email:"muhammetarslan@pau.edu.tr"},"muhammeto@pau.edu.tr":{name:"MUHAMMET BURAK ÖZKAN",email:"muhammeto@pau.edu.tr"},"munevvery@pau.edu.tr":{name:"MÜNEVVER YILMAZ",email:"munevvery@pau.edu.tr"},"mustafacelik@pau.edu.tr":{name:"MUSTAFA ÇELİK",email:"mustafacelik@pau.edu.tr"},"mustafayilmaz@pau.edu.tr":{name:"MUSTAFA YILMAZ",email:"mustafayilmaz@pau.edu.tr"},"myigit@pau.edu.tr":{name:"MURAT YİĞİT",email:"myigit@pau.edu.tr"},"myucens@pau.edu.tr":{name:"MEHMET YÜCENS",email:"myucens@pau.edu.tr"},"nakkaya@pau.edu.tr":{name:"NURAY AKKAYA",email:"nakkaya@pau.edu.tr"},"ncil@pau.edu.tr":{name:"NAZLI ÇİL",email:"ncil@pau.edu.tr"},"ncorduk@pau.edu.tr":{name:"NERGÜL ÇÖRDÜK",email:"ncorduk@pau.edu.tr"},"ndemirkan@pau.edu.tr":{name:"NEŞE DEMİRKAN",email:"ndemirkan@pau.edu.tr"},"ndursunoglu@pau.edu.tr":{name:"NEŞE DURSUNOĞLU",email:"ndursunoglu@pau.edu.tr"},"necmiyildiz@pau.edu.tr":{name:"NECMETTİN YILDIZ",email:"necmiyildiz@pau.edu.tr"},"nemre@pau.edu.tr":{name:"NİLÜFER EMRE",email:"nemre@pau.edu.tr"},"nergin@pau.edu.tr":{name:"NESRİN ERGİN",email:"nergin@pau.edu.tr"},"nevina@pau.edu.tr":{name:"NEVİN ALAYVAZ ASLAN",email:"nevina@pau.edu.tr"},"nguler@pau.edu.tr":{name:"NİL GÜLER",email:"nguler@pau.edu.tr"},"nilgune@pau.edu.tr":{name:"NİLGÜN OKTAR ERDOĞAN",email:"nilgune@pau.edu.tr"},"nkeskin@pau.edu.tr":{name:"NAZAN KESKİN",email:"nkeskin@pau.edu.tr"},"nmeydanacimis@pau.edu.tr":{name:"NURHAN MEYDAN",email:"nmeydanacimis@pau.edu.tr"},"nok@pau.edu.tr":{name:"NUSRET ÖK",email:"nok@pau.edu.tr"},"nsabir@pau.edu.tr":{name:"NURAN A. SABİR AKKOYUNLU",email:"nsabir@pau.edu.tr"},"nyalcin@pau.edu.tr":{name:"NAGİHAN YALÇIN",email:"nyalcin@pau.edu.tr"},"nyigit@pau.edu.tr":{name:"NİLÜFER YİĞİT",email:"nyigit@pau.edu.tr"},"obakay@pau.edu.tr":{name:"ÖZGE SEVİL KARSTARLI BAKAY",email:"obakay@pau.edu.tr"},"obasay@pau.edu.tr":{name:"ÖMER BAŞAY",email:"obasay@pau.edu.tr"},"obirsen@pau.edu.tr":{name:"ONUR BİRSEN",email:"obirsen@pau.edu.tr"},"ocetin@pau.edu.tr":{name:"GÖKHAN OZAN ÇETİN",email:"ocetin@pau.edu.tr"},"ociftci@pau.edu.tr":{name:"OSMAN ÇİFTÇİ",email:"ociftci@pau.edu.tr"},"oerkek@pau.edu.tr":{name:"ÖZGEN KILIÇ ERKEK",email:"oerkek@pau.edu.tr"},"oguler@pau.edu.tr":{name:"ÖMER TOLGA GÜLER",email:"oguler@pau.edu.tr"},"olcaygungor@pau.edu.tr":{name:"OLCAY GÜNGÖR",email:"olcaygungor@pau.edu.tr"},"oltuncay@pau.edu.tr":{name:"ÖMER LEVENT TUNCAY",email:"oltuncay@pau.edu.tr"},"ooztekin@pau.edu.tr":{name:"ÖZER ÖZTEKİN",email:"ooztekin@pau.edu.tr"},"oparca@pau.edu.tr":{name:"OSMAN PARÇA",email:"oparca@pau.edu.tr"},"osevinc@pau.edu.tr":{name:"ÖZGÜR SEVİNÇ",email:"osevinc@pau.edu.tr"},"otokgun@pau.edu.tr":{name:"ONUR TOKGÜN",email:"otokgun@pau.edu.tr"},"otopak@pau.edu.tr":{name:"OSMAN ZÜLKİF TOPAK",email:"otopak@pau.edu.tr"},"otopuz@pau.edu.tr":{name:"OYA TOPUZ",email:"otopuz@pau.edu.tr"},"ouzunlu@pau.edu.tr":{name:"OSMAN UZUNLU",email:"ouzunlu@pau.edu.tr"},"ozlemcan@pau.edu.tr":{name:"ÖZLEM KOŞAR CAN",email:"ozlemcan@pau.edu.tr"},"ozsahin@pau.edu.tr":{name:"AYSUN ÖZŞAHİN",email:"ozsahin@pau.edu.tr"},"pbbaltalarli@pau.edu.tr":{name:"PAPATYA BAHAR BALTALARLI",email:"pbbaltalarli@pau.edu.tr"},"pcakmak@pau.edu.tr":{name:"PINAR ÇAKMAK",email:"pcakmak@pau.edu.tr"},"rherbay@pau.edu.tr":{name:"RIZA HAKAN ERBAY",email:"rherbay@pau.edu.tr"},"rhozcan@pau.edu.tr":{name:"RAMAZAN HAKAN ÖZCAN",email:"rhozcan@pau.edu.tr"},"rkutlubay@pau.edu.tr":{name:"RECEP KUTLUBAY",email:"rkutlubay@pau.edu.tr"},"sahabettinc@pau.edu.tr":{name:"ŞAHABETTİN ÇETİN",email:"sahabettinc@pau.edu.tr"},"saltincik@pau.edu.tr":{name:"SELDA AYÇA ALTINCIK",email:"saltincik@pau.edu.tr"},"samety@pau.edu.tr":{name:"SAMET YILMAZ",email:"samety@pau.edu.tr"},"sbardak@pau.edu.tr":{name:"ŞEFİKA BARDAK",email:"sbardak@pau.edu.tr"},"sbir@pau.edu.tr":{name:"LEVENT SİNAN BİR",email:"sbir@pau.edu.tr"},"scivlan@pau.edu.tr":{name:"SERKAN CİVLAN",email:"scivlan@pau.edu.tr"},"seheri@pau.edu.tr":{name:"SEHER İLHAN",email:"seheri@pau.edu.tr"},"seldas@pau.edu.tr":{name:"SELDA ŞİMŞEK",email:"seldas@pau.edu.tr"},"selimt@pau.edu.tr":{name:"SELİM TÜMKAYA",email:"selimt@pau.edu.tr"},"seling@pau.edu.tr":{name:"SELİN YAKARIŞIK",email:"seling@pau.edu.tr"},"selmat@pau.edu.tr":{name:"SELMA TEKİN",email:"selmat@pau.edu.tr"},"sennilay@pau.edu.tr":{name:"NİLAY ŞEN",email:"sennilay@pau.edu.tr"},"sevday@pau.edu.tr":{name:"SEVDA YILMAZ",email:"sevday@pau.edu.tr"},"sevilz@pau.edu.tr":{name:"SEVİL ZENCİR",email:"sevilz@pau.edu.tr"},"sevinbaser@pau.edu.tr":{name:"SEVİN BAŞER ÖNCEL",email:"sevinbaser@pau.edu.tr"},"sfenkci@pau.edu.tr":{name:"SEMİN MELAHAT FENKCİ",email:"sfenkci@pau.edu.tr"},"sgok@pau.edu.tr":{name:"SONER GÖK",email:"sgok@pau.edu.tr"},"sgoksin@pau.edu.tr":{name:"ŞULE GÖKŞİN",email:"sgoksin@pau.edu.tr"},"shacioglu@pau.edu.tr":{name:"SİBEL HACIOĞLU",email:"shacioglu@pau.edu.tr"},"sibelyalcin@pau.edu.tr":{name:"SİBEL ÖNER YALÇIN",email:"sibelyalcin@pau.edu.tr"},"sinanc@pau.edu.tr":{name:"SİNAN ÇELEN",email:"sinanc@pau.edu.tr"},"soner@pau.edu.tr":{name:"SEDEF ZELİHA ÖNER",email:"soner@pau.edu.tr"},"sonur@pau.edu.tr":{name:"ŞULE ONUR",email:"sonur@pau.edu.tr"},"sozdamar@pau.edu.tr":{name:"SAİM ÖZDAMAR",email:"sozdamar@pau.edu.tr"},"spakyer@pau.edu.tr":{name:"ŞAHİKA PINAR AKYER",email:"spakyer@pau.edu.tr"},"ssecilo@pau.edu.tr":{name:"SUNA SEÇİL ÖZTÜRK DENİZ",email:"ssecilo@pau.edu.tr"},"sskutlu@pau.edu.tr":{name:"SELDA SAYIN KUTLU",email:"sskutlu@pau.edu.tr"},"stopsakal@pau.edu.tr":{name:"ŞENAY TOPSAKAL",email:"stopsakal@pau.edu.tr"},"sturkucar@pau.edu.tr":{name:"SERKAN TÜRKUÇAR",email:"sturkucar@pau.edu.tr"},"suleyman@pau.edu.tr":{name:"SÜLEYMAN DEMİR",email:"suleyman@pau.edu.tr"},"sun@pau.edu.tr":{name:"SITKI ÜN",email:"sun@pau.edu.tr"},"suzun@pau.edu.tr":{name:"SÜLEYMAN UTKU UZUN",email:"suzun@pau.edu.tr"},"takyol@pau.edu.tr":{name:"TUNAHAN AKYOL",email:"takyol@pau.edu.tr"},"tbecerir@pau.edu.tr":{name:"TÜLAY BECERİR",email:"tbecerir@pau.edu.tr"},"tdurak@pau.edu.tr":{name:"TANER DURAK",email:"tdurak@pau.edu.tr"},"tevran@pau.edu.tr":{name:"TURAN EVRAN",email:"tevran@pau.edu.tr"},"tkoca@pau.edu.tr":{name:"TUĞBA GÜRSOY KOCA",email:"tkoca@pau.edu.tr"},"tomatir@pau.edu.tr":{name:"AYŞE GAYE TOMATIR",email:"tomatir@pau.edu.tr"},"tsari@pau.edu.tr":{name:"TUĞBA SARI",email:"tsari@pau.edu.tr"},"tsengoz@pau.edu.tr":{name:"TARIK ŞENGÖZ",email:"tsengoz@pau.edu.tr"},"tturan@pau.edu.tr":{name:"TAHİR TURAN",email:"tturan@pau.edu.tr"},"ttuzun@pau.edu.tr":{name:"TÜRKAN TÜZÜN",email:"ttuzun@pau.edu.tr"},"tugurlu@pau.edu.tr":{name:"TUĞÇE TOKER UĞURLU",email:"tugurlu@pau.edu.tr"},"ualtug@pau.edu.tr":{name:"ÜMÜT ALTUĞ",email:"ualtug@pau.edu.tr"},"ucabus@pau.edu.tr":{name:"ÜMİT ÇABUŞ",email:"ucabus@pau.edu.tr"},"udere@pau.edu.tr":{name:"ÜMİT AKIN DERE",email:"udere@pau.edu.tr"},"uguryilmaz@pau.edu.tr":{name:"UĞUR YILMAZ",email:"uguryilmaz@pau.edu.tr"},"ukarasu@pau.edu.tr":{name:"UĞUR KARASU",email:"ukarasu@pau.edu.tr"},"ukutluana@pau.edu.tr":{name:"UFUK KUTLUANA",email:"ukutluana@pau.edu.tr"},"uozgen@pau.edu.tr":{name:"UTKU ÖZGEN",email:"uozgen@pau.edu.tr"},"usungurtekin@pau.edu.tr":{name:"UĞUR SUNGURTEKİN",email:"usungurtekin@pau.edu.tr"},"vcakmak@pau.edu.tr":{name:"VEFA ÇAKMAK",email:"vcakmak@pau.edu.tr"},"vcitisli@pau.edu.tr":{name:"VELİ ÇITIŞLI",email:"vcitisli@pau.edu.tr"},"vcobankara@pau.edu.tr":{name:"VELİ ÇOBANKARA",email:"vcobankara@pau.edu.tr"},"vkaydin@pau.edu.tr":{name:"VELİ KAAN AYDIN",email:"vkaydin@pau.edu.tr"},"vkucukatay@pau.edu.tr":{name:"VURAL KÜÇÜKATAY",email:"vkucukatay@pau.edu.tr"},"yadali@pau.edu.tr":{name:"YASEMİN ADALI",email:"yadali@pau.edu.tr"},"ydodurga@pau.edu.tr":{name:"YAVUZ DODURGA",email:"ydodurga@pau.edu.tr"},"yenli@pau.edu.tr":{name:"YAŞAR ENLİ",email:"yenli@pau.edu.tr"},"yetkiny@pau.edu.tr":{name:"YETKİN YILDIZ",email:"yetkiny@pau.edu.tr"},"ykarakaya@pau.edu.tr":{name:"YELİZ ARMAN KARAKAYA",email:"ykarakaya@pau.edu.tr"},"ykecelioglu@pau.edu.tr":{name:"YASİR KEÇELİOĞLU",email:"ykecelioglu@pau.edu.tr"},"yozlulerden@pau.edu.tr":{name:"YUSUF ÖZLÜLERDEN",email:"yozlulerden@pau.edu.tr"},"ytyaylali@pau.edu.tr":{name:"YALIN TOLGA YAYLALI",email:"ytyaylali@pau.edu.tr"},"zaybek@pau.edu.tr":{name:"ZAFER AYBEK",email:"zaybek@pau.edu.tr"},"zgdemircioglu@pau.edu.tr":{name:"ZEYNEP GÜL DEMİRCİOĞLU",email:"zgdemircioglu@pau.edu.tr"},"zmduman@pau.edu.tr":{name:"ZİHNİ MERT DUMAN",email:"zmduman@pau.edu.tr"}};
 
 /* ── GLOBALS ── */
-const APP_VERSION='v243';
+const APP_VERSION='v264';
 let db,curUser=null,isAdmin=false,isProfessor=false,isSorumlu=false;
 let curUserFaculty='tip'; // 'tip' | 'diger'
 let terms=[],curTerm=null,allSessions=[];
@@ -5269,16 +5273,19 @@ const fbGet=async p=>{
 };
 const fbPut=async(p,d)=>{
   try{if(window._pk92Hook)d=await window._pk92Hook(p,d)}catch(e){}
+  try{if(window._pk106Hook)window._pk106Hook('PUT',p,d)}catch(e){}
   if(!navigator.onLine){await _enqueueOp('PUT',p,d);return d;}
   try{const r=await fetch(FB+p+'.json',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}
   catch(e){if(!navigator.onLine){await _enqueueOp('PUT',p,d);return d;}throw e;}
 };
 const fbPatch=async(p,d)=>{
+  try{if(window._pk106Hook)window._pk106Hook('PATCH',p,d)}catch(e){}
   if(!navigator.onLine){await _enqueueOp('PATCH',p,d);return d;}
   try{const r=await fetch(FB+p+'.json',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}
   catch(e){if(!navigator.onLine){await _enqueueOp('PATCH',p,d);return d;}throw e;}
 };
 const fbDel=async p=>{
+  try{if(window._pk106Hook)window._pk106Hook('DELETE',p)}catch(e){}
   if(!navigator.onLine){await _enqueueOp('DELETE',p,undefined);return;}
   try{const r=await fetch(FB+p+'.json',{method:'DELETE'});if(!r.ok)throw new Error('HTTP '+r.status);}
   catch(e){if(!navigator.onLine){await _enqueueOp('DELETE',p,undefined);return;}throw e;}
@@ -6727,7 +6734,7 @@ function renderTaskMatrix(taskSessions){
   const _turOf=s=>s.tur||(s.courseId&&courses[s.courseId]&&courses[s.courseId].tur)||'';
   const _tn={Teorik:sessKeys.filter(({sess})=>_turOf(sess)==='Teorik').length,Pratik:sessKeys.filter(({sess})=>_turOf(sess)==='Pratik').length};
   const _turCell=(st,tu)=>{const ks=sessKeys.filter(({sess})=>_turOf(sess)===tu);if(!ks.length)return td('—','color:var(--fg3)');const a=ks.filter(({sk})=>st.nums[sk]==='✅').length;const pc=Math.round(a*100/ks.length);return td(`<strong style="color:${pc>=80?'var(--ok)':pc>=60?'var(--warn)':'var(--err)'}">${a}/${ks.length} (${pc}%)</strong>`);};
-  const header='<tr>'+th('Öğrenci','min-width:120px')+sessKeys.map(({label})=>th(esc(label).replace('\n','<br>'))).join('')+th('Katılım','text-align:center')+th('Devamsızlık','text-align:center')+th('Teorik<br><small>('+_tn.Teorik+' oturum)</small>','text-align:center')+th('Pratik<br><small>('+_tn.Pratik+' oturum)</small>','text-align:center')+'</tr>';
+  const header='<tr>'+th('Öğrenci','min-width:120px')+sessKeys.map(({label})=>th(esc(label).replace('\n','<br>'))).join('')+th('Katılım','text-align:center')+th('Devamsızlık','text-align:center')+th('Sunum<br><small>('+_tn.Teorik+' oturum)</small>','text-align:center')+th('Uygulama<br><small>('+_tn.Pratik+' oturum)</small>','text-align:center')+'</tr>';
   const rows=students.map(st=>{
     const cells=sessKeys.map(({sk})=>{const v=st.nums[sk]||'—';return td(v,v==='✅'?'background:var(--ok-bg);':'background:var(--err-bg);color:var(--err);');});
     const attended=sessKeys.filter(({sk})=>st.nums[sk]==='✅').length;
@@ -6769,7 +6776,7 @@ function taskExcel(){
   const _xTur=s=>s.tur||(s.courseId&&courses[s.courseId]&&courses[s.courseId].tur)||'';
   const _xT=taskSessions.filter(s=>_xTur(s)==='Teorik'),_xP=taskSessions.filter(s=>_xTur(s)==='Pratik');
   const _xCell=(sid,arr)=>{if(!arr.length)return '';const a=arr.filter(s=>s.attendees&&s.attendees[sid]?.joined).length;return a+'/'+arr.length+' (%'+Math.round(a*100/arr.length)+')';};
-  mat.push(['Sıra','Öğrenci No','Ad Soyad','ABD/Bölüm',...sessHeaders,'Katılım','Devamsızlık','Devam %','Teorik ('+_xT.length+' oturum)','Pratik ('+_xP.length+' oturum)']);
+  mat.push(['Sıra','Öğrenci No','Ad Soyad','ABD/Bölüm',...sessHeaders,'Katılım','Devamsızlık','Devam %','Sunum ('+_xT.length+' oturum)','Pratik ('+_xP.length+' oturum)']);
   stuEntries.forEach(([sid,st],i)=>{
     const cells=taskSessions.map(s=>(s.attendees&&s.attendees[sid]?.joined)?1:0);
     const attended=cells.reduce((a,c)=>a+c,0);
@@ -7132,7 +7139,7 @@ function _onCourseChange(){
     }
     if(chip){
       const cachedCount=c.students?Object.keys(c.students).length:0;
-      const prof=c.sorumlulName||c.sorumlulEmail||'—';
+      const prof=(window.PKH&&PKH.disp(c.sorumlulUid,c.sorumlulEmail,c.sorumlulName))||c.sorumlulName||c.sorumlulEmail||'—';
       const dept=c.dept||'';
       const _buildChip=(cnt)=>'<span style="display:inline-flex;align-items:center;gap:4px;">👥 <strong>'+cnt+'</strong> öğrenci</span>'+
         '<span style="color:var(--border)">|</span>'+
@@ -7417,7 +7424,7 @@ function renderStudentListTable(){
   const _T=_tS.filter(s=>_tu(s)==='Teorik'),_P=_tS.filter(s=>_tu(s)==='Pratik');
   const _pc=(r,arr)=>{if(!arr.length)return '<span style="color:var(--fg3)">—</span>';const ids=[r.no,r._k].filter(Boolean);const a=arr.filter(s=>s.attendees&&ids.some(id=>s.attendees[id]?.joined)).length;const p=Math.round(a*100/arr.length);const c=p>=80?'var(--ok,#16a34a)':p>=60?'var(--warn,#d97706)':'var(--err,#dc2626)';return `<b style="color:${c}">%${p}</b> <span style="color:var(--fg3);font-size:.7rem">${a}/${arr.length}</span>`;};
   const _th='padding:6px 8px;text-align:left;border-bottom:1px solid var(--border)';
-  tableEl.innerHTML=`<thead><tr style="background:var(--bg3)"><th style="${_th}">#</th><th style="${_th}">Öğrenci No</th><th style="${_th}">Ad Soyad</th>${hasGroup?`<th style="${_th}">Grup</th>`:''}<th style="${_th}">Teorik %<div style="font-weight:400;font-size:.68rem;color:var(--fg3)">${_T.length} oturum</div></th><th style="${_th}">Uygulama %<div style="font-weight:400;font-size:.68rem;color:var(--fg3)">${_P.length} oturum</div></th></tr></thead><tbody>${rows.map((r,i)=>`<tr style="${i%2?'background:var(--bg2)':''}"><td style="padding:5px 8px;color:var(--fg3)">${i+1}</td><td style="padding:5px 8px;font-family:monospace">${esc(r.no||'')}</td><td style="padding:5px 8px">${esc(r.name||'')}</td>${hasGroup?`<td style="padding:5px 8px;color:var(--fg2)">${esc(r.group||'')}</td>`:''}<td style="padding:5px 8px;white-space:nowrap">${_pc(r,_T)}</td><td style="padding:5px 8px;white-space:nowrap">${_pc(r,_P)}</td></tr>`).join('')}</tbody>`;
+  tableEl.innerHTML=`<thead><tr style="background:var(--bg3)"><th style="${_th}">#</th><th style="${_th}">Öğrenci No</th><th style="${_th}">Ad Soyad</th>${hasGroup?`<th style="${_th}">Grup</th>`:''}<th style="${_th}">Sunum %<div style="font-weight:400;font-size:.68rem;color:var(--fg3)">${_T.length} oturum</div></th><th style="${_th}">Uygulama %<div style="font-weight:400;font-size:.68rem;color:var(--fg3)">${_P.length} oturum</div></th></tr></thead><tbody>${rows.map((r,i)=>`<tr style="${i%2?'background:var(--bg2)':''}"><td style="padding:5px 8px;color:var(--fg3)">${i+1}</td><td style="padding:5px 8px;font-family:monospace">${esc(r.no||'')}</td><td style="padding:5px 8px">${esc(r.name||'')}</td>${hasGroup?`<td style="padding:5px 8px;color:var(--fg2)">${esc(r.group||'')}</td>`:''}<td style="padding:5px 8px;white-space:nowrap">${_pc(r,_T)}</td><td style="padding:5px 8px;white-space:nowrap">${_pc(r,_P)}</td></tr>`).join('')}</tbody>`;
 }
 
 async function importStudentList(inp){
@@ -10328,7 +10335,7 @@ async function createSession(_skipProfCheck){
       const _ps=document.getElementById('new-prof-sel');const _v=_ps?_ps.value:'';
       const _me=_v===''||_v==='__me__'||_v===curUser.uid;
       const _c=cid&&courses[cid]?courses[cid]:null;
-      const _other=_c&&_c.sorumlulEmail&&_c.sorumlulEmail!==curUser.email?(_c.sorumlulName||_c.sorumlulEmail):'';
+      const _other=_c&&_c.sorumlulEmail&&_c.sorumlulEmail!==curUser.email?((window.PKH&&PKH.disp(_c.sorumlulUid,_c.sorumlulEmail,_c.sorumlulName))||_c.sorumlulName||_c.sorumlulEmail):'';
       if(_v===''||(_me&&_other)){
         showConfirm('👨‍🏫','Öğretim üyesini kontrol edin',_v===''?'“Derse Girecek Öğretim Üyesi” seçilmemiş. Oturum sizin adınıza açılacak ve raporda siz görünürsünüz.':'Bu dersin sorumlusu '+_other+' görünüyor ama oturum sizin adınıza açılacak ve raporda siz görünürsünüz. Devam edilsin mi?','Evet, devam et',()=>createSession(true));
         return;
@@ -14722,6 +14729,7 @@ function _tsTaskMove(dk,bi,tpos,dir){
   const newPos=tpos+dir;
   if(newPos<0||newPos>=order.length)return;
   [order[tpos],order[newPos]]=[order[newPos],order[tpos]];
+  try{window._pk106Order&&window._pk106Order(dk,bi)}catch(e){}
   renderTaskSorumluTab(dk);
 }
 
@@ -15664,6 +15672,7 @@ async function validateForScan(){
     if(!sess.active){setMsg('stmsg','alwrn','Bu oturum kapatılmış.');return;}
     if(sess.closesAt&&Date.now()>sess.closesAt){setMsg('stmsg','alwrn','Oturum süresi dolmuş.');return;}
     if(sess.staticQr&&!window._pk94Static){setMsg('stmsg','alerr','Bu oturumda yalnızca karekodla yoklama alınır. Sınıftaki karekodu okutun.');return;}
+    {const _rg=window._pk108Need&&window._pk108Need(sess,code);if(_rg){setMsg('stmsg','alerr',_rg);return;}}
     // Ekran kodu doğrulama — Firebase'deki değer + yerel hesap (saat farkı toleransı)
     const[vcNow,vcPrev,vcPrev2]=await Promise.all([computeVisualCode(code,0),computeVisualCode(code,-1),computeVisualCode(code,-2)]);
     const vcFb=sess.currentVCode||'';
@@ -15898,6 +15907,7 @@ async function submitAtt2(){
       const vcFb2=sess.currentVCode||'';
       if(vc2!==vcNow2&&vc2!==vcPrev2&&vc2!==vcPrev3&&(!vcFb2||vc2!==vcFb2)){setMsg(msgEl,'alerr','🔡 Ekran kodu hatalı. Hocanın ekranındaki 3 harfi doğru girin.');return;}
     }
+    if(step2Shown){const _rg2=window._pk108Need&&window._pk108Need(sess,code);if(_rg2){setMsg(msgEl,'alerr',_rg2);return;}}
     // Halka sektör kontrolü kaldırıldı — PIN + ekran kodu zaten gerçek zamanlı doğrulama yapıyor.
     // Sektör toleransı çok kısıtlıydı ve öğrenciler PIN girmek için harcadıkları sürede sektör
     // kayarak yanlış pozitif "foto" hatası alıyordu.
@@ -18021,7 +18031,7 @@ async function addManualTask(){
     const _dup=Object.values(courses||{}).find(c=>c&&c.taskId===taskSelVal&&_zn(c.name)===_zn(dersAdi)&&(!window._mtTur||!c.tur||c.tur===window._mtTur));
     if(_dup){if(errEl)errEl.innerHTML='<div class="al alerr">“'+esc(dersAdi)+'” bu TASK\'ta zaten ekli. Aynı ders ikinci kez eklenmedi.</div>';return;}
   }
-  if(dersAdi&&!window._mtTur){if(errEl)errEl.innerHTML='<div class="al alerr">Ders adı yazdıysanız Ders Türünü (Teorik / Pratik) seçin.</div>';return;}
+  if(dersAdi&&!window._mtTur){if(errEl)errEl.innerHTML='<div class="al alerr">Ders adı yazdıysanız Ders Türünü (Sunum / Pratik) seçin.</div>';return;}
   const sorumluEmail=selectedMtSorumluEmails[0]||'';
   const pinReq=document.getElementById('mt-pinreq')?.checked!==false;
   const idReq=!!document.getElementById('mt-idreq')?.checked;
@@ -18109,7 +18119,7 @@ window.addEventListener('beforeunload',function(e){
 const $=id=>document.getElementById(id);
 const safe=(n,f)=>{try{f()}catch(e){console.warn('pak:'+n,e)}};
 const LS={g(k,d){try{const v=localStorage.getItem(k);return v===null?d:v}catch{return d}},s(k,v){try{localStorage.setItem(k,v)}catch{}}};
-const PK_VER='v243';
+const PK_VER='v264';
 /* 1) giriş ekranı: boş daire yerine iki logo */
 safe('login-logos',()=>{
   const p=$('sess-login-prompt');if(!p)return;
@@ -18572,7 +18582,7 @@ PKR.applyFilters=function(list){
   const q=_norm(f.q);
   const hit=s=>!q||_norm([s.name,s.courseName,s.profName,s.profEmail,PKR.fKey.task(s),sessDonem(s),sessBlok(s)].join(' ')).includes(q);
   if(host){
-    const labels={donem:'Dönem',blok:'Blok',task:'TASK',tur:'Teorik/Pratik',konu:'Konu',hoca:'Hoca'};
+    const labels={donem:'Dönem',blok:'Blok',task:'TASK',tur:'Sunum/Pratik',konu:'Konu',hoca:'Hoca'};
     let h='<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:8px">';
     order.forEach((k,i)=>{
       const vals=[...new Set(list.filter(s=>pass(s,i)).map(PKR.fKey[k]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'tr',{numeric:true}));
@@ -18612,7 +18622,7 @@ PKR.blokTab=function(){
        return '<div style="margin-top:10px;padding:10px;border-radius:10px;background:var(--bg2,#f8fafc)">'
         +'<div style="font-weight:700;font-size:.9rem">'+_e(b)+'</div>'
         +'<div style="margin-top:6px;font-size:.74rem;color:var(--fg3)">Blok sorumluları</div>'
-        +(sor.length?sor.map(r=>{const on=r.enabled!==false;return '<div style="display:flex;align-items:center;gap:8px;margin-top:4px">'+PKR.sw(on,'PKR.toggleRole(\''+r.id+'\','+(!on)+');setTimeout(()=>PKR.setSub(\'blok\'),400)')+'<span style="flex:1;font-size:.82rem;'+(on?'':'opacity:.55')+'">'+_e(r.name||r.email)+'</span><button class="btn bsm bg" onclick="PKR.delRole(\''+r.id+'\')">🗑</button></div>';}).join(''):'<div style="font-size:.78rem;color:#b45309">Henüz sorumlu atanmadı</div>')
+        +(sor.length?sor.map(r=>{const on=r.enabled!==false;return '<div style="display:flex;align-items:center;gap:8px;margin-top:4px">'+PKR.sw(on,'PKR.toggleRole(\''+r.id+'\','+(!on)+');setTimeout(()=>PKR.setSub(\'blok\'),400)')+'<span style="flex:1;font-size:.82rem;'+(on?'':'opacity:.55')+'">'+_e((window.PKH&&PKH.disp(null,r.email,r.name))||r.name||r.email)+'</span><button class="btn bsm bg" onclick="PKR.delRole(\''+r.id+'\')">🗑</button></div>';}).join(''):'<div style="font-size:.78rem;color:#b45309">Henüz sorumlu atanmadı</div>')
         +'<div style="display:flex;gap:6px;margin-top:6px"><select id="pkb-'+dk+'-'+bk+'" style="flex:1;padding:7px;border-radius:8px;min-width:0;font-size:.8rem"><option value="">+ Sorumlu hoca seç…</option>'+profs.map(p=>'<option value="'+_e(p.email)+'">'+_e(p.name||p.email)+'</option>').join('')+'</select><button class="btn bp bsm" onclick="PKR.addBlokSor('+JSON.stringify(d).replace(/"/g,'&quot;')+','+JSON.stringify(b).replace(/"/g,'&quot;')+',\'pkb-'+dk+'-'+bk+'\')">Ekle</button></div>'
         +'<div style="margin-top:10px;font-size:.74rem;color:var(--fg3)">Sabit öğrenci grupları ('+nSel+' seçili)</div>'
         +(groups.length?'<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:4px">'+groups.map(([gid,g])=>'<label style="display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border-radius:8px;border:1.5px solid '+(sel[gid]?'#16a34a':'var(--bg3)')+';background:'+(sel[gid]?'#f0fdf4':'#fff')+';font-size:.78rem;cursor:pointer"><input type="checkbox" '+(sel[gid]?'checked':'')+' onchange="PKR.setBG(\''+dk+'\',\''+bk+'\',\''+gid+'\',this.checked)"> '+_e(g.name)+' <span style="color:var(--fg3)">('+(g.count||Object.keys(g.students||{}).length)+')</span></label>').join('')+'</div>':'<div style="font-size:.78rem;color:var(--fg3)">Bu dönem için tanımlı grup yok.</div>')
@@ -18762,7 +18772,7 @@ PKR.taskTabProf=function(){
 PKR.matrix=function(rows){
   const em=x=>_norm(x);
   const byP={};
-  rows.forEach(r=>{(byP[em(r.email)]=byP[em(r.email)]||{email:r.email,name:r.name||r.email,roles:[]}).roles.push(r);});
+  rows.forEach(r=>{(byP[em(r.email)]=byP[em(r.email)]||{email:r.email,name:(window.PKH&&PKH.disp(null,r.email,r.name))||r.name||r.email,roles:[]}).roles.push(r);});
   // TASK sorumlularını da göster (salt okunur)
   Object.entries(typeof tasks!=='undefined'?tasks:{}).forEach(([id,t])=>{
     const l=(t.sorumluEmails&&t.sorumluEmails.length?t.sorumluEmails:[t.sorumluEmail]).filter(Boolean);
@@ -18816,7 +18826,7 @@ PKR.addRole=async function(){
     showToast('✅','Rol atandı',(p.name||email)+' · '+ROLE_LBL[role],'ok',3000);PKR.panel();}
   catch(e){showToast('❌','Kaydedilemedi',String(e),'err',4000);}
 };
-PKR.delRole=function(id){const r=PKR.roles[id]||{};showConfirm('🎓','Rolü kaldır',(r.name||r.email)+' · '+(ROLE_LBL[r.role]||'')+' rolü kaldırılacak.','Evet, kaldır',async()=>{try{await fbDel('/roleAssign/'+id);showToast('✅','Rol kaldırıldı','','ok',2500);PKR.panel();}catch(e){showToast('❌','Hata',String(e),'err',4000);}});};
+PKR.delRole=function(id){const r=PKR.roles[id]||{};showConfirm('🎓','Rolü kaldır',((window.PKH&&PKH.disp(null,r.email,r.name))||r.name||r.email)+' · '+(ROLE_LBL[r.role]||'')+' rolü kaldırılacak.','Evet, kaldır',async()=>{try{await fbDel('/roleAssign/'+id);showToast('✅','Rol kaldırıldı','','ok',2500);PKR.panel();}catch(e){showToast('❌','Hata',String(e),'err',4000);}});};
 PKR.addRot=function(){
   const donem=document.getElementById('pkr-rdonem').value;if(!donem)return;
   const n=rotsOf(donem).length+2;const label=(document.getElementById('pkr-rlabel').value||'').trim()||('Rotasyon '+n);
@@ -18876,8 +18886,8 @@ window.pkPick=function(info){
           const warn=pend[r.email];
           return '<div style="border:1.5px solid '+(r.on?'#bbf7d0':'#fecaca')+';background:'+(r.on?'#f0fdf4':'#fef2f2')+';color:#0f172a;border-radius:10px;padding:8px 10px;margin-bottom:8px">'
           +'<label style="display:flex;gap:10px;align-items:center;cursor:'+(r.locked?'not-allowed':'pointer')+'"><input type="checkbox" data-i="'+i+'" '+(r.on?'checked':'')+(r.locked?' disabled':'')+' style="width:18px;height:18px;flex-shrink:0">'
-          +'<span style="min-width:0;text-transform:none;letter-spacing:0"><b style="font-size:.88rem;text-transform:none;letter-spacing:0">'+_e(r.name||r.email)+'</b>'+(r.locked?' 🔒':'')+'<br><span style="font-size:.72rem;color:#475569;text-transform:none;letter-spacing:0;font-weight:500">'+_e(r.role)+' · '+_e(r.email)+'</span></span></label>'
-          +(warn?'<div style="margin-top:8px;font-size:.78rem;color:#991b1b;background:#fee2e2;border-radius:8px;padding:8px 10px">⚠️ <b>'+_e(r.name||r.email)+'</b> ('+_e(r.role)+') için rapor gitmeyecek. Emin misin?<div style="margin-top:6px;display:flex;gap:8px"><button data-ok="'+i+'" class="btn bsm" style="background:#dc2626;color:#fff;border:none">Evet, gitmesin</button><button data-no="'+i+'" class="btn bsm bg">Vazgeç</button></div></div>':'')
+          +'<span style="min-width:0;text-transform:none;letter-spacing:0"><b style="font-size:.88rem;text-transform:none;letter-spacing:0">'+_e((window.PKH&&PKH.disp(null,r.email,r.name))||r.name||r.email)+'</b>'+(r.locked?' 🔒':'')+'<br><span style="font-size:.72rem;color:#475569;text-transform:none;letter-spacing:0;font-weight:500">'+_e(r.role)+' · '+_e(r.email)+'</span></span></label>'
+          +(warn?'<div style="margin-top:8px;font-size:.78rem;color:#991b1b;background:#fee2e2;border-radius:8px;padding:8px 10px">⚠️ <b>'+_e((window.PKH&&PKH.disp(null,r.email,r.name))||r.name||r.email)+'</b> ('+_e(r.role)+') için rapor gitmeyecek. Emin misin?<div style="margin-top:6px;display:flex;gap:8px"><button data-ok="'+i+'" class="btn bsm" style="background:#dc2626;color:#fff;border:none">Evet, gitmesin</button><button data-no="'+i+'" class="btn bsm bg">Vazgeç</button></div></div>':'')
           +(!r.on&&!warn?'<div style="margin-top:4px;font-size:.72rem;color:'+(r.quotaOff?'#64748b':'#991b1b')+'">'+(r.quotaOff?'Kota için kapalı — göndermek istersen tikle':'✖ Bu kişiye mail gitmeyecek')+'</div>':'')
           +'</div>';}).join('')
        +'<div style="display:flex;gap:6px;align-items:center;margin:10px 0 4px"><select id="pkp-add" style="flex:1;padding:8px;border-radius:8px;border:1.5px solid #cbd5e1;font-size:.82rem"><option value="">+ Başka hoca ekle…</option>'+poolOpts()+'</select><button id="pkp-addb" class="btn bsm bg">Ekle</button></div>'
@@ -20182,7 +20192,7 @@ function startLoop(){stopLoop();loopOn=true;
      +(it.kind==='manual'?'<button class="tl-x" title="Sil" onclick="tlDel('+Q(dk)+','+Q(key)+','+Q(it.id)+')">✕</button>':'')+'</div>';
    });
   });
-  /* Hoca katkı oranı: her hocanın, task'taki Teorik ve Pratik derslerin yüzde kaçını anlattığı */
+  /* Hoca katkı oranı: her hocanın, task'taki Sunum ve Uygulama derslerin yüzde kaçını anlattığı */
   var tot={Teorik:0,Pratik:0},per={},untagged=0;
   items.forEach(function(it){if(!it.tur||!it.hoca){untagged++;}if(!it.tur)return;tot[it.tur]++;if(!it.hoca)return;var q=per[it.hoca]=per[it.hoca]||{Teorik:0,Pratik:0};q[it.tur]++});
   var pct=function(a,b){return b?Math.round(a*100/b):0};
@@ -20190,10 +20200,10 @@ function startLoop(){stopLoop();loopOn=true;
   if(false&&pk.length){
    var nm=function(v){var x=profList().filter(function(y){return (y.email||y.uid)===v})[0];return x?x.label:v};
    pk.sort(function(a,b){return (per[b].Teorik+per[b].Pratik)-(per[a].Teorik+per[a].Pratik)||nm(a).localeCompare(nm(b),'tr')});
-   sumH='<div class="tl-s"><div class="tl-g">👥 Hoca katkı oranları <small>(Teorik '+tot.Teorik+' · Pratik '+tot.Pratik+' ders)</small></div>'+pk.map(function(v){var q=per[v];
+   sumH='<div class="tl-s"><div class="tl-g">👥 Hoca katkı oranları <small>(Sunum '+tot.Teorik+' · Uygulama '+tot.Pratik+' ders)</small></div>'+pk.map(function(v){var q=per[v];
     return '<div class="tl-sr"><span class="tl-sn">'+E(nm(v))+'</span>'
-     +'<span class="tl-chip t">Teorik '+q.Teorik+'/'+tot.Teorik+' · %'+pct(q.Teorik,tot.Teorik)+'</span>'
-     +'<span class="tl-chip p">Pratik '+q.Pratik+'/'+tot.Pratik+' · %'+pct(q.Pratik,tot.Pratik)+'</span></div>'}).join('')
+     +'<span class="tl-chip t">Sunum '+q.Teorik+'/'+tot.Teorik+' · %'+pct(q.Teorik,tot.Teorik)+'</span>'
+     +'<span class="tl-chip p">Uygulama '+q.Pratik+'/'+tot.Pratik+' · %'+pct(q.Pratik,tot.Pratik)+'</span></div>'}).join('')
     +(untagged?'<div class="tl-e">'+untagged+' ders türü ya da hocası seçilmediği için hesaba katılmadı.</div>':'')+'</div>';
   }
   var open=box.querySelector('details')&&box.querySelector('details').open;
@@ -20360,7 +20370,7 @@ async function pkMigratePw(){
    var c=courses[id],host=document.getElementById('cd-sorumlu');if(!c||!host)return r;
    var row=document.getElementById('cd-tur-row');
    if(!row){row=document.createElement('div');row.id='cd-tur-row';row.style.cssText='margin:6px 0;font-size:.8rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap';host.parentNode.insertBefore(row,host.nextSibling);}
-   row.innerHTML='<span>🧪 Ders türü:</span><select id="cd-tur-sel" style="font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:8px;background:var(--bg2);color:var(--fg)"><option value="">— seçilmedi —</option><option value="Teorik">Teorik (sunum)</option><option value="Pratik">Pratik</option></select>';
+   row.innerHTML='<span>🧪 Ders türü:</span><select id="cd-tur-sel" style="font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:8px;background:var(--bg2);color:var(--fg)"><option value="">— seçilmedi —</option><option value="Teorik">Sunum</option><option value="Pratik">Uygulama</option></select>';
    var sel=document.getElementById('cd-tur-sel');sel.value=c.tur||'';
    sel.onchange=async function(){
     try{
@@ -20461,7 +20471,7 @@ async function pkMigratePw(){
   ov.style.cssText='position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:14px';
   ov.innerHTML='<div style="background:var(--bg,#fff);color:var(--fg);border-radius:14px;max-width:760px;width:100%;max-height:92vh;overflow:auto;padding:16px">'
    +'<div style="font-weight:800;margin-bottom:6px">📋 Programdan ders ekle</div>'
-   +'<div style="font-size:.76rem;color:var(--fg3);margin-bottom:8px">Haftalık program tablosunu Word, PDF ya da Excel\'den kopyalayıp aşağıya yapıştırın. Dersleri, türlerini (Teorik/Pratik) ve hocaları ayıklarım; siz kontrol edip onaylarsınız.</div>'
+   +'<div style="font-size:.76rem;color:var(--fg3);margin-bottom:8px">Haftalık program tablosunu Word, PDF ya da Excel\'den kopyalayıp aşağıya yapıştırın. Dersleri, türlerini (Sunum/Uygulama) ve hocaları ayıklarım; siz kontrol edip onaylarsınız.</div>'
    +'<textarea id="tlp-t" rows="8" style="width:100%;box-sizing:border-box;font:inherit;font-size:.78rem;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--bg2);color:var(--fg)" placeholder="Tabloyu buraya yapıştırın…"></textarea>'
    +'<div style="display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap"><select id="tlp-w" style="font:inherit;padding:6px 8px;border:1px solid var(--border);border-radius:8px;background:var(--bg2);color:var(--fg)">'+window._tl.weekOpts('')+'</select>'
    +'<button class="btn bp bsm" id="tlp-go">Dersleri ayıkla</button><button class="btn bg bsm" id="tlp-x">Kapat</button></div><div id="tlp-r" style="margin-top:10px"></div></div>';
@@ -20475,7 +20485,7 @@ async function pkMigratePw(){
     +list.map(function(l,i){
      var matched=l.hocalar.map(function(h){var m=window._tl.matchProf(h.name);return {raw:h,m:m}});
      return '<div class="tl-r" data-i="'+i+'"><input type="checkbox" class="tlp-c" checked>'
-      +'<select class="tlp-u" style="width:auto"><option'+(l.tur==='Teorik'?' selected':'')+'>Teorik</option><option'+(l.tur==='Pratik'?' selected':'')+'>Pratik</option></select>'
+      +'<select class="tlp-u" style="width:auto"><option'+(l.tur==='Teorik'?' selected':'')+'>Sunum</option><option'+(l.tur==='Pratik'?' selected':'')+'>Uygulama</option></select>'
       +'<span class="tl-n"><input class="tlp-n" value="'+E(l.name)+'" style="width:100%;font:inherit;font-size:.78rem;padding:4px 6px;border:1px solid var(--border);border-radius:6px;background:var(--bg2);color:var(--fg)">'
       +'<small>'+(l.tekrar>1?'× '+l.tekrar+' oturum · ':'')+matched.map(function(x){return E(x.m?x.m.label:x.raw.name+' (eşleşmedi)')+(x.raw.grup?' <b>['+E(x.raw.grup)+']</b>':'')}).join(', ')+'</small></span></div>';
     }).join('')
@@ -22071,7 +22081,7 @@ function tur(){
   if($('mt-tur-row'))return;
   var ekip=$('mt-ekip');if(!ekip)return;var row=ekip.closest('.form-row');if(!row)return;
   var d=document.createElement('div');d.className='form-row';d.id='mt-tur-row';d.style.margin='0';
-  d.innerHTML='<label>Ders Türü</label><div class="mtc mtc-seg" id="mt-tur-seg"><button type="button" class="mtc-b" data-t="Teorik"><span class="mtc-t">Teorik</span><span class="mtc-s">Anlatım dersi</span></button><button type="button" class="mtc-b" data-t="Pratik"><span class="mtc-t">Pratik</span><span class="mtc-s">Uygulama dersi</span></button></div>';
+  d.innerHTML='<label>Ders Türü</label><div class="mtc mtc-seg" id="mt-tur-seg"><button type="button" class="mtc-b" data-t="Teorik"><span class="mtc-t">Sunum</span><span class="mtc-s">Anlatım dersi</span></button><button type="button" class="mtc-b" data-t="Pratik"><span class="mtc-t">Uygulama</span><span class="mtc-s">Uygulama dersi</span></button></div>';
   row.parentNode.insertBefore(d,row);
   d.addEventListener('click',function(e){var b=e.target.closest('[data-t]');if(!b)return;window._mtTur=b.getAttribute('data-t');paintTur();});
 }
@@ -22851,7 +22861,7 @@ body.pk-lg #view-session.on>.card{margin-top:16px!important}
 <script id="pk-pack54">
 (function(){
  var F={donem:'',blok:'',task:'',tur:''};
- var ORD=['donem','blok','task','tur'],LB={donem:'Dönem',blok:'Blok',task:'Task',tur:'Teorik/Pratik'};
+ var ORD=['donem','blok','task','tur'],LB={donem:'Dönem',blok:'Blok',task:'Task',tur:'Sunum/Pratik'};
  function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
  function dn(t){var d=t.donem;return d?(/^d[öo]nem/i.test(String(d))?String(d):'Dönem '+d):''}
  function turs(t){ // bu task'ın derslerindeki türler
@@ -23816,16 +23826,16 @@ body.pk-lg #view-session.on>.card{margin-top:16px!important}
   calc();
   var avg=D.rows.length?Math.round(D.rows.reduce(function(a,r){var v=[r.tp,r.pp].filter(function(x){return x!=null});return a+(v.length?v.reduce(function(x,y){return x+y},0)/v.length:0)},0)/D.rows.length):0;
   var body=!S.t?(window.pk97Pick?pk97Pick():'<div style="padding:30px;text-align:center;color:var(--fg2)">Dönem / Blok / TASK seçin.</div>')
-   :(D.rows.length?'<table><thead><tr><th>#</th><th>Öğrenci No</th><th>Ad Soyad</th><th class="c">Teorik</th><th class="c">Teorik %</th><th class="c">Pratik</th><th class="c">Pratik %</th><th>Katılmadığı dersler</th></tr></thead><tbody>'
+   :(D.rows.length?'<table><thead><tr><th>#</th><th>Öğrenci No</th><th>Ad Soyad</th><th class="c">Sunum</th><th class="c">Sunum %</th><th class="c">Uygulama</th><th class="c">Uygulama %</th><th>Katılmadığı dersler</th></tr></thead><tbody>'
     +D.rows.map(function(r,i){return '<tr class="pk66-r" style="cursor:pointer" onclick="pk66Tog('+i+')"><td>'+(i+1)+'</td><td>'+E(r.no)+'</td><td>'+E(r.name)+'</td><td class="c">'+(D.tn?r.t+' / '+D.tn:'—')+'</td><td class="c" style="font-weight:800;color:'+col(r.tp)+'">'+pc(r.tp)+'</td><td class="c">'+(D.pn?r.p+' / '+D.pn:'—')+'</td><td class="c" style="font-weight:800;color:'+col(r.pp)+'">'+pc(r.pp)+'</td><td>'+(r.miss.length?r.miss.map(function(m){return '<span class="pk66-ch">'+E(m)+'</span>'}).join(''):'<span style="color:#15803d;font-weight:700">— tam devam</span>')+'</td></tr><tr class="pk66-dt" id="pk66-dt-'+i+'" style="display:none"><td></td><td colspan="7"><div class="pk66-dd">'+D.used.map(function(u,k){var v=r.st[k];return '<span>'+(v==='ok'?'✓':v==='late'?'⏰':'✗')+' '+E(u.l)+' <small>'+E(u.t)+'</small>'+(v==='abs'?' · katılmadı':v==='late'?' · geç':'')+'</span>'}).join('')+D.det.filter(function(x){return !x.ok}).map(function(x){return '<span style="opacity:.55">— '+E(x.n)+' · hesaba girmedi</span>'}).join('')+'</div></td></tr>'}).join('')+'</tbody></table>'
     :'<div style="padding:30px;text-align:center;color:var(--fg2)">Bu TASK için kayıtlı öğrenci yok.</div>');
   m.innerHTML='<div class="bx"><div class="hd"><b>📊 TASK devam yüzdesi</b><button class="btn bg bsm" type="button" onclick="document.getElementById(\'pk66-m\').classList.remove(\'on\')">✕</button></div>'
    +'<div class="sel"><select onchange="pk66Set(\'d\',this.value)">'+opts(ds,S.d,'Dönem')+'</select><select onchange="pk66Set(\'b\',this.value)">'+opts(bs,S.b,'Blok')+'</select><select onchange="pk66Set(\'t\',this.value)">'+opts(ts,S.t,'TASK')+'</select></div>'
-   +(S.t?'<div class="st"><span>'+D.tn+' Teorik oturum</span><span>'+D.pn+' Pratik oturum</span><span>'+D.rows.length+' öğrenci</span>'+((D.skipT+D.skipP)?'<span style="border-color:#f59e0b;color:#b45309">⚠ '+(D.skipT+D.skipP)+' oturumda yoklama alınmamış, hesaba katılmadı</span>':'')+(D.unc?'<span style="border-color:#f59e0b;color:#b45309">⏳ '+D.unc+' oturum henüz onaylanmamış (şimdiki katılımla hesaplandı)</span>':'')+(D.low?'<span style="border-color:#dc2626;color:#b91c1c;font-weight:700">🔎 '+D.low+' oturumda katılım çok düşük (öğrencilerin yarısından az) — aşağıdaki oturum detayına bakın</span>':'')+(D.noTur?'<span style="border-color:#dc2626;color:#b91c1c">❓ '+D.noTur+' oturumun türü (Teorik/Pratik) belirsiz, hesaba girmedi</span>':'')+'<span>Ortalama %'+avg+'</span></div>':'')
+   +(S.t?'<div class="st"><span>'+D.tn+' Teorik oturum</span><span>'+D.pn+' Uygulama oturum</span><span>'+D.rows.length+' öğrenci</span>'+((D.skipT+D.skipP)?'<span style="border-color:#f59e0b;color:#b45309">⚠ '+(D.skipT+D.skipP)+' oturumda yoklama alınmamış, hesaba katılmadı</span>':'')+(D.unc?'<span style="border-color:#f59e0b;color:#b45309">⏳ '+D.unc+' oturum henüz onaylanmamış (şimdiki katılımla hesaplandı)</span>':'')+(D.low?'<span style="border-color:#dc2626;color:#b91c1c;font-weight:700">🔎 '+D.low+' oturumda katılım çok düşük (öğrencilerin yarısından az) — aşağıdaki oturum detayına bakın</span>':'')+(D.noTur?'<span style="border-color:#dc2626;color:#b91c1c">❓ '+D.noTur+' oturumun türü (Sunum/Uygulama) belirsiz, hesaba girmedi</span>':'')+'<span>Ortalama %'+avg+'</span></div>':'')
    +'<div class="tb">'+body+(S.t&&D.det.length?'<details'+((D.low||D.unc)?' open':'')+' style="margin:12px 0"><summary style="cursor:pointer;font-weight:700;font-size:.82rem">🔎 Oturum detayı ('+D.det.length+' oturum) — kontrol için</summary><div style="margin-top:6px">'+D.det.map(function(x){return '<div style="display:flex;gap:8px;flex-wrap:wrap;font-size:.76rem;padding:4px 0;border-bottom:1px solid var(--border);'+(x.ok&&!x.nc?'':'opacity:.55')+(x.ok&&!x.nc&&D.rows.length&&x.p<D.rows.length*0.5?';background:#fef2f2':'')+'"><span style="min-width:78px">'+E(x.d)+'</span><span style="min-width:56px;font-weight:700">'+E(x.t)+'</span><span style="flex:1;min-width:160px">'+E(x.n)+' <small style="color:var(--fg3)">'+E(x.h)+'</small></span><span style="font-weight:700;color:'+(x.ok?'inherit':'#b45309')+'">'+(x.ok?x.p+' / '+D.rows.length+' katıldı':'yoklama alınmamış')+(x.unc&&x.ok?' · ⏳ onaysız':'')+(x.nc?' · hesaba katılmıyor':'')+'</span><button type="button" class="btn bg bsm" style="width:auto!important;padding:0 8px;font-size:.7rem" onclick="pk66NC(\''+E(x.c)+'\','+(x.nc?0:1)+')">'+(x.nc?'Say':'Sayma')+'</button></div>'}).join('')+'</div></details>':'')+'</div>'
    +(S.t?'<label style="display:flex;gap:6px;align-items:center;font-size:.78rem;margin:6px 0"><input type="checkbox" style="width:auto!important" '+(INC?'checked ':'')+'onchange="pk66Inc(this.checked)"> Yoklaması alınmamış oturumları da say (bu oturumlarda herkes katılmadı sayılır)</label>':'')
-    +'<div class="nt">Teorik ve pratik ayrı sayılır; geç kalan katılmış sayılır. Kopyalanan metin sekmeyle ayrılır (sisteme/Excel\'e yapıştırılır).</div>'
-   +(S.t&&D.rows.length?'<div class="ft"><button class="btn bp bsm" type="button" onclick="pk66Copy(\'all\')">📋 Kopyala: Hepsi</button><button class="btn bg bsm" type="button" onclick="pk66Copy(\'t\')">📋 Sadece Teorik</button><button class="btn bg bsm" type="button" onclick="pk66Copy(\'p\')">📋 Sadece Pratik</button><button class="btn bg bsm" type="button" onclick="pk66Xlsx()">⬇ Excel</button></div>':'')
+    +'<div class="nt">Sunum ve pratik ayrı sayılır; geç kalan katılmış sayılır. Kopyalanan metin sekmeyle ayrılır (sisteme/Excel\'e yapıştırılır).</div>'
+   +(S.t&&D.rows.length?'<div class="ft"><button class="btn bp bsm" type="button" onclick="pk66Copy(\'all\')">📋 Kopyala: Hepsi</button><button class="btn bg bsm" type="button" onclick="pk66Copy(\'t\')">📋 Sadece Sunum</button><button class="btn bg bsm" type="button" onclick="pk66Copy(\'p\')">📋 Sadece Uygulama</button><button class="btn bg bsm" type="button" onclick="pk66Xlsx()">⬇ Excel</button></div>':'')
    +'</div>';
  }
  function txt(mode){
@@ -23845,7 +23855,7 @@ body.pk-lg #view-session.on>.card{margin-top:16px!important}
  };
  window.pk66Tog=function(i){var e=$('pk66-dt-'+i);if(e)e.style.display=e.style.display==='none'?'':'none'};
  window.pk66Copy=function(mode){
-  var t=txt(mode),lbl=mode==='t'?'Teorik':mode==='p'?'Pratik':'Teorik + Pratik';
+  var t=txt(mode),lbl=mode==='t'?'Sunum':mode==='p'?'Pratik':'Sunum + Pratik';
   function ok(){try{showToast('📋 Kopyalandı ('+lbl+')')}catch(e){}}
   function fb(){var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;left:-9999px';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){try{showToast('Kopyalanamadı')}catch(_){}}a.remove()}
   try{navigator.clipboard.writeText(t).then(ok,fb)}catch(e){fb()}
@@ -23854,8 +23864,8 @@ body.pk-lg #view-session.on>.card{margin-top:16px!important}
   try{
    if(!(await _loadExcelJS())||!window.ExcelJS){showToast('Excel kütüphanesi yüklenemedi');return}
    var wb=new ExcelJS.Workbook(),ws=wb.addWorksheet('Devam %');
-   ws.addRow([D.title]);ws.addRow(['Teorik oturum: '+D.tn,'Pratik oturum: '+D.pn]);
-   var h=ws.addRow(['#','Öğrenci No','Ad Soyad','Teorik katıldı','Teorik %','Pratik katıldı','Pratik %','Katılmadığı dersler']);
+   ws.addRow([D.title]);ws.addRow(['Sunum oturum: '+D.tn,'Pratik oturum: '+D.pn]);
+   var h=ws.addRow(['#','Öğrenci No','Ad Soyad','Sunum katıldı','Sunum %','Uygulama katıldı','Uygulama %','Katılmadığı dersler']);
    h.font={bold:true,color:{argb:'FFFFFFFF'}};h.eachCell(function(c){c.fill={type:'pattern',pattern:'solid',fgColor:{argb:'FF0072CE'}}});
    D.rows.forEach(function(r,i){ws.addRow([i+1,r.no,r.name,D.tn?r.t+'/'+D.tn:'',r.tp==null?'':r.tp,D.pn?r.p+'/'+D.pn:'',r.pp==null?'':r.pp,r.miss.join(' · ')])});
    ws.addRow([]);ws.addRow([CREDIT_TXT]);ws.addRow([CONTACT_TXT]);
@@ -25221,7 +25231,7 @@ html.pk-lite .card,html.pk-lite .topbar,html.pk-lite .bnav{box-shadow:none!impor
   'Dönem 4|Kadın Hastalıkları ve Doğum Bloğu':['Gebelik Fizyolojisi Genetik Nadir Hastalıkları','Amenore','Genetik Hastalıklar','Doğum Fizyolojisi','Benign Jinekolojik Hastalıklar','Riskli Gebelikler','Jinekolojik Kanserler','İnfertilite','Meme Hastalıkları'],
   'Dönem 4|Cerrahi Bloğu':['Fizyoloji Beyin Sinir Cer. Nükleer Tıp Göğüs hastalıkları-2','Cerrahiye Giriş Şok Travma','Aoli','Üst GIS Hastalıkları','Alt GIS Hastalıkları','Pankreatobiliyer Sistem Hastalıkları','Üriner Obstrüksiyonlar','Penis-Skrotum Hastalıkları','Akut Karın']
  };
- var saved={};
+ var saved={};window._pk87Saved=saved;
  function key(){var d=($('mt-donem')||{}).value||'',b=($('mt-blok')||{}).value||'';return d&&b?d+'|'+b:''}
  function skey(k){var p=k.split('|');return (typeof _dk==='function'?_dk(p[0]):p[0])+'__'+(typeof _dk==='function'?_dk(p[1]):p[1])}
  function oname(o){return o.text.replace(/\s*\([^()]*\)\s*$/,'').replace(/\s—.*$/,'')}
@@ -25236,6 +25246,7 @@ html.pk-lite .card,html.pk-lite .topbar,html.pk-lite .bnav{box-shadow:none!impor
   var v=sel.value,anchor=[].slice.call(sel.options).find(function(o){return o.value==='__yeni__'})||null;
   sorted.forEach(function(o){sel.insertBefore(o,anchor)});sel.value=v;
  }
+ window._pk87Apply=function(){try{applyOrder()}catch(e){}};
  window._pk87Move=async function(val,d){
   var sel=$('mt-task-sel'),k=key();if(!sel||!k)return;var m=mids(sel),i=m.findIndex(function(o){return o.value===val}),j=i+d;
   if(i<0||j<0||j>=m.length)return;var t=m[i];m[i]=m[j];m[j]=t;
@@ -25569,7 +25580,7 @@ html.pk-lite .card,html.pk-lite .topbar,html.pk-lite .bnav{box-shadow:none!impor
  var chosenAt=0;
  function pick(kids,pname){return new Promise(function(res){
   var o=document.createElement('div');o.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:10003;display:flex;align-items:flex-start;justify-content:center;padding:8vh 12px';
-  o.innerHTML='<div style="background:var(--bg2,#fff);color:var(--fg,#111);border-radius:16px;max-width:460px;width:100%;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,.4)"><div style="font-weight:800;font-size:1.05rem">Hangi alt grup?</div><div style="font-size:.82rem;color:var(--fg2);margin:4px 0 12px">Pratik ders · '+E(pname)+' (blokta sabit grup). Yoklama sadece seçtiğiniz alt grubun öğrencileri için alınır.</div><div id="pk91-pk" style="display:flex;flex-direction:column;gap:8px"></div><div style="text-align:right;margin-top:12px"><button class="btn bg" type="button" id="pk91-pc">Vazgeç</button></div></div>';
+  o.innerHTML='<div style="background:var(--bg2,#fff);color:var(--fg,#111);border-radius:16px;max-width:460px;width:100%;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,.4)"><div style="font-weight:800;font-size:1.05rem">Hangi alt grup?</div><div style="font-size:.82rem;color:var(--fg2);margin:4px 0 12px">Uygulama dersi · '+E(pname)+' (blokta sabit grup). Yoklama sadece seçtiğiniz alt grubun öğrencileri için alınır.</div><div id="pk91-pk" style="display:flex;flex-direction:column;gap:8px"></div><div style="text-align:right;margin-top:12px"><button class="btn bg" type="button" id="pk91-pc">Vazgeç</button></div></div>';
   var box=o.querySelector('#pk91-pk');
   kids.forEach(function(k){var b=document.createElement('button');b.type='button';b.className='btn bp';b.style.cssText='text-align:left;padding:12px 14px';b.innerHTML='<b>'+E(k.name)+'</b>'+(k.hoca?' <span style="opacity:.85;font-weight:500">· '+E(k.hoca)+'</span>':'')+' <span style="opacity:.75;font-weight:500">· '+k.n+' öğrenci</span>';b.onclick=function(){o.remove();res(k)};box.appendChild(b)});
   o.querySelector('#pk91-pc').onclick=function(){o.remove();res(null)};document.body.appendChild(o)})}
@@ -25693,7 +25704,7 @@ html.pk-lite .card,html.pk-lite .topbar,html.pk-lite .bnav{box-shadow:none!impor
   });
   var box2=function(n,t,c){return '<div style="flex:1;min-width:110px;border:1px solid var(--border);border-radius:12px;padding:10px;text-align:center"><div style="font-size:1.4rem;font-weight:800;color:'+c+'">'+n+'</div><div style="font-size:.72rem;color:var(--fg3)">'+t+'</div></div>'};
   m.firstChild.firstChild.outerHTML='<h3 style="margin:0 0 4px">📊 '+E(tname)+'</h3>'+(label?'<div style="font-size:.8rem;color:var(--fg2);margin-bottom:8px">'+E(label)+' <span style="color:var(--fg3)">(bilgi amaçlı)</span></div>':'')
-   +'<div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0">'+box2(te,'Teorik','#1d4ed8')+box2(pr,'Pratik','#7c3aed')+(nt?box2(nt,'Türü yok','#64748b'):'')+box2(items.length,'Toplam ders','var(--fg)')+'</div>'
+   +'<div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0">'+box2(te,'Sunum','#1d4ed8')+box2(pr,'Pratik','#7c3aed')+(nt?box2(nt,'Türü yok','#64748b'):'')+box2(items.length,'Toplam ders','var(--fg)')+'</div>'
    +'<div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0">'+box2(alindi,'Yoklama alındı','#15803d')+box2(devam,'Devam ediyor','#b45309')+box2(yok,'Alınmadı','#b91c1c')+'</div>'
    +(rows?'<div style="overflow:auto"><table style="width:100%;border-collapse:collapse;font-size:.8rem"><thead><tr style="text-align:left;color:var(--fg3);font-size:.7rem;text-transform:uppercase"><th>Hafta</th><th>Ders</th><th>Tür</th><th>Hoca</th><th>Yoklama</th></tr></thead><tbody>'+rows.replace(/<td>/g,'<td style="padding:5px 6px;border-top:1px solid var(--border)">')+'</tbody></table></div>':'<div style="color:var(--fg3)">Bu task için henüz ders yok.</div>');
  };
@@ -26592,7 +26603,7 @@ window._pkElig=function(s,no){try{var gr=s.groupRoster;if(!gr||!Object.keys(gr).
     var b=e.target.closest('button');if(!b)return;
     if(b.hasAttribute('data-n')){PICK=b.getAttribute('data-n');var inp=$('mt-ders');
       if(inp){inp.value=PICK;inp.dispatchEvent(new Event('input',{bubbles:true}));try{inp.scrollIntoView({block:'center',behavior:'smooth'})}catch(x){}}
-      SIG='';draw();T('🎓',PICK,'Seçmeli ders seçildi. Teorik/Pratik seçip Ekle\'ye basın.','ok',3200);return}
+      SIG='';draw();T('🎓',PICK,'Seçmeli ders seçildi. Sunum/Uygulama seçip Ekle\'ye basın.','ok',3200);return}
     if(b.id==='pk104-new'){var r=el.querySelector('.pk104-n');r.style.display='flex';var i=r.querySelector('input');i.focus();return}
     if(b.id==='pk104-add'){add()}
    });
@@ -26628,6 +26639,1593 @@ window._pkElig=function(s,no){try{var gr=s.groupRoster;if(!gr||!Object.keys(gr).
   el.style.display='block';
  }
  setInterval(function(){try{ensure();draw()}catch(e){}},600);
+})();
+</script>
+
+<script>
+/* pack105 — task'ı hiç olmayan blokta (ör. Kadın Doğum) "task'ları oluştur" düğmesi */
+(function(){
+ var $=function(i){return document.getElementById(i)};
+ function T(i,t,m,k,ms){try{showToast(i,t,m||'',k||'ok',ms||2500)}catch(e){}}
+ function Z(x){return String(x||'').toLocaleLowerCase('tr').replace(/ı/g,'i').replace(/[^a-z0-9çğöşü]/g,'')}
+ function first(x){return String(x||'').toLocaleLowerCase('tr').split(/\s+/)[0]}
+ var SEC={'Dönem 4':/cerrahi|dahiliye|kad[ıi]n/i};
+ function src(){
+  var d=($('mt-donem')||{}).value,b=($('mt-blok')||{}).value;if(!d||!b)return null;
+  if(!/^D[öo]nem \d$/.test(d))return null;
+  var dk='D'+d.slice(-1);var arr=(typeof DONEM_DATA!=='undefined'&&DONEM_DATA[dk])||[];
+  var f=first(b);var blk=arr.find(function(x){return first(x.name)===f});
+  if(!blk||!blk.tasks||!blk.tasks.length||f==='pediatri')return null;
+  return {d:d,b:b,blk:blk};
+ }
+ function dbCount(s){return Object.values(tasks||{}).filter(function(t){return t&&t.donem===s.d&&t.blokName===s.b}).length}
+ function bar(){
+  var card=$('manual-task-card');if(!card)return;
+  var anchor=$('pk103-bar')||(card.querySelector('.mtc-list'));if(!anchor)return;
+  var el=$('pk105-bar');
+  if(!el){
+   el=document.createElement('div');el.id='pk105-bar';
+   el.style.cssText='display:none;margin:0 0 10px;padding:12px;border:1.5px dashed var(--pau-285c,#0072CE);border-radius:12px;background:var(--bg3,#f1f6fd);font-size:.84rem;color:var(--fg2,#475569)';
+   el.innerHTML='<div id="pk105-t" style="margin-bottom:8px"></div><button type="button" id="pk105-go" style="border:1.5px solid var(--pau-285c,#0072CE);background:var(--pau-285c,#0072CE);color:#fff;border-radius:999px;padding:8px 16px;font:inherit;font-weight:800;cursor:pointer"></button>';
+   anchor.parentNode.insertBefore(el,anchor);
+   $('pk105-go').onclick=go;
+  }
+  var s=(typeof isAdmin!=='undefined'&&isAdmin)?src():null;
+  var show=!!(s&&dbCount(s)===0);
+  el.style.display=show?'block':'none';
+  if(show){
+   var n=s.blk.tasks.length,sec=SEC[s.d]&&SEC[s.d].test(s.b);
+   $('pk105-t').textContent='Bu blokta henüz task kaydı yok (listede görünmemesinin sebebi bu). '+n+' task'+(sec?' + Seçmeli Task':'')+' otomatik oluşturulabilir.';
+   $('pk105-go').textContent='➕ Task\'ları oluştur ('+(n+(sec?1:0))+' hafta)';
+  }
+ }
+ function go(){
+  var s=src();if(!s||dbCount(s)>0)return;
+  var sec=SEC[s.d]&&SEC[s.d].test(s.b);
+  var names=(sec?['Seçmeli Task']:[]).concat(s.blk.tasks.map(function(t){return t.name}));
+  showConfirm('➕','Task\'lar oluşturulsun mu?',s.b+' için '+names.length+' task eklenecek (1. hafta '+names[0]+'). Sorumlu hocalar listedeki isimlere göre atanır; mail gönderilmez.','Evet, oluştur',async function(){
+   try{
+    var gid=null,gname=null;
+    try{var g=await fbGet('/blok-group-assignments/'+_dk(s.d)+'/'+_dk(s.b));if(g&&typeof g==='string'){gid=g;var gg=await fbGet('/donem-groups/'+_dk(s.d)+'/'+g);gname=(gg&&gg.name)||g}}catch(e){}
+    var base=Date.now(),made=0;
+    for(var i=0;i<names.length;i++){
+     var st=s.blk.tasks.find(function(t){return t.name===names[i]});
+     var em=[];try{if(st&&st.profs&&st.profs.length)em=_findProfEmailsByNames(st.profs)}catch(e){}
+     var id='task_'+(base+i);
+     var data={name:names[i],blokName:s.b,donem:s.d,modul:null,sorumluEmail:em[0]||'',sorumluEmails:em,ekipId:gid,ekipAdi:gname,pinReq:true,idReq:false,attDur:5,dur:90,createdAt:base+i};
+     await fbPut('/tasks/'+id,data);tasks[id]=data;made++;
+    }
+    try{await fbPut('/task-order/'+_dk(s.d)+'__'+_dk(s.b),names.map(Z))}catch(e){}
+    try{if(isAdmin)myTasks=Object.entries(tasks).map(function(x){return Object.assign({id:x[0]},x[1])})}catch(e){}
+    try{_fillTaskSelect()}catch(e){}try{_onMtBlokChange()}catch(e){}
+    try{renderTaskPanel()}catch(e){}
+    if(sec){var sid='task_'+base;setTimeout(function(){try{if(window._pk103Top)window._pk103Top(sid)}catch(e){}},1200)}
+    T('✅',made+' task oluşturuldu',s.b,'ok',3500);
+   }catch(e){T('❌','Yapılamadı',String(e&&e.message||e),'error',4000)}
+  });
+ }
+ setInterval(function(){try{bar()}catch(e){}},700);
+})();
+</script>
+
+<script>
+/* pack106 — TEK KAYNAK: /tasks kayıtları esas. Task ve Gruplar ekranı ile Manuel Ders ekranı ad, sorumlu ve sırayı karşılıklı eşitler. */
+(function(){
+ var MUTE=0,BUSY=false,FIRST={},SIGN='',ORD={};
+ function T(i,t,m,k,ms){try{showToast(i,t,m||'',k||'ok',ms||3000)}catch(e){}}
+ function Z(x){return String(x||'').toLocaleLowerCase('tr').replace(/ı/g,'i').replace(/[^a-z0-9çğöşü]/g,'')}
+ function first(x){return String(x||'').toLocaleLowerCase('tr').split(/\s+/)[0]}
+ function same(a,b,loose){a=Z(a);b=Z(b);if(!a||!b)return false;if(a===b)return true;return !!loose&&a.length>=5&&b.length>=5&&(a.indexOf(b)>=0||b.indexOf(a)>=0)}
+ function DK(d){return /^D[öo]nem \d$/.test(d||'')?'D'+d.slice(-1):''}
+ function DN(dk){return 'Dönem '+dk.slice(1)}
+ function bi(dk,blok){var a=(typeof DONEM_DATA!=='undefined'&&DONEM_DATA[dk])||[];return a.findIndex(function(b){return first(b.name)===first(blok)})}
+ function blokName(dk,b){var a=(typeof DONEM_DATA!=='undefined'&&DONEM_DATA[dk])||[];var n=a[b]&&a[b].name;if(!n)return '';var l=(typeof NT_BLOK_MAP!=='undefined'&&NT_BLOK_MAP[DN(dk)])||[];return l.find(function(x){return first(x)===first(n)})||''}
+ function mail(u){var p=professors&&professors[u];return p&&p.email?String(p.email):''}
+ function uidOf(e){e=String(e||'').toLowerCase();var k=Object.keys(professors||{}).find(function(u){return professors[u]&&String(professors[u].email||'').toLowerCase()===e});return k||''}
+ function toEmails(uids){var out=[],ok=true;(uids||[]).forEach(function(u){if(String(u).indexOf('_manual_')===0)return;var m=mail(u);if(m)out.push(m);else ok=false});return {list:out,ok:ok}}
+ function toUids(emails){var out=[],ok=true;(emails||[]).forEach(function(e){var u=uidOf(e);if(u)out.push(u);else ok=false});return {list:out,ok:ok}}
+ function uidsOf(d){return !d?[]:Array.isArray(d.uids)?d.uids:(d.uid?[d.uid]:[])}
+ function setEq(a,b){a=(a||[]).slice().sort().join('|');b=(b||[]).slice().sort().join('|');return a===b}
+ function refreshMy(){try{if(isAdmin)myTasks=Object.entries(tasks).map(function(x){return Object.assign({id:x[0]},x[1])})}catch(e){}}
+ async function W(fn){MUTE++;try{return await fn()}finally{MUTE--}}
+ function slotKey(s){if(!s)return '';var p=String(s).split('_');if(p[0]==='S')return p[1]+'_'+p[2];if(p[0]==='E')return 'ext_'+p[1]+'_'+p.slice(2).join('_');return ''}
+ function parse(s){var p=String(s||'').split('_');return {t:p[0],bi:+p[1],x:p.slice(2).join('_')}}
+ function taskBySlotKey(dk,key){var r=null;Object.keys(tasks||{}).forEach(function(id){var t=tasks[id];if(t&&t.slot&&t.donem===DN(dk)&&slotKey(t.slot)===key)r=id});return r}
+ function hasCourses(id){return Object.keys(courses||{}).some(function(k){return courses[k]&&courses[k].taskId===id})}
+
+ async function patchTask(id,patch){await W(function(){return fbPatch('/tasks/'+id,patch)});Object.assign(tasks[id],patch);refreshMy()}
+
+ /* ---- ilk eşitleme / bağlama ---- */
+ async function reconcile(dk,initial){
+  var D=DN(dk),ids=Object.keys(tasks||{}).filter(function(i){var t=tasks[i];return t&&t.donem===D&&bi(dk,t.blokName)>=0});
+  if(!ids.length)return 0;
+  var res=await Promise.all([fbGet('/donem-task-sorumlu/'+dk),fbGet('/donem-task-names/'+dk),fbGet('/donem-task-extra/'+dk)]);
+  var sor=res[0]||{},nm=res[1]||{},ex=res[2]||{},changed=0,conflicts=0;
+  var data=DONEM_DATA[dk];
+  var claimed={};ids.forEach(function(i){var t=tasks[i];if(t.slot&&t.slot[0]==='S')claimed[bi(dk,t.blokName)+'_'+parse(t.slot).x]=1});
+  function sname(b,ti){return nm[b+'_'+ti]||data[b].tasks[ti].name}
+  /* 1) bağlantısı olmayanları bağla / ekstra olarak yansıt */
+  for(var n=0;n<ids.length;n++){
+   var id=ids[n],t=tasks[id];if(t.slot)continue;
+   var b=bi(dk,t.blokName),found=-1;
+   for(var pass=0;pass<2&&found<0;pass++)data[b].tasks.forEach(function(st,ti){if(found<0&&!claimed[b+'_'+ti]&&(same(sname(b,ti),t.name,pass===1)||(t.origName&&same(sname(b,ti),t.origName,pass===1))))found=ti});
+   var slot;
+   if(found>=0){slot='S_'+b+'_'+found;claimed[b+'_'+found]=1}
+   else{slot='E_'+b+'_'+id;
+    var e=(ex[b]||{})[id];
+    if(!e){e={name:t.name,createdAt:(t.createdAt||Date.now())-1e12,dbId:id};await W(function(){return fbPut('/donem-task-extra/'+dk+'/'+b+'/'+id,e)});ex[b]=ex[b]||{};ex[b][id]=e;
+     try{window._tsExtraTasksData=window._tsExtraTasksData||{};(window._tsExtraTasksData[dk]=window._tsExtraTasksData[dk]||{});(window._tsExtraTasksData[dk][b]=window._tsExtraTasksData[dk][b]||{})[id]=e}catch(x){}}
+   }
+   await patchTask(id,{slot:slot});changed++;
+  }
+  /* 2) bağlı çiftlerde ad ve sorumlu */
+  for(var m=0;m<ids.length;m++){
+   var tid=ids[m],tk=tasks[tid];if(!tk||!tk.slot)continue;
+   var p=parse(tk.slot),key=slotKey(tk.slot);
+   /* ad */
+   var cur=p.t==='S'?sname(p.bi,+p.x):((ex[p.bi]||{})[p.x]||{}).name;
+   if(cur&&cur!==tk.name&&initial){
+    if(p.t==='S'){await W(function(){return fbPatch('/donem-task-names/'+dk,(function(){var o={};o[p.bi+'_'+p.x]=tk.name;return o})())});nm[p.bi+'_'+p.x]=tk.name;try{DONEM_DATA[dk][p.bi].tasks[+p.x].name=tk.name}catch(e){}}
+    else{await W(function(){return fbPatch('/donem-task-extra/'+dk+'/'+p.bi+'/'+p.x,{name:tk.name})});try{window._tsExtraTasksData[dk][p.bi][p.x].name=tk.name}catch(e){}}
+    changed++;
+   }
+   /* sorumlu */
+   var su=uidsOf(sor[key]),db=toUids(tk.sorumluEmails||(tk.sorumluEmail?[tk.sorumluEmail]:[]));
+   if(!db.ok)continue;
+   var dbL=db.list;
+   if(setEq(su,dbL))continue;
+   if(!dbL.length&&su.length){var em=toEmails(su);if(em.ok&&em.list.length){await patchTask(tid,{sorumluEmails:em.list,sorumluEmail:em.list[0]});changed++}}
+   else if(dbL.length&&!su.length){await W(function(){return fbPut('/donem-task-sorumlu/'+dk+'/'+key,{uids:dbL})});sor[key]={uids:dbL};(_tsSorumluData[dk]=_tsSorumluData[dk]||{})[key]={uids:dbL};changed++}
+   else if(initial){
+    try{await W(function(){return fbPut('/settings/syncBackup/'+Date.now()+'_'+key,{dk:dk,key:key,static:sor[key]||null,db:dbL,task:tk.name})})}catch(e){}
+    await W(function(){return fbPut('/donem-task-sorumlu/'+dk+'/'+key,{uids:dbL})});sor[key]={uids:dbL};(_tsSorumluData[dk]=_tsSorumluData[dk]||{})[key]={uids:dbL};conflicts++;changed++;
+   }
+  }
+  if(conflicts)T('🔁',conflicts+' görevde sorumlu farklıydı','Manuel kayıt esas alındı; eski değer yedeklendi.','warn',6000);
+  return changed;
+ }
+ function sig(){return Object.keys(tasks||{}).map(function(i){var t=tasks[i]||{};return i+(t.slot?'1':'0')}).sort().join(',')}
+ async function tick(){
+  if(BUSY||typeof isAdmin==='undefined'||!isAdmin)return;
+  if(!tasks||!Object.keys(tasks).length||!professors||!Object.keys(professors).length)return;
+  var s=sig();if(s===SIGN&&FIRST.D4&&FIRST.D5)return;
+  BUSY=true;
+  try{
+   var ch=0;
+   for(var k=0;k<2;k++){var dk=['D4','D5'][k];var ini=!FIRST[dk];ch+=await reconcile(dk,ini);FIRST[dk]=1}
+   SIGN=sig();
+   if(ch){T('🔗','Task kayıtları eşitlendi',ch+' kayıt bağlandı','ok',3000);try{if(typeof curView!=='undefined'&&document.getElementById('task-sorumlu-wrap'))renderTaskSorumluTab('D4')}catch(e){}}
+  }catch(e){console.warn('pk106',e)}finally{BUSY=false}
+ }
+ setInterval(function(){tick()},4000);
+
+ /* ---- canlı eşitleme: yazma kancası ---- */
+ var Q=[];
+ window._pk106Hook=function(method,path,data){
+  if(MUTE>0)return;
+  if(!/^\/(donem-task-(sorumlu|names|extra)|tasks)\//.test(path))return;
+  Q.push({m:method,p:path,d:data});if(Q.length===1)setTimeout(drain,350);
+ };
+ async function drain(){
+  while(Q.length){
+   var ev=Q.shift();
+   try{await handle(ev)}catch(e){console.warn('pk106 hook',e)}
+  }
+ }
+ async function handle(ev){
+  var m,p=ev.p,d=ev.d;
+  /* Task ve Gruplar -> sorumlu */
+  if((m=/^\/donem-task-sorumlu\/(D\d)\/([^\/]+)$/.exec(p))){
+   var id=taskBySlotKey(m[1],m[2]);if(!id)return;
+   var u=ev.m==='DELETE'?[]:uidsOf(d),em=toEmails(u);if(!em.ok&&u.length)return;
+   await patchTask(id,{sorumluEmails:em.list,sorumluEmail:em.list[0]||''});return;
+  }
+  /* Task ve Gruplar -> ad */
+  if((m=/^\/donem-task-names\/(D\d)$/.exec(p))&&d){
+   var ks=Object.keys(d);
+   for(var i=0;i<ks.length;i++){var id2=taskBySlotKey(m[1],ks[i]);if(!id2)continue;var v=d[ks[i]];
+    await patchTask(id2,{name:v});
+    var cs=Object.keys(courses||{}).filter(function(c){return courses[c]&&courses[c].taskId===id2});
+    for(var j=0;j<cs.length;j++){await W(function(){return fbPatch('/courses/'+cs[j],{taskName:v})});courses[cs[j]].taskName=v}
+   }
+   return;
+  }
+  /* Task ve Gruplar'da yeni ekstra task -> /tasks'a kaydet */
+  if((m=/^\/donem-task-extra\/(D\d)\/(\d+)\/([^\/]+)$/.exec(p))){
+   var dk=m[1],b=+m[2],eid=m[3];
+   if(ev.m==='DELETE'){
+    var tid=taskBySlotKey(dk,'ext_'+b+'_'+eid);if(!tid)return;
+    if(hasCourses(tid)){var back=tasks[tid];await W(function(){return fbPut('/donem-task-extra/'+dk+'/'+b+'/'+eid,{name:back.name,createdAt:(back.createdAt||Date.now())-1e12,dbId:tid})});T('⚠️','Silinemedi','"'+back.name+'" içinde ders var. Önce dersleri taşıyın.','warn',5000);try{renderTaskSorumluTab(dk)}catch(e){}return}
+    try{await W(function(){return fbPut('/settings/taskDeleteBackup/'+tid,{task:tasks[tid],at:Date.now()})})}catch(e){}
+    await W(function(){return fbDel('/tasks/'+tid)});delete tasks[tid];refreshMy();return;
+   }
+   if(!d||d.dbId)return;
+   var bn=blokName(dk,b);if(!bn)return;
+   var nid='task_'+Date.now();
+   var rec={name:d.name,blokName:bn,donem:DN(dk),modul:null,sorumluEmail:'',sorumluEmails:[],ekipId:null,ekipAdi:null,pinReq:true,idReq:false,attDur:5,dur:90,createdAt:Date.now(),slot:'E_'+b+'_'+eid};
+   try{var g=await fbGet('/blok-group-assignments/'+_dk(DN(dk))+'/'+_dk(bn));if(g&&typeof g==='string'){rec.ekipId=g}}catch(e){}
+   await W(function(){return fbPut('/tasks/'+nid,rec)});tasks[nid]=rec;refreshMy();
+   await W(function(){return fbPatch('/donem-task-extra/'+dk+'/'+b+'/'+eid,{dbId:nid})});
+   try{window._tsExtraTasksData[dk][b][eid].dbId=nid}catch(e){}
+   try{_fillTaskSelect()}catch(e){}
+   return;
+  }
+  /* Manuel ekran -> Task ve Gruplar */
+  if((m=/^\/tasks\/([^\/]+)$/.exec(p))){
+   var id3=m[1];
+   if(ev.m==='DELETE'){var old=null;/* silinen: yansımayı temizle */
+    try{var all=await fbGet('/donem-task-extra');Object.keys(all||{}).forEach(function(dk2){Object.keys(all[dk2]||{}).forEach(function(b2){if(all[dk2][b2]&&all[dk2][b2][id3])old={dk:dk2,b:b2}})})}catch(e){}
+    if(old){await W(function(){return fbDel('/donem-task-extra/'+old.dk+'/'+old.b+'/'+id3)});try{delete window._tsExtraTasksData[old.dk][old.b][id3]}catch(e){}await W(function(){return fbDel('/donem-task-sorumlu/'+old.dk+'/ext_'+old.b+'_'+id3)}).catch(function(){})}
+    return;
+   }
+   var t=tasks[id3];if(!t){return}
+   if(ev.m==='PUT'&&!t.slot){FIRST.D4=1;FIRST.D5=1;SIGN='';setTimeout(tick,300);return}
+   if(!t.slot)return;
+   var dk3=DK(t.donem);if(!dk3)return;var q=parse(t.slot),key=slotKey(t.slot);
+   /* ad */
+   var curName=q.t==='S'?(((await fbGet('/donem-task-names/'+dk3))||{})[q.bi+'_'+q.x]||DONEM_DATA[dk3][q.bi].tasks[+q.x].name):((await fbGet('/donem-task-extra/'+dk3+'/'+q.bi+'/'+q.x))||{}).name;
+   if(t.name&&curName!==t.name){
+    if(q.t==='S'){await W(function(){var o={};o[q.bi+'_'+q.x]=t.name;return fbPatch('/donem-task-names/'+dk3,o)});try{DONEM_DATA[dk3][q.bi].tasks[+q.x].name=t.name}catch(e){}}
+    else{await W(function(){return fbPatch('/donem-task-extra/'+dk3+'/'+q.bi+'/'+q.x,{name:t.name})});try{window._tsExtraTasksData[dk3][q.bi][q.x].name=t.name}catch(e){}}
+   }
+   /* sorumlu */
+   var db=toUids(t.sorumluEmails||(t.sorumluEmail?[t.sorumluEmail]:[]));
+   if(db.ok){var stU=uidsOf(((await fbGet('/donem-task-sorumlu/'+dk3+'/'+key))||null));
+    if(!setEq(stU,db.list)){await W(function(){return db.list.length?fbPut('/donem-task-sorumlu/'+dk3+'/'+key,{uids:db.list}):fbDel('/donem-task-sorumlu/'+dk3+'/'+key)});(_tsSorumluData[dk3]=_tsSorumluData[dk3]||{})[key]=db.list.length?{uids:db.list}:undefined;if(!db.list.length)delete _tsSorumluData[dk3][key]}}
+   try{if(document.getElementById('task-sorumlu-wrap'))renderTaskSorumluTab(dk3)}catch(e){}
+  }
+ }
+
+ /* ---- sıra: Task ve Gruplar, /task-order'ı kullanır ---- */
+ function tokey(dk,b){var bn=blokName(dk,b);return bn?_dk(DN(dk))+'__'+_dk(bn):''}
+ function sn(dk,b,ti,nm){return (nm&&nm[b+'_'+ti])||DONEM_DATA[dk][b].tasks[ti].name}
+ async function applyOrderStatic(dk){
+  var nm=(await fbGet('/donem-task-names/'+dk))||{};
+  var data=DONEM_DATA[dk]||[];
+  window._tsTaskOrder=window._tsTaskOrder||{};
+  for(var b=0;b<data.length;b++){
+   var k=tokey(dk,b);if(!k)continue;
+   var arr=(window._pk87Saved&&window._pk87Saved[k])||(await fbGet('/task-order/'+k));arr=Array.isArray(arr)?arr:(arr&&typeof arr==='object'?Object.values(arr):[]);
+   ORD[k]=arr;if(!arr.length)continue;
+   var ix=data[b].tasks.map(function(_,i){return i});
+   var rank=function(i){var n=sn(dk,b,i,nm),r=arr.findIndex(function(z){return same(z,n,false)});if(r<0)r=arr.findIndex(function(z){return same(z,n,true)});return r<0?1e6:r};
+   ix.sort(function(a,c){return rank(a)-rank(c)||a-c});
+   window._tsTaskOrder[dk+'_'+b]=ix;
+  }
+ }
+ var _r=window.renderTaskSorumluTab;
+ if(typeof _r==='function'){
+  window.renderTaskSorumluTab=async function(dk){
+   try{if(window._pk106Pending)await window._pk106Pending}catch(e){}
+   try{await applyOrderStatic(dk)}catch(e){}
+   return _r.apply(this,arguments);
+  };
+ }
+ /* Task ve Gruplar'da ▲▼ -> /task-order'a yaz */
+ window._pk106Order=function(dk,b){window._pk106Pending=_ord(dk,b);return window._pk106Pending};
+ async function _ord(dk,b){
+  try{
+   var k=tokey(dk,b);if(!k)return;
+   var nm=(await fbGet('/donem-task-names/'+dk))||{};
+   var ord=window._tsTaskOrder[dk+'_'+b]||[];
+   var names=ord.map(function(i){return Z(sn(dk,b,i,nm))});
+   var old=(ORD[k]||[]).slice();
+   var isStatic=function(z){return names.some(function(n){return same(n,z,true)})};
+   var res=[],slots=[];
+   if(old.length){old.forEach(function(z,i){if(!isStatic(z))res[i]=z});
+    var qi=0;for(var i=0;i<old.length;i++){if(res[i]===undefined)res[i]=null}
+    var pos=[];res.forEach(function(z,i){if(z===null)pos.push(i)});
+    var idx=0;names.forEach(function(n){if(idx<pos.length)res[pos[idx++]]=n;else res.push(n)});
+    res=res.filter(function(z){return z!=null})}
+   else{var sec=Object.keys(tasks||{}).map(function(i){return tasks[i]}).filter(function(t){return t&&t.donem===DN(dk)&&blokName(dk,b)===t.blokName&&/se[çc]meli/i.test(t.name||'')&&!isStatic(Z(t.name))}).map(function(t){return Z(t.name)});res=sec.concat(names)}
+   ORD[k]=res;
+   await W(function(){return fbPut('/task-order/'+k,res)});
+   try{if(window._pk87Saved){window._pk87Saved[k]=res;window._pk87Apply&&window._pk87Apply()}}catch(e){}
+  }catch(e){T('⚠️','Sıra kaydedilemedi',String(e&&e.message||e),'warn',3500)}
+ }
+})();
+</script>
+
+<script>
+/* pack107 — HOCA MERKEZİ: /professors tek kaynak. Kopyalar (task, yetki, ders) otomatik tazelenir; "Veri sağlığı" paneli. */
+(function(){
+ var $=function(i){return document.getElementById(i)};
+ var E=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+ function T(i,t,m,k,ms){try{showToast(i,t,m||'',k||'ok',ms||3500)}catch(e){}}
+ function L(e){return String(e||'').trim().toLowerCase()}
+ function N(x){return String(x||'').toLocaleLowerCase('tr').replace(/ı/g,'i').replace(/ğ/g,'g').replace(/ü/g,'u').replace(/ş/g,'s').replace(/ö/g,'o').replace(/ç/g,'c').replace(/[^a-z0-9]/g,'')}
+ function profs(){return Object.keys(professors||{}).filter(function(u){return professors[u]&&typeof professors[u]==='object'&&(professors[u].name||professors[u].email)}).map(function(u){return Object.assign({_uid:u},professors[u])})}
+ function byEmail(e){e=L(e);if(!e)return null;return profs().find(function(p){return L(p.email)===e})||null}
+ function find(uid,email){if(uid&&professors&&professors[uid]&&professors[uid].name)return Object.assign({_uid:uid},professors[uid]);return byEmail(email)}
+ var PKH=window.PKH={
+  find:find,
+  disp:function(uid,email,fb){var p=find(uid,email);try{return p?(profFullName(p)||p.name||p.email):(fb||email||'')}catch(e){return fb||email||''}}
+ };
+
+ /* ---------- 1) Değişiklik izleyici: e-posta/ad/ünvan değişince kopyaları güncelle ---------- */
+ var SNAP=null,BUSY=false;
+ function snap(){var s={};profs().forEach(function(p){s[p._uid]={e:L(p.email),n:p.name||'',u:p.unvan||''}});return s}
+ async function refreshCopies(uid,oldE){
+  var p=find(uid,null);if(!p)return {t:0,r:0,c:0};
+  var newE=p.email||'',res={t:0,r:0,c:0};
+  /* tasklar: e-posta */
+  if(oldE&&oldE!==L(newE)){
+   var ids=Object.keys(tasks||{});
+   for(var i=0;i<ids.length;i++){var t=tasks[ids[i]];if(!t)continue;var arr=(t.sorumluEmails||[]).slice(),ch=false;
+    arr=arr.map(function(x){if(L(x)===oldE){ch=true;return newE}return x});
+    var se=t.sorumluEmail;if(L(se)===oldE){se=newE;ch=true}
+    if(ch){var patch={sorumluEmails:arr,sorumluEmail:se||arr[0]||''};await fbPatch('/tasks/'+ids[i],patch);Object.assign(t,patch);res.t++}}
+   try{if(isAdmin)myTasks=Object.entries(tasks).map(function(x){return Object.assign({id:x[0]},x[1])})}catch(e){}
+  }
+  /* yetkiler */
+  try{var ra=(await fbGet('/roleAssign'))||{};var rk=Object.keys(ra);
+   for(var j=0;j<rk.length;j++){var r=ra[rk[j]];if(!r)continue;var hit=oldE?L(r.email)===oldE:L(r.email)===L(newE);
+    if(hit&&(L(r.email)!==L(newE)||r.email!==newE||(p.name&&r.name!==p.name))){await fbPatch('/roleAssign/'+rk[j],{email:newE,name:p.name||newE});res.r++}}}catch(e){}
+  /* dersler */
+  try{var ck=Object.keys(courses||{});
+   for(var k=0;k<ck.length;k++){var c=courses[ck[k]];if(!c)continue;
+    var mine=c.sorumlulUid===uid||(oldE&&L(c.sorumlulEmail)===oldE)||(!oldE&&L(c.sorumlulEmail)===L(newE));
+    if(!mine)continue;
+    var nn=(typeof profFullName==='function'?profFullName(p):p.name)||p.name||'';
+    if(c.sorumlulEmail!==newE||c.sorumlulName!==nn||c.sorumlulUid!==uid){var cp={sorumlulUid:uid,sorumlulEmail:newE,sorumlulName:nn};await fbPatch('/courses/'+ck[k],cp);Object.assign(c,cp);res.c++}}}catch(e){}
+  /* izinli e-posta listesi */
+  try{if(oldE&&oldE!==L(newE)&&window.PKA&&PKA.keyOf){var ok=await fbGet('/profEmails/'+PKA.keyOf(oldE));if(ok){await fbDel('/profEmails/'+PKA.keyOf(oldE));await fbPut('/profEmails/'+PKA.keyOf(newE),{email:newE,at:Date.now(),by:'sync'})}}}catch(e){}
+  return res;
+ }
+ async function watch(){
+  if(BUSY||typeof isAdmin==='undefined'||!isAdmin)return;
+  if(!professors||!Object.keys(professors).length)return;
+  var now=snap();
+  if(!SNAP){SNAP=now;return}
+  BUSY=true;
+  try{
+   var tot={t:0,r:0,c:0},n=0;
+   var ids=Object.keys(now);
+   for(var i=0;i<ids.length;i++){var u=ids[i],a=SNAP[u],b=now[u];if(!a)continue;
+    if(a.e!==b.e||a.n!==b.n||a.u!==b.u){
+     var r=await refreshCopies(u,a.e!==b.e?a.e:'');tot.t+=r.t;tot.r+=r.r;tot.c+=r.c;n++}}
+   SNAP=snap();
+   if(n&&(tot.t+tot.r+tot.c))T('🔁','Hoca bilgisi her yerde güncellendi',tot.t+' task, '+tot.r+' yetki, '+tot.c+' ders','ok',4500);
+  }catch(e){console.warn('pk107',e)}finally{BUSY=false}
+ }
+ setInterval(watch,5000);
+
+ /* ---------- 2) Veri sağlığı ---------- */
+ async function audit(){
+  var P=profs(),out={dup:[],noUnvan:[],noMail:[],orphan:{},stale:0};
+  var byE={},byN={};
+  P.forEach(function(p){var e=L(p.email);if(e)(byE[e]=byE[e]||[]).push(p);var n=N(p.name);if(n)(byN[n]=byN[n]||[]).push(p);
+   if(!p.unvan)out.noUnvan.push(p);if(!p.email)out.noMail.push(p)});
+  var seen={};
+  [byE,byN].forEach(function(M){Object.keys(M).forEach(function(k){var g=M[k];if(g.length>1){var key=g.map(function(x){return x._uid}).sort().join('|');if(!seen[key]){seen[key]=1;out.dup.push(g)}}})});
+  var known={};P.forEach(function(p){if(p.email)known[L(p.email)]=p});
+  function add(e,where){var l=L(e);if(!l||known[l])return;var o=out.orphan[l]=out.orphan[l]||{email:e,where:{}};o.where[where]=(o.where[where]||0)+1}
+  Object.keys(tasks||{}).forEach(function(i){var t=tasks[i];if(!t)return;(t.sorumluEmails||[]).forEach(function(e){add(e,'task')});if(t.sorumluEmail&&!(t.sorumluEmails||[]).length)add(t.sorumluEmail,'task')});
+  Object.keys(courses||{}).forEach(function(i){var c=courses[i];if(c&&c.sorumlulEmail)add(c.sorumlulEmail,'ders')});
+  try{var ra=(await fbGet('/roleAssign'))||{};Object.keys(ra).forEach(function(k){if(ra[k]&&ra[k].email)add(ra[k].email,'yetki')})}catch(e){}
+  /* eski harf biçimi / eski ad kopyaları */
+  Object.keys(tasks||{}).forEach(function(i){var t=tasks[i];if(!t)return;(t.sorumluEmails||[]).forEach(function(e){var p=known[L(e)];if(p&&p.email!==e)out.stale++})});
+  Object.keys(courses||{}).forEach(function(i){var c=courses[i];if(!c)return;var p=c.sorumlulUid&&professors[c.sorumlulUid]?Object.assign({_uid:c.sorumlulUid},professors[c.sorumlulUid]):(c.sorumlulEmail?known[L(c.sorumlulEmail)]:null);if(!p)return;
+   var nn=(typeof profFullName==='function'?profFullName(p):p.name)||p.name||'';if((p.email&&c.sorumlulEmail!==p.email)||(nn&&c.sorumlulName!==nn))out.stale++});
+  return out;
+ }
+ async function fixStale(){
+  var P=profs(),known={};P.forEach(function(p){if(p.email)known[L(p.email)]=p});
+  var t=0,c=0;
+  var ids=Object.keys(tasks||{});
+  for(var i=0;i<ids.length;i++){var tk=tasks[ids[i]];if(!tk)continue;var ch=false;
+   var arr=(tk.sorumluEmails||[]).map(function(e){var p=known[L(e)];if(p&&p.email!==e){ch=true;return p.email}return e});
+   var se=tk.sorumluEmail,sp=known[L(se)];if(sp&&sp.email!==se){se=sp.email;ch=true}
+   if(ch){var pa={sorumluEmails:arr,sorumluEmail:se||arr[0]||''};await fbPatch('/tasks/'+ids[i],pa);Object.assign(tk,pa);t++}}
+  var ck=Object.keys(courses||{});
+  for(var k=0;k<ck.length;k++){var cr=courses[ck[k]];if(!cr)continue;
+   var p=cr.sorumlulUid&&professors[cr.sorumlulUid]?Object.assign({_uid:cr.sorumlulUid},professors[cr.sorumlulUid]):(cr.sorumlulEmail?known[L(cr.sorumlulEmail)]:null);if(!p)continue;
+   var nn=(typeof profFullName==='function'?profFullName(p):p.name)||p.name||'';
+   if((p.email&&cr.sorumlulEmail!==p.email)||(nn&&cr.sorumlulName!==nn)){var cp={sorumlulUid:p._uid,sorumlulEmail:p.email||cr.sorumlulEmail,sorumlulName:nn};await fbPatch('/courses/'+ck[k],cp);Object.assign(cr,cp);c++}}
+  try{if(isAdmin)myTasks=Object.entries(tasks).map(function(x){return Object.assign({id:x[0]},x[1])})}catch(e){}
+  try{var ra=(await fbGet('/roleAssign'))||{};var rk=Object.keys(ra);for(var j=0;j<rk.length;j++){var r=ra[rk[j]],pp=r&&known[L(r.email)];if(pp&&(r.email!==pp.email||(pp.name&&r.name!==pp.name)))await fbPatch('/roleAssign/'+rk[j],{email:pp.email,name:pp.name||pp.email})}}catch(e){}
+  return {t:t,c:c};
+ }
+ async function remap(oldL,uid){
+  var p=find(uid,null);if(!p||!p.email)return 0;var n=0,newE=p.email;
+  var ids=Object.keys(tasks||{});
+  for(var i=0;i<ids.length;i++){var tk=tasks[ids[i]];if(!tk)continue;var ch=false;
+   var arr=(tk.sorumluEmails||[]).map(function(e){if(L(e)===oldL){ch=true;return newE}return e});
+   var se=tk.sorumluEmail;if(L(se)===oldL){se=newE;ch=true}
+   if(ch){var pa={sorumluEmails:arr,sorumluEmail:se||arr[0]||''};await fbPatch('/tasks/'+ids[i],pa);Object.assign(tk,pa);n++}}
+  var ck=Object.keys(courses||{});
+  for(var k=0;k<ck.length;k++){var cr=courses[ck[k]];if(cr&&L(cr.sorumlulEmail)===oldL){var cp={sorumlulUid:uid,sorumlulEmail:newE,sorumlulName:(typeof profFullName==='function'?profFullName(p):p.name)||p.name};await fbPatch('/courses/'+ck[k],cp);Object.assign(cr,cp);n++}}
+  try{var ra=(await fbGet('/roleAssign'))||{};Object.keys(ra).forEach(function(rk){});
+   var rk=Object.keys(ra);for(var j=0;j<rk.length;j++){var r=ra[rk[j]];if(r&&L(r.email)===oldL){await fbPatch('/roleAssign/'+rk[j],{email:newE,name:p.name||newE});n++}}}catch(e){}
+  try{if(isAdmin)myTasks=Object.entries(tasks).map(function(x){return Object.assign({id:x[0]},x[1])})}catch(e){}
+  return n;
+ }
+ async function render(){
+  var box=$('pk107-body');if(!box)return;
+  box.innerHTML='<span class="spin"></span> Taranıyor…';
+  var a;try{a=await audit()}catch(e){box.textContent='Taranamadı: '+(e&&e.message||e);return}
+  var row=function(ok,txt){return '<div style="margin:6px 0;font-size:.84rem">'+(ok?'✅ ':'⚠️ ')+txt+'</div>'};
+  var names=function(l,n){return l.slice(0,n).map(function(p){return E(p.name||p.email)}).join(', ')+(l.length>n?' …':'')};
+  var h='';
+  h+=row(!a.dup.length,a.dup.length?'<b>'+a.dup.length+'</b> tekrarlı hoca kaydı: '+a.dup.slice(0,6).map(function(g){return E(g[0].name||g[0].email)+' ('+g.length+')'}).join(', ')+(a.dup.length>6?' …':'')+' <span style="color:var(--fg3)">— Hocalar sekmesindeki "tekrarlı kayıtlar" aracıyla birleştirin.</span>':'Tekrarlı hoca kaydı yok');
+  h+=row(!a.noUnvan.length,a.noUnvan.length?'<b>'+a.noUnvan.length+'</b> hocanın ünvanı yok: '+names(a.noUnvan,8):'Tüm hocaların ünvanı var');
+  h+=row(!a.noMail.length,a.noMail.length?'<b>'+a.noMail.length+'</b> hocanın e-postası yok: '+names(a.noMail,8):'Tüm hocaların e-postası var');
+  var ok=Object.keys(a.orphan);
+  if(!ok.length)h+=row(true,'Task, ders ve yetkilerdeki tüm e-postalar bir hocaya bağlı');
+  else{
+   h+=row(false,'<b>'+ok.length+'</b> e-posta hiçbir hocayla eşleşmiyor. Doğru hocayı seçip düzeltin:');
+   var opts='<option value="">Hoca seç…</option>'+profs().sort(function(x,y){return String(x.name).localeCompare(String(y.name),'tr')}).map(function(p){return '<option value="'+E(p._uid)+'">'+E((typeof profFullName==='function'?profFullName(p):p.name)||p.email)+'</option>'}).join('');
+   h+=ok.slice(0,25).map(function(k,i){var o=a.orphan[k];return '<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0 4px 22px;font-size:.82rem"><code>'+E(o.email)+'</code><span style="color:var(--fg3)">('+Object.keys(o.where).map(function(w){return w+' '+o.where[w]}).join(', ')+')</span><select data-o="'+E(k)+'" style="max-width:260px">'+opts+'</select><button type="button" class="btn bg bsm" data-fix="'+E(k)+'">Düzelt</button></div>'}).join('');
+   if(ok.length>25)h+='<div style="margin-left:22px;font-size:.78rem;color:var(--fg3)">… ve '+(ok.length-25)+' tane daha</div>';
+  }
+  h+=row(!a.stale,a.stale?'<b>'+a.stale+'</b> kayıtta eski ad/e-posta kopyası var. <button type="button" class="btn bp bsm" id="pk107-fix">Hepsini hoca kaydına göre güncelle</button>':'Kopyalar güncel');
+  box.innerHTML=h;
+  var f=$('pk107-fix');if(f)f.onclick=async function(){f.disabled=true;try{var r=await fixStale();T('✅','Güncellendi',r.t+' task, '+r.c+' ders','ok',4000);render()}catch(e){T('❌','Yapılamadı',String(e&&e.message||e),'error',4000);f.disabled=false}};
+  [].forEach.call(box.querySelectorAll('[data-fix]'),function(b){b.onclick=async function(){
+   var k=b.getAttribute('data-fix'),sel=box.querySelector('select[data-o="'+k.replace(/"/g,'\\"')+'"]');if(!sel||!sel.value){T('ℹ️','Önce hoca seçin','','info',2200);return}
+   var p=find(sel.value,null);
+   showConfirm('🔁','E-posta düzeltilsin mi?','"'+k+'" yazan her yer (task, ders, yetki) "'+(p&&p.email)+'" olarak değişecek.','Evet, düzelt',async function(){
+    try{var n=await remap(k,sel.value);T('✅','Düzeltildi',n+' kayıt','ok',3500);render()}catch(e){T('❌','Yapılamadı',String(e&&e.message||e),'error',4000)}})
+  }});
+ }
+ setInterval(function(){
+  try{
+   var p=$('stpanel-yedek');if(!p||!p.offsetParent||!p.firstChild||$('pk107-hc'))return;
+   if(typeof isAdmin==='undefined'||!isAdmin)return;
+   var d=document.createElement('div');d.id='pk107-hc';d.className='card';d.style.marginTop='12px';
+   d.innerHTML='<h3 style="margin:0 0 6px">🧭 Hoca veri sağlığı</h3><div style="font-size:.82rem;color:var(--fg3);margin-bottom:8px">Hoca bilgisinin tek kaynağı "Hocalar" listesidir. Burada task, ders ve yetkilerdeki kopyaların bu listeyle uyumunu kontrol edebilirsiniz.</div><button type="button" class="btn bg bsm" id="pk107-go">🔍 Tara</button><div id="pk107-body" style="margin-top:10px"></div>';
+   p.appendChild(d);$('pk107-go').onclick=render;
+  }catch(e){}
+ },900);
+})();
+</script>
+
+<style id="pk108-css">
+.pk108-dial{margin:6px 0 12px}
+.pk108-dial .lb{font-size:.82rem;font-weight:700;margin-bottom:6px}
+.pk108-dial .lb small{font-weight:400;color:var(--fg3)}
+.pk108-face{position:relative;width:230px;height:230px;margin:0 auto;border-radius:50%;border:2px solid var(--border,#cbd5e1);background:var(--bg2,#f1f5f9)}
+.pk108-face button{position:absolute;width:42px;height:42px;margin:-21px 0 0 -21px;border-radius:50%;border:1.5px solid var(--border,#cbd5e1);background:var(--bg-card,#fff);color:var(--fg,#1e293b);font:inherit;font-weight:800;font-size:.95rem;cursor:pointer;padding:0}
+.pk108-face button.ok{background:#16a34a;border-color:#16a34a;color:#fff}
+.pk108-face button.bad{background:#dc2626;border-color:#dc2626;color:#fff}
+.pk108-msg{font-size:.78rem;text-align:center;margin-top:6px;min-height:1.1em}
+</style>
+<script>
+/* pack108 — HALKA KODU: projeksiyondaki halkada yanan numara; öğrenci telefondaki saat yüzünde aynı numaraya dokunur (ekstra doğrulama). */
+(function(){
+ var $=function(i){return document.getElementById(i)};
+ var MS=10000,PH=2500,POS=12,NS='http://www.w3.org/2000/svg';
+ function slot(off){return Math.floor((Date.now()-PH)/MS)+(off||0)}
+ async function pos(code,off){
+  var enc=new TextEncoder().encode('rg|'+code+'|'+slot(off));
+  var buf=await crypto.subtle.digest('SHA-256',enc);
+  return new DataView(buf).getUint8(0)%POS;
+ }
+ window.computeRingPos=pos;
+ /* ---------- hoca tarafı: halka üstünde 12 numara, yanan = geçerli ---------- */
+ var LIT=-1,LASTBEAT=0;
+ var ON=true;
+ function want(){var c=$('new-ringreq');return ON&&!!(c&&c.checked)}
+ setInterval(function(){try{var c=$('new-ringreq'),r=$('new-ring-row');if(r)r.style.display=ON?'':'none';
+  if(c&&!c.getAttribute('data-r')){c.setAttribute('data-r','1');try{c.checked=localStorage.getItem('pk108_sel')==='1'}catch(e){}c.addEventListener('change',function(){try{localStorage.setItem('pk108_sel',c.checked?'1':'0')}catch(e){}})}}catch(e){}},700);
+ async function loadOn(){try{var v=await fbGet('/settings/ringEnabled');ON=(v!==false)}catch(e){}}
+ loadOn();setInterval(loadOn,60000);
+ window._pk108On=function(){return ON};
+ function ensureDots(svgId,cx,cy,r,fs,rad){
+  var svg=$(svgId);if(!svg)return null;
+  var g=svg.querySelector('.pk108-g');
+  if(!g){
+   g=document.createElementNS(NS,'g');g.setAttribute('class','pk108-g');
+   for(var i=0;i<POS;i++){
+    var a=i*Math.PI*2/POS,x=cx+r*Math.sin(a),y=cy-r*Math.cos(a);
+    var c=document.createElementNS(NS,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',rad);c.setAttribute('data-i',i);
+    var t=document.createElementNS(NS,'text');t.setAttribute('x',x);t.setAttribute('y',y);t.setAttribute('text-anchor','middle');t.setAttribute('dominant-baseline','central');t.setAttribute('font-size',fs);t.setAttribute('font-weight','800');t.setAttribute('data-t',i);t.textContent=i===0?12:i;
+    g.appendChild(c);g.appendChild(t);
+   }
+   svg.appendChild(g);
+  }
+  return g;
+ }
+ function paint(g,lit,rad){
+  [].forEach.call(g.querySelectorAll('circle'),function(c){var on=+c.getAttribute('data-i')===lit;c.setAttribute('fill',on?'#facc15':'#0b1d3a');c.setAttribute('stroke',on?'#fff':'rgba(255,255,255,.55)');c.setAttribute('stroke-width',on?'4':'2');c.setAttribute('r',on?rad*1.35:rad)});
+  [].forEach.call(g.querySelectorAll('text'),function(t){var on=+t.getAttribute('data-t')===lit;t.setAttribute('fill',on?'#0b1d3a':'#fff')});
+ }
+ function visible(el){return !!(el&&el.getBoundingClientRect&&el.getBoundingClientRect().width>20&&el.offsetParent!==null)}
+ async function tickHoca(){
+  try{
+   if(typeof curActiveCode==='undefined'||!curActiveCode)return;
+   var p=$('proj-qr-ring-svg'),f=$('qr-fs-ring-svg');
+   if(!want()){[].forEach.call(document.querySelectorAll('.pk108-g'),function(g){g.remove()});if(LASTBEAT!==-1){LASTBEAT=-1;try{fbPatch('/sessions/'+curActiveCode,{ringAt:0})}catch(e){}}return}
+   if(LASTBEAT===-1)LASTBEAT=0;
+   var vis=visible(p)||visible(f);
+   var g1=ensureDots('proj-qr-ring-svg',180,180,170,17,15),g2=ensureDots('qr-fs-ring-svg',280,280,268,22,19);
+   if(!vis)return;
+   var lit=await pos(curActiveCode,0);
+   if(g1)paint(g1,lit,15);if(g2)paint(g2,lit,19);
+   LIT=lit;
+   if(Date.now()-LASTBEAT>20000){LASTBEAT=Date.now();try{fbPatch('/sessions/'+curActiveCode,{ringAt:Date.now()})}catch(e){}}
+  }catch(e){}
+ }
+ setInterval(tickHoca,1000);
+
+ /* admin: halka kodunu aç/kapat */
+ setInterval(function(){
+  try{
+   var pn=$('stpanel-yedek');if(!pn||!pn.offsetParent||!pn.firstChild||$('pk108-opt'))return;
+   if(typeof isAdmin==='undefined'||!isAdmin)return;
+   var d=document.createElement('div');d.id='pk108-opt';d.className='card';d.style.marginTop='12px';
+   d.innerHTML='<h3 style="margin:0 0 6px">🕐 Halka kodu</h3><div style="font-size:.82rem;color:var(--fg3);margin-bottom:8px">Açık bırakırsanız hocalar oturum başlatırken halka kodunu isteğe bağlı seçebilir (seçmezse halka çıkmaz, öğrenciden istenmez). Seçilirse projeksiyondaki QR çevresinde 12 numaralı halka görünür ve öğrenci yanan numaraya dokunur. Kapalıysa halka hiç gösterilmez ve istenmez.</div><label style="display:flex;gap:8px;align-items:center;font-weight:700"><input type="checkbox" id="pk108-cb"> Halka kodu açık</label>';
+   pn.appendChild(d);
+   var cb=$('pk108-cb');cb.checked=ON;
+   cb.onchange=async function(){try{await fbPut('/settings/ringEnabled',cb.checked);ON=cb.checked;showToast('✅',cb.checked?'Halka kodu açıldı':'Halka kodu kapatıldı','','ok')}catch(e){cb.checked=ON;showToast('❌','Kaydedilemedi','','err')}};
+  }catch(e){}
+ },900);
+
+ /* ---------- öğrenci tarafı ---------- */
+ var WRONG=0,LOCK=0;
+ window._pk108Ok=null;
+ function build(host,formNo){
+  var d=document.createElement('div');d.className='pk108-dial';d.setAttribute('data-f',formNo);
+  d.innerHTML='<div class="lb">🕐 Halka <small>(hocanın ekranındaki halkada yanan sarı numaraya dokunun; ekranda halka yoksa boş bırakın)</small></div><div class="pk108-face"></div><div class="pk108-msg"></div>';
+  var face=d.querySelector('.pk108-face'),R=95;
+  for(var i=0;i<POS;i++){
+   var a=i*Math.PI*2/POS,b=document.createElement('button');b.type='button';b.textContent=i===0?12:i;b.setAttribute('data-i',i);
+   b.style.left=(115+R*Math.sin(a))+'px';b.style.top=(115-R*Math.cos(a))+'px';face.appendChild(b)}
+  face.addEventListener('click',async function(e){
+   var b=e.target.closest('button');if(!b)return;
+   var msg=d.querySelector('.pk108-msg');
+   if(Date.now()<LOCK){msg.textContent='Çok fazla yanlış deneme. '+Math.ceil((LOCK-Date.now())/1000)+' sn bekleyin.';msg.style.color='#dc2626';return}
+   var code=(($(formNo===1?'st-code':'st-code2')||{}).value||'').trim().toUpperCase();
+   if(!code||code.length!==6){msg.textContent='Önce oturum kodu gerekli.';msg.style.color='#dc2626';return}
+   var i=+b.getAttribute('data-i');
+   var ok0=await pos(code,0),ok1=await pos(code,-1);
+   [].forEach.call(face.querySelectorAll('button'),function(x){x.classList.remove('ok','bad')});
+   if(i===ok0||i===ok1){window._pk108Ok={code:code,t:Date.now()};WRONG=0;b.classList.add('ok');msg.textContent='✓ Doğru';msg.style.color='#16a34a'}
+   else{WRONG++;b.classList.add('bad');window._pk108Ok=null;msg.style.color='#dc2626';
+    if(WRONG>=3){LOCK=Date.now()+30000;WRONG=0;msg.textContent='3 yanlış deneme. 30 sn bekleyin.'}else msg.textContent='Yanlış numara, ekrandaki sarı numaraya bakın.'}
+  });
+  host.parentNode.insertBefore(d,host.nextSibling);
+ }
+ setInterval(function(){
+  try{
+   if(!ON){[].forEach.call(document.querySelectorAll('.pk108-dial'),function(x){x.remove()});return}
+   var v1=$('st-vcode'),v2=$('st-vcode2-row');
+   if(v1){var r1=v1.closest('.form-row');if(r1&&!r1.parentNode.querySelector('.pk108-dial[data-f="1"]'))build(r1,1)}
+   if(v2&&!v2.parentNode.querySelector('.pk108-dial[data-f="2"]'))build(v2,2);
+   [].forEach.call(document.querySelectorAll('.pk108-dial'),function(x){x.style.display=ON?'':'none'});
+  }catch(e){}
+ },800);
+ /* gönderimde kontrol: halka o anda hoca ekranında görünüyorsa (son 70 sn içinde sinyal geldiyse) zorunlu */
+ window._pk108Need=function(sess,code){
+  if(window._pk94Static||!sess||sess.staticQr)return '';
+  if(!ON)return '';
+  if(!(sess.ringAt&&Date.now()-sess.ringAt<70000))return '';
+  var ok=window._pk108Ok;
+  if(ok&&ok.code===code&&Date.now()-ok.t<180000)return '';
+  return '🕐 Hocanın ekranındaki halkada yanan sarı numaraya dokunun (Halka bölümü).';
+ };
+})();
+</script>
+
+
+<script>
+/* pack109 — PROGRAM ONAY: programlardan okunan dersleri onayla, TASK'a ekle (gün/saat yok, yalnız ders-hoca-tür) */
+(function(){
+ var $=function(i){return document.getElementById(i)};
+ var G=[
+  {k:'Çocuk Nefroloji (Çocukluk Çağı Böbrek Hastalıkları) · Pediatri 1. blok',kw:['nefroloji','çocukluk çağı böbrek','çocuk böbrek'],bl:'pediatri',rows:[
+   ['Task tanıtımı, işleyiş, tanışma','İlknur Girişgen'],['Glomerül hastalıklarına yaklaşım','İlknur Girişgen'],['Proteinürili hastaya yaklaşım','İlknur Girişgen'],['Hematürili hastaya yaklaşım','İlknur Girişgen'],['Hematüri, proteinüri, glomerüler hastalıklar olgu sunumları','İlknur Girişgen'],['Çocuklarda idrar yolu enfeksiyonu','İlknur Girişgen'],
+   ['Çocuklarda hipertansiyona yaklaşım','Tülay Becerir'],['Çocuklarda sıvı elektrolit tedavisi','Tülay Becerir'],['Akut böbrek yetmezliğine yaklaşım','Tülay Becerir'],['İşeme bozuklukları (öğrenci paneli)','Tülay Becerir'],
+   ['Konjenital üriner sistem anomalileri','Nergül Çördük'],['Çocuk böbrek hastalıklarında nükleer tıp','Aziz Gültekin'],['Çocuk böbrek hastalıklarında patoloji','Nagihan Yalçın']]},
+  {k:'Üriner Obstrüksiyon · Cerrahi 2. blok',kw:['obstr','üriner'],bl:'cerrahi',rows:[
+   ['Task tanıtımı, tanışma, vaka sunumu','Mesut Berkan Duran'],['Canlı ders video eğitim 1: Fizik muayene','Mesut Berkan Duran'],['Canlı ders video eğitim 2: Kateterizasyon','Mesut Berkan Duran'],['Task genel değerlendirme, geri bildirim','Mesut Berkan Duran'],
+   ['BPH','Ömer Levent Tuncay'],['Prostat kanseri','Ömer Levent Tuncay'],['Ürolitiazis','Ömer Levent Tuncay'],['İnterdisipliner toplantı: Üroloji','Ömer Levent Tuncay'],
+   ['İnterdisipliner toplantı: Radyoloji','Baki Yağcı'],['Hematüri','Yusuf Özlülerden'],['Ürolojide temel görüntüleme yöntemleri','Yusuf Özlülerden'],['Hematüri 2 (mesane tanı)','Sinan Çelen'],['Flank ağrıya yaklaşım ve obstrüksiyon','Kürşat Küçüker'],
+   ['İnterdisipliner uygulama (Üroloji, Biyokimya): Tam idrar tetkiki','Sinan Çelen','Pratik']]},
+  {k:'Böbrek Hastalıkları II · Dahiliye 2. blok',kw:['böbrek hastalıkları ii','böbrek hastalıkları 2','böbrek hastalıkları'],bl:'dahili',rows:[
+   ['Task tanıtımı (I. oturum)','Belda Dursun'],['Task sonu değerlendirme (II. oturum)','Belda Dursun'],['Polikistik böbrek hastalığı-1','Belda Dursun'],['Böbreğin diğer kistik hastalıkları','Belda Dursun'],
+   ['Lupus nefriti','Firdevs Ulutaş'],['İdrar yolu enfeksiyonları','Selda Kutlu'],
+   ['Primer hipertansiyon ve böbrek hastalığı','Davut Akın'],['Proteinürili hastaya yaklaşım','Davut Akın'],['Hematürili hastaya yaklaşım','Davut Akın'],['İdrar sedimenti analizi ve olgu örnekleri','Davut Akın'],['İlaçlara sekonder böbrek yetmezliği (öğrenci semineri)','Davut Akın'],
+   ['Glomerüler hastalıklar-1','Mevlüt Çeri'],['Glomerüler hastalıklar-2','Mevlüt Çeri'],['Hiponatremiye yaklaşım','Mevlüt Çeri'],
+   ['Diyabetik nefropati','Gizem Sultan Açıkgöz Mert'],['Glomerüler hastalıkların patolojisi','Nagihan Yalçın']]},
+  {k:'Jinekolojik Kanserler · Kadın Genital 2. blok',kw:['jinekolojik kanser'],bl:'kadın',rows:[
+   ['Task tanıtımı','Ömer Tolga Güler'],['Serviks kanserleri','Ömer Tolga Güler'],['Vajen kanserleri','Ömer Tolga Güler'],['Tartışma, formatif değerlendirme','Ömer Tolga Güler'],
+   ['Over kanserleri','Derya Kılıç'],['Uterin kanserler','Derya Kılıç'],['Serviks kanserlerinde tarama (öğrenci semineri)','Derya Kılıç'],['Jinekolojik kanserlerde fertilite korunması (öğrenci semineri)','Derya Kılıç'],
+   ['Jinekolojik kanser patolojisi','Yeliz Arman Karakaya'],['Gestasyonel trofoblastik neoplaziler','Cihan Kabukçu'],['Vulva kanseri','Cihan Kabukçu'],
+   ['Klinik beceri: Jinekolojik muayene','Ömer Tolga Güler','Pratik']]},
+  {k:'Yenidoğan · Pediatri 2. blok',kw:['yenidoğan','yenidogan'],bl:'pediatri',rows:[
+   ['Neonatal hipoglisemi (diyabetik anne bebeği)','Ö.M.A. Özdemir'],['Doğumsal metabolik hastalıklar','Ö.M.A. Özdemir'],['Yenidoğan konvülziyonu','Ö.M.A. Özdemir'],['Yenidoğanda sarılık','Ö.M.A. Özdemir'],
+   ['Neonatal resüsitasyon programı','Ö.M.A. Özdemir'],['Neonatal resüsitasyon, pratik uygulamalar video izlemi','Ö.M.A. Özdemir','Pratik'],
+   ['YYBÜ hasta başı klinik uygulamalar, video gösterimi','Ö.M.A. Özdemir','Pratik'],['YYBÜ\'de kullanılan cihazlar ve tanıtımı, video sunumu','Ö.M.A. Özdemir','Pratik'],
+   ['Yenidoğan sarılıkları','Özmert Özdemir'],
+   ['Doğuştan metabolizma hastalıkları ve yenidoğan tarama programları','Özmert Özdemir']]},
+  {k:'Hematoloji (Malignite) · Dahiliye 2. blok',kw:['malignite'],bl:'dahili',rows:[
+   ['Miyeloproliferatif hastalıklar','Sibel Hacıoğlu'],['Plazma hücre diskrazileri','Sibel Hacıoğlu'],['KML','Gülsüm Akgün Çağlıyan'],['Kemik iliği yetmezliğine bağlı anemiler','Gülsüm Akgün Çağlıyan'],
+   ['Lenfadenopatili hastaya yaklaşım','Selin Yakarışık'],['Çocukluk çağı akut lösemileri','Selin Yakarışık'],['Lenfoma tipleri, lenfomalar (histopatolojik ve immünohistokimyasal özellikler)','Nilay Şen'],
+   ['Non-Hodgkin lenfomalar','Nil Güler'],['Hodgkin lenfoma','Nevin Alayvaz Aslan'],['KLL','Nevin Alayvaz Aslan'],['Erişkin akut lösemiler','Nevin Alayvaz Aslan'],
+   ['İnterdisipliner uygulama: Lösemi ve lenfomalarda kromozom anomalileri','Derya Karaer','Pratik']]},
+  {k:'Alt GİS Hastalıkları · Cerrahi 2. blok',kw:['alt gis','alt gastro'],bl:'cerrahi',rows:[
+   ['Divertiküler hastalık ve tedavi yaklaşımları','Mustafa Yılmaz'],
+   ['Kolon ve rektum kanserleri','Mustafa Yılmaz'],
+   ['Alt GİS: Seksüel geçişli hastalıklar','Suna Seçil Öztürk'],
+   ['Kolorektal kanserde medikal onkolojik tedavi','Gamze Gököz Doğu'],
+   ['Patolog gözüyle polipozis sendromları ve kolorektal kanser','Erdem Çomut'],
+   ['İltihabi barsak hastalıklarında yaklaşım (Crohn, ülseratif kolit)','Mehmet Alpua'],
+   ['Alt GİS kanamalarında yaklaşım','Mehmet Alpua'],
+   ['Proktolojik hastalıklarda yaklaşım','Utku Özgen'],
+   ['Alt GİS kanserlerinde radyasyon onkolojisi uygulamaları','Bahar Baltalarlı'],
+   ['Perianal dermatolojik hastalıklar','Ahmet Uğur Atılan'],
+   ['Alt gastrointestinal sistem radyolojisi','Gülay Güngör'],
+   ['Kolon ve rektum kanserlerinde cerrahi tedavi','Uğur Sungurtekin'],
+   ['İnterdisipliner uygulama (Üroloji, Mikrobiyoloji): İdrar kültürü ve değerlendirilmesi','Yusuf Özlülerden','Pratik'],
+   ['Değişik yaş gruplarında alt gastrointestinal sistem kanamaları','Mehmet Alpua'],
+   ['Perianal bölge hastalıkları','Utku Özgen']]},
+  {k:'Benign Jinekolojik Hastalıklar · Kadın Genital 2. blok',kw:['benign'],bl:'kadın',rows:[
+   ['Uterusun benign hastalıkları','Özer Öztekin'],
+   ['Endometrial hiperplazi','Özer Öztekin'],
+   ['Disfonksiyonel uterin kanamalar','Özer Öztekin'],
+   ['Serviksin benign lezyonları','Soner Gök'],
+   ['Overin benign hastalıkları','Ümit Çabuş'],
+   ['Pelvik relaksasyon','Özlem Koşar Can'],
+   ['Premenstrual sendrom ve dismenore (öğrenci semineri)','Özlem Koşar Can'],
+   ['Vajinitler (öğrenci semineri)','Özlem Koşar Can'],['Pelvik inflamatuar hastalık (öğrenci semineri)','Özlem Koşar Can'],
+   ['Oral kontraseptifler (öğrenci semineri)','Soner Gök'],
+   ['Overin benign lezyonları','Özer Öztekin']]},
+  {k:'Çocukluk Çağı GİS Hastalıkları · Pediatri 2. blok',kw:['gastrointestinal','çocukluk çağı gis','gis'],bl:'pediatri',rows:[
+
+   ['İntestinal obstrüksiyon ve atrezi','Nergül Çördük'],
+   ['Teratom ve diğer germ hücreli tümörler','Nergül Çördük'],
+   ['Safra yolları patolojileri','Nergül Çördük'],
+   ['Çocukluk çağı akut karın nedenleri (öğrenci semineri)','Nergül Çördük'],
+   ['Özofagus ve mide hastalıkları-I','Osman Uzunlu'],
+   ['Malrotasyon','Osman Uzunlu'],
+   ['Anorektal malformasyonlar','Osman Uzunlu'],
+   ['GİS embriyolojisi','Gülçin Abban Mete'],
+   ['İnguinal bölge patolojileri','Poyraz Yorulmaz'],
+   ['Barsak motilite bozuklukları','Poyraz Yorulmaz'],
+   ['Karın travmaları-I','Poyraz Yorulmaz'],
+   ['Karın travmaları-II','Poyraz Yorulmaz'],
+   ['Çocukluk çağı GİS şikayetleri','Tuğba Gürsoy Koca'],
+   ['Çocukluk çağında siroz ve portal hipertansiyon','Tuğba Gürsoy Koca'],
+   ['Tamamlayıcı beslenme','Tuğba Gürsoy Koca'],
+   ['Metabolik karaciğer hastalıkları','Tuğba Gürsoy Koca'],['Wilson hastalığı','Tuğba Gürsoy Koca'],
+   ['Fonksiyonel kabızlık','Tuğba Gürsoy Koca'],
+   ['Pediatrik anestezi (seminer)','Aslı Mete Yıldız'],
+   ['Nükleer tıp uygulamaları (klinik beceri)','Tarık Şengöz']]},
+  {k:'Böbrek Hastalıkları 1 · Dahiliye 2. blok',kw:['böbrek hastalıkları 1'],bl:'dahili',rows:[
+
+   ['Akut böbrek yetmezliği: etiyoloji ve tanı','Belda Dursun'],
+   ['Akut böbrek yetmezliği: klinik bulgular ve tedavi','Belda Dursun'],
+   ['Renovasküler hipertansiyon','Belda Dursun'],
+   ['Hiperkalemi: etiyopatogenez ve tanı','Belda Dursun'],
+   ['Hiperkalemi: klinik ve tedavi','Belda Dursun'],
+   ['Kronik böbrek yetmezliği: etiyoloji ve tanı','Davut Akın'],
+   ['Kronik böbrek yetmezliği: klinik bulgular ve tedavi','Davut Akın'],
+   ['Böbreğin yapısı ve fonksiyonu','Gülşah Gündoğdu'],
+   ['Metabolik asidoz','Mevlüt Çeri'],
+   ['Metabolik alkaloz','Mevlüt Çeri'],
+   ['Böbrek hastalıklarında radyolojik görüntüleme yöntemleri','Baki Yağcı'],
+   ['Renal hastalıklarda nükleer tıp uygulamaları','Aziz Gültekin']]},
+  {k:'Pankreato-Biliyer Sistem Hastalıkları · Cerrahi 2. blok',kw:['pankreato','biliyer'],bl:'cerrahi',rows:[
+
+   ['Akut pankreatit 1','Mustafa Çelik'],
+   ['Akut pankreatit 2','Mustafa Çelik'],
+   ['Kolestaz 1','Mustafa Çelik'],
+   ['Kolestaz 2','Mustafa Çelik'],
+   ['Periampuller tümörler 1','Mustafa Çelik'],
+   ['Periampuller tümörler 2','Mustafa Çelik'],
+   ['Pankreatobiliyer obstrüksiyonlarda endoskopik yaklaşım 1','Mustafa Çelik'],
+   ['Pankreatobiliyer obstrüksiyonlarda endoskopik yaklaşım 2','Mustafa Çelik'],
+   ['Kronik pankreatit','Mustafa Çelik'],
+   ['Pankreas patolojisi (interdisipliner)','Erdem Çomut'],
+   ['Akut pankreatitte cerrahi yaklaşım (II. oturum)','Onur Birsen'],
+   ['Akut kolesistit ve kolanjitte cerrahi yaklaşım','Onur Birsen'],
+   ['Pankreatobiliyer sistemde radyolojik görüntüleme yöntemleri 1','Baki Yağcı','Pratik'],
+   ['Pankreatobiliyer sistemde radyolojik görüntüleme yöntemleri 2','Baki Yağcı','Pratik'],
+   ['Pankreas patolojisi (interdisipliner uygulama)','Erdem Çomut','Pratik'],
+   ['Poliklinik eğitimi','Mustafa Çelik','Pratik']]},
+  {k:'Riskli Gebelikler · Kadın Doğum 2. blok',kw:['riskli gebelik'],bl:'kadın',bn:'Kadın Doğum Bloğu',rows:[
+
+   ['Gebelik ve medikal hastalıklar','Ayhan Atıgan'],
+   ['Gebelik ve cerrahi hastalıklar','Ayhan Atıgan'],
+   ['TORCH enfeksiyonları','Ayhan Atıgan'],
+   ['Öğrenci semineri 1: Oligohidramnios','Ayhan Atıgan'],
+   ['Öğrenci semineri 2: HELLP sendromu','Ayhan Atıgan'],
+   ['Task içi değerlendirme','Ayhan Atıgan'],
+   ['Gebeliğin hipertansif hastalıkları 1','Babür Kaleli'],
+   ['Gebeliğin hipertansif hastalıkları 2','Babür Kaleli'],
+   ['Gebelik takibi','Babür Kaleli'],
+   ['Teratoloji','Babür Kaleli'],
+   ['Eğitsel vizit','Ayhan Atıgan','Pratik']]},
+  {k:'Çocuk Alerji, İmmünoloji ve Solunum Hastalıkları · Pediatri 2. blok',kw:['alerji'],bl:'pediatri',rows:[
+
+   ['Olgularla alerjik hastalıkların oluş mekanizmaları ve hipersensitivite reaksiyonları','Ebru Arık Yılmaz'],
+   ['Ürtiker, anjiyoödem','Ebru Arık Yılmaz'],
+   ['Anafilaksi','Ebru Arık Yılmaz'],
+   ['Besin alerjisi','Ebru Arık Yılmaz'],
+   ['Hışıltılı çocuğa yaklaşım','Ebru Arık Yılmaz'],
+   ['Çocukluk çağı astımı','Ebru Arık Yılmaz'],
+   ['Çocukluk çağı astım akut ve uzun dönem tedavisi','Ebru Arık Yılmaz'],
+   ['Primer immün yetmezliklere yaklaşım','Ebru Arık Yılmaz'],
+   ['Primer immün yetmezlikler','Ebru Arık Yılmaz'],
+   ['Atopik dermatit','Ebru Arık Yılmaz'],
+   ['Öğrenci semineri: Kistik fibrozis','Ebru Arık Yılmaz'],
+   ['Olgularla taskın pekiştirilmesi','Ebru Arık Yılmaz'],
+   ['Çocukluk çağı solunum hastalıklarında radyoloji','Duygu Herek'],
+   ['Çocukluk çağı üst solunum yolu enfeksiyonları','Gürbüz Akçay'],
+   ['Çocukluk çağında otitler','Cüneyt Orhan Kara'],
+   ['Çocuklarda adenotonsiller hastalıklar','Cüneyt Orhan Kara'],
+   ['Poliklinik ve klinik beceri uygulaması','Ebru Arık Yılmaz','Pratik']]},
+  {k:'Penis ve Skrotum Hastalıkları · Cerrahi 2. blok',kw:['penis','skrotum'],bl:'cerrahi',rows:[
+   ['İnkontinans','ZAFER AYBEK'],
+   ['Ürolojik Travmalar','Ömer Levent Tuncay'],
+   ['Erkek İnfertilitesi','SİNAN ÇELEN'],
+   ['Erektil Disfonksiyon','TAHİR TURAN'],
+   ['İNTERAKTİF ÜROLOJİ OTURUMU Pediatrik Üroloji','AYKUT AKINCI'],
+   ['İnterdisipliner toplantı üroloji-nükleer tıp yusuf özlülerden','TARIK ŞENGÖZ']]},
+  {k:'Akut Karın · Cerrahi 2. blok',kw:['akut karın'],bl:'cerrahi',rows:[
+   ['Cerrahi Akut Karın, Tanım, Yaklaşım','Utku Özgen'],
+   ['Sık karşılaşılan cerrahi akut karın nedenleri','Utku Özgen'],
+   ['Ürolojik Aciller','Mesut Berkan DURAN'],
+   ['Medikal Akut Karın','Mustafa Yılmaz'],
+   ['Karın duvarı fıtıkları','Utku Özgen'],
+   ['İnguinal Herni','Utku Özgen'],
+   ['Çocukluk çağında akut karın','Osman Uzunlu'],
+   ['Yara iyileşmesi','Gözde Topel'],
+   ['Jinekolojik Aciller','Ümit Çabuş'],
+   ['Doğumsal karın duvarı defektleri','Osman Uzunlu']]},
+  {k:'Üst GİS Hastalıkları · Cerrahi 2. blok',kw:['üst gis','üst gastro'],bl:'cerrahi',rows:[
+   ['Üst GİS’de sintigrafi','Aziz Gültekin'],
+   ['Mide Kanserinde Cerrahi Tedavi','Sevda YILMAZ'],
+   ['GÖR Hastalığı ve tedavisi','Onur Birsen'],
+   ['Üst GİS Radyolojisi','Duygu HEREK'],
+   ['Fonksiyonal özefagus hastalıklarına yaklaşım','Mehmet ALPUA'],
+   ['Mide Kanseri','Mehmet ALPUA'],
+   ['Üst GİS Kanamalar','Onur Birsen'],
+   ['Peptik ülser patofizyolojisi Fonksiyonel dispepsi,','Mehmet ALPUA'],
+   ['Post-gastrektomi Semptomları','Onur Birsen'],
+   ['Üst GİS patolojisi','Erdem Çomut'],
+   ['Ağız, farinks ve tükürük bezleri hastalıkları','Erdem Mengi'],
+   ['Özefagus kanseri','Yasir Keçelioğlu']]},
+  {k:'Meme Hastalıkları · Cerrahi 2. blok',kw:['meme'],bl:'cerrahi',rows:[
+   ['Meme Anatomisi Gelişimi ve Gelişim Bozuklukları','Sevda Yılmaz'],
+   ['Meme Kanseri','Sevda Yılmaz'],
+   ['Konular 1. Memenin Benign Hastalıkları 2. Meme Enfeksiyonları','Sevda Yılmaz'],
+   ['Meme hastalıklarına yaklaşım','Sevda Yılmaz'],
+   ['İnterdisipliner Beceri Meme Radyolojisi','Nuran Sabir'],
+   ['Meme Kanserinde Evreleme ve Adjuvan Tedavi','Arzu Yaren'],
+   ['İnterdisipliner Toplantı Meme Patolojisi','Yeliz Arman Karakaya'],
+   ['Meme Kanserinde Radyoterapi','Bahar Baltalarlı'],
+   ['Cerrahi Sonrası Kol Bakımı','Oya Topuz'],
+   ['Cerrahi Sonrası Kol Bakımı','Oya Topuz','Pratik'],
+   ['Kanserde Genetik','Gökhan Ozan Çetin']]},
+  {k:'Cerrahiye Giriş, Şok, Travma · Cerrahi 2. blok',kw:['cerrahiye giriş','şok'],bl:'cerrahi',rows:[
+   ['Cerrahi hastada monitörizasyon','Aslı METE'],
+   ['Trakeostomi açılması','Erdem MENGİ'],
+   ['Cerrahi hastada nutrisyon','Utku ÖZGEN'],
+   ['Cerrahinin tarihçesi','Yasir KEÇELİOĞLU'],
+   ['Karın travmaları','Yasir KEÇELİOĞLU'],
+   ['Cerrahi komplikasyonlar','YASİR KEÇELİOĞLU'],
+   ['Task kapanış oturumu','Yasir Keçelioğlu']]},
+  {k:'Acil ve Travma · Cerrahi 2. blok',kw:['acil'],bl:'cerrahi',rows:[
+   ['Travmaya Genel Yaklaşım','Bülent ERDUR'],
+   ['Çocuklarda TYD Algoritmaları','Atakan YILMAZ'],['Erişkinlerde TYD Algoritmaları','Atakan YILMAZ'],
+   ['Zehirlenmelere acil yaklaşım','Bülent ERDUR'],
+   ['Ortopedik aciller','Mert ÖZEN'],
+   ['Anafilaksi','Atakan YILMAZ'],
+   ['Resüsitasyon algoritmaları','Bülent ERDUR'],
+   ['Toraks Travmaları','İbrahim Türkçüer'],
+   ['Boğulmalar','Mert ÖZEN'],['Böcek ve yılan ısırıkları','Mert ÖZEN'],['Diğer çevresel aciller','Mert ÖZEN'],
+   ['Travma Radyolojisi','Atakan YILMAZ'],
+   ['Travmaya Fizyolojik ve Endokrin Yanıt','Atakan YILMAZ'],
+   ['Abdominal travma','Alten OSKAY'],
+   ['Afetlerde triaj uygulamaları','İbrahim Türkçüer'],
+   ['Maxillofasiyal travma','Alten OSKAY'],
+   ['Yanıklar','Murat SEYİT'],
+   ['Kompartman Sendromu','Atakan YILMAZ'],
+   ['Spinal ve Kafa Travmaları','Fatih YAKAR'],
+   ['Acil Serviste Yara Bakımı','Alten OSKAY'],
+   ['Elektrik çarpması','Murat SEYİT'],['Hipertermi','Murat SEYİT'],['Donmalar','Murat SEYİT'],
+   ['Rabdomiyoliz ve Crush Sendromu','Atakan YILMAZ']]},
+  {k:'Endokrinoloji 1 (Diyabet, Obezite, Hipofiz) · Dahiliye 2. blok',kw:['endokrinoloji 1','diyabet'],bl:'dahili',rows:[
+
+   ['Ön hipofiz hiperfonksiyonu','Şenay TOPSAKAL'],
+   ['İnsülin direnci ve Tip2 DM','Güzin Fidan Yaylalı'],
+   ['Tip2 DM’de tedavi prensipleri OAD tedavisi','Semin Melahat Fenkçi'],
+   ['Diyabetin kronik komplikasyonları ve tedavisi','Ayten Eraydın'],
+   ['Cushing Hastalığı','Şenay Topsakal'],
+   ['Dislipidemi','Güzin Fidan Yaylalı'],
+   ['Diyabet ve Obezitede egzersiz tedavisi','Füsun Ardıç','Pratik'],
+   ['Diyabetik Hasta Eğitimi','Güzin Fidan Yaylalı','Pratik'],
+   ['Diyabetik Ayak ve Tedavisi','Seçil Öztürk Deniz'],
+   ['Tip 1 DM','Bayram Özhan'],
+   ['Tip 2 DM’de tedavi prensipleri İnsülin tedavisi','Şenay Topsakal'],
+   ['Diyabetin akut komplikasyonları ve tedavisi','Şenay Topsakal'],
+   ['Obezite tanı ve tedavisi','Gizem Sultan Açıkgöz Mert'],
+   ['Adrenal bez ve hastalıkları','Güzin Fidan Yaylalı'],
+   ['Erkek ve kadın hipogonadizmine neden olan hipofiz hastalıkları','Bayram Özhan']]},
+  {k:'Endokrinoloji 2 (Hipofiz, Tiroid) · Dahiliye 2. blok',kw:['endokrinoloji 2','tiroid'],bl:'dahili',rows:[
+   ['Arka hipofiz hastalıkları','Ayten Eraydın'],
+   ['Tiroid nodüllerinin cerrahi','Zeynep Gül Demircioğlu'],
+   ['Tiroidin benign malign tümörlürinin ve hastalıklarının patolojik değerlendirilmesi','Nagihan Yalçın'],
+   ['Hipopituitarizm','Ayten Eraydın'],
+   ['Hipotiroidiler','Semin Fenkçi'],
+   ['Tirotoksikozlar','Semin Fenkçi'],
+   ['Hipofiz adenomlarında medikal tedavi dışında seçenekler','Ümit Akın Dere'],
+   ['Tiroid Malignensileri ve tedavisel yaklaşımlar','Semin Fenkçi'],
+   ['Tiroid nodüllerinin RAI tedavisi','Aziz GÜLTEKİN'],
+   ['Hipofiz adenomları ve seller tümörlerin patolojisi','Nagihan Yalçın'],
+   ['Tiroid muayenesi','Semin Fenkçi','Pratik']]},
+  {k:'Hepatolojik Hastalıklar · Dahiliye 2. blok',kw:['hepatolojik'],bl:'dahili',rows:[
+   ['Siroz','Mustafa Yılmaz'],
+   ['Portal hipertansiyon','Mustafa Yılmaz'],
+   ['kronik hepatitler','Mustafa Yılmaz'],
+   ['Transaminaz yüksekliği','Mustafa Yılmaz'],
+   ['Otoimmün hepatitler','Mustafa Yılmaz'],
+   ['Karaciğer hastalıklarında radyolojik görüntüleme yöntemleri','Duygu Herek','Pratik'],
+   ['Karaciğer patolojisi','Erdem Çomut'],
+   ['Asitli hastaya yaklaşım','Mustafa Yılmaz'],
+   ['Akut karaciğer yetmezliği','Mustafa Yılmaz']]},
+  {k:'Tıbbi Onkoloji · Dahiliye 2. blok',kw:['tıbbi onkoloji','onkoloji'],bl:'dahili',rows:[
+   ['Meme-kolon-serviks kanseri farkındalık yaratma','GAMZE GÖKÖZ DOĞU','Pratik'],
+   ['Onkolojik Acilller','Arzu Yaren'],
+   ['Hedefe Yönelik Tedaviler','Burcu Yapar Taşköylü'],
+   ['Kanser hastalarında Ağrı','Seher İlhan'],
+   ['Kemoterapi ve yan etkileri','Atike Gökçen Demiray'],
+   ['Kanserde Erken Tanı ve Tarama Yöntemleri','Gamze Gököz Doğu'],
+   ['Palyatif Radyoterapi','Bahar Baltalarlı'],
+   ['İmmunoterapiler','Gamze Gököz Doğu'],
+   ['Kanser hastalarında enfeksiyon ve nötropenik ateş','Türkan Tüzün'],
+   ['Kemoterapi yan etkileri','Atike Gökçen Demiray'],
+   ['Onkolojik kardiyovasküler aciller','Arzu Yaren'],
+   ['Onkolojik metabolik aciller','Arzu Yaren'],
+   ['Onkolojik nörolojik ve hematolojik aciller','Arzu Yaren']]},
+  {k:'Hematoloji 1 (Anemiler) · Dahiliye 2. blok',kw:['anemi','hematoloji 1'],bl:'dahili',rows:[
+   ['Kan Ürünleri ve Transfüzyon Tıbbı Transfüzyon Reaksiyonları','Nil Güler'],
+   ['Anemilere Yaklaşım','Sibel Hacıoğlu'],
+   ['Demir metabolizması','Süleyman Demir'],
+   ['Hematolojik Atlas Eğit.','Gülsüm Akgün Çağlıyan'],
+   ['Demir Eksikliği Anemisi','Selin Yakarışık'],
+   ['Kanama Diyatezine Genel Yaklaşım','Sibel Hacıoğlu'],
+   ['Erişkin Hemolitik Anemiler','Gülsüm Akgün Çağlıyan'],
+   ['Talasemiler','Selin Yakarışık'],
+   ['Megaloblastik Anemiler','Nil Güler'],
+   ['Koagülasyon','Nil Güler'],
+   ['Konjenital Faktör Eksiklikleri','Selin Yakarışık'],
+   ['Tromboz','Nevin Alayvaz Aslan'],
+   ['Trombositopeniler','Selin Yakarışık'],
+   ['Kronik Hastalık Anemisi','Nevin Alayvaz Aslan'],
+   ['Pediatrik Hemolitik anemiler','Selin Yakarışık']]},
+  {k:'İnfertilite · Kadın Doğum 2. blok',kw:['infertilite'],bl:'kadın',bn:'Kadın Doğum Bloğu',rows:[
+   ['İntrauterin İnseminasyon','Erkan Alataş','Pratik'],
+   ['HSG hazırlık','Erkan Alataş','Pratik'],
+   ['İnfertilitede Folikulometri','Erkan Alataş','Pratik'],
+   ['İnfertilite Muayenesi','Erkan Alataş','Pratik'],
+   ['HSG Değerlendirmesi','Erkan Alataş','Pratik'],
+   ['İnfertilitede Ultrason Görüntüleme','Erkan Alataş','Pratik'],
+   ['Tubal faktör','Erkan Alataş'],['Endometriyozis','Erkan Alataş'],
+   ['Over Rezervi','Erkan Alataş'],
+   ['Yardımcı Üreme Tekniklerine Giriş -1','Erkan Alataş'],
+   ['Yardımcı Üreme Teknikleri-3 OHSS, PGD','Erkan Alataş'],
+   ['Zayıf Overyan Yanıtta Yenilikler','Erkan Alataş'],
+   ['Yardımcı Üreme Teknikleri Tedavi-2','Erkan Alataş'],
+   ['Tekrarlayan İmplantasyon Başarısızlığı','Erkan Alataş'],
+   ['PKOS: Güncel Tanı ve Tedavi Seçenekleri','Erkan Alataş'],
+   ['Genel İnfertilite Bazal Değerlendirme','Erkan Alataş'],
+   ['İnfertilite Temel Tedavi','Erkan Alataş'],
+   ['İntrauterin adezyon Tanı/Tedavi','Erkan Alataş'],
+   ['İnfertilitede Cerrahi','Erkan Alataş'],
+   ['Onkofertilite','Erkan Alataş']]},
+  {k:'Doğum Fizyolojisi · Kadın Doğum 1. blok',kw:['doğum fizyolojisi'],bl:'kadın',bn:'Kadın Doğum Bloğu',rows:[
+   ['Vajinal Doğum','Özlem Koşar Can'],
+   ['Gebelik ve DM','Derya Kılıç'],
+   ['Distosi','Özlem Koşar Can'],
+   ['Çoğul Gebelik','Derya Kılıç'],
+   ['Preterm Eylem','Ömer Tolga Güler'],
+   ['Makat Doğum','Derya Kılıç'],
+   ['Erken Membran Rüptürü','Ömer Tolga Güler'],
+   ['Rh uygunsuzluğu','Cihan Kabukçu'],
+   ['Ektopik Gebelik','Cihan Kabukçu'],
+   ['Çoğul gebelikler','Ömer Tolga Güler'],
+   ['Rh izoimmünizasyonu','Ömer Tolga Güler'],
+   ['Preterm eylem ve erken membran rüptürü','Ömer Tolga Güler']]},
+  {k:'Amenore · Kadın Genital 2. blok',kw:['amenore'],bl:'kadın',rows:[
+   ['Grupları belirleme','Ayhan Atıgan'],
+   ['Üreme Hormonları ve Menstrüel Döngü','Ayhan Atıgan'],
+   ['Primer amenore','Ümit Çabuş'],['Sekonder amenore','Ümit Çabuş'],
+   ['Menopoz','Ömer Tolga Güler'],
+   ['Pcos','Ümit Çabuş'],
+   ['Puberte Gelişimi ve Anomalileri','İ. Veysel Fenkçi'],
+   ['Menstrüel siklus ve üreme hormonları','Veysel Fenkçi']]},
+  {k:'Genetik Hastalıklar · Kadın Genital 2. blok',kw:['genetik'],bl:'kadın',rows:[
+   ['Klinik Genetikte Hastaya Yaklaşım','Taner Durak'],
+   ['Doğumsal Anomaliler','Kadri Karaer'],
+   ['Tek Gen Hastalıkları ve Tanı Yöntemleri','Kadri Karaer'],
+   ['Genetik Danışma ve Pedigri Çizimi','Taner Durak','Pratik'],
+   ['Kromozomal Anomali Sendromları','Taner Durak'],
+   ['Tarama Programları','Ahmet Ergin']]},
+  {k:'Süt Çocuğu, Büyüme Bozuklukları, Kuşkulu Genital Yapı · Pediatri 2. blok',kw:['büyüme','süt çocuğu','endokrin'],bl:'pediatri',rows:[
+   ['Büyüme ve Boy Kısalıklarına Yaklaşım','Ayça ALTINCIK'],
+   ['Adrenal Bez hastalıkları-1','Bayram Özhan'],
+   ['Obezite','Ayça ALTINCIK'],
+   ['Hipotroidi','Ayça ALTINCIK'],
+   ['Adrenal Bez hastalıkları-2','Bayram Özhan'],
+   ['Hipertroidi','Ayça ALTINCIK'],
+   ['Kuşkulu Genitalia tanısal yaklaşım','Bayram Özhan'],
+   ['Pubertel fizyoloji ve erken ergenlik','Ayça ALTINCIK'],
+   ['D Vitamini eksikliği','Bayram Özhan']]},
+  {k:'Çocukluk Çağı Nörolojik ve Romatolojik Hastalıklar · Pediatri 2. blok',kw:['nörolojik'],bl:'pediatri',rows:[
+   ['Baş ağrısı ile Başvuran Çocuğa Yaklaşım ve Akut Baş ağrılarının Yönetimi','Beste Kipçak Yüzbaşı'],
+   ['Çocukluk Çağı Hareket Bozuklukları','Beste Kipçak Yüzbaşı'],
+   ['Çocuklarda Mental-Motor Gelişim Basamakları','Olcay Güngör'],
+   ['Nörokutanöz Hastalıklar','Beste Kipçak Yüzbaşı'],
+   ['Çocukluk Çağı Kas Hastalıkları','Beste Kipçak Yüzbaşı'],
+   ['Hipotonik İnfant','Beste Kipçak Yüzbaşı'],
+   ['Ailesel Akdeniz Ateşi','Serkan Türkuçar'],
+   ['Artritli Çocuğa Yaklaşım','Serkan Türkuçar'],
+   ['Febril Konvülzyonlar','Olcay Güngör'],
+   ['Çocukluk Çağı Non Epileptik Paroksismal Bozukluklar','Olcay Güngör'],
+   ['Akut Afebril Nöbete Yaklaşım','Olcay Güngör'],
+   ['Akut Nöromusküler Hastalıkların Yönetimi','Olcay Güngör'],
+   ['Çocuklarda Kafa İçi Basınç Artışı Sendromlarına Yaklaşım','Eda Turanlı'],
+   ['Çocuklarda Solunum Yetmezliğine Yaklaşım','Eda Turanlı']]},
+  {k:'Yenidoğan Sorunları · Pediatri 2. blok',kw:['yenidoğan sorun','sorunları'],bl:'pediatri',rows:[
+   ['Gebelik yaşı tayini,','NCPAP,Aletleri Tanıma','Pratik'],
+   ['HİE’li Bebeğe Yaklaşım','ECE KOYUNCU'],
+   ['RDS’li BebeğeYaklaşım','ECE KOYUNCU'],
+   ['Sepsisli Bebeğe Yaklaşım','ECE KOYUNCU'],
+   ['Prematüre İzlemi','ECE KOYUNCU'],
+   ['Anne Sütü','ECE KOYUNCU'],
+   ['Göz Sorunları','Osman PARÇA'],
+   ['RDS Tanısında Radyoloji','V. Çakmak'],
+   ['HİE Tanısında Radyoloji','Ergin Sağtaş'],
+   ['Hipoksik iskemik ensefalopatili bebeğe yaklaşım','Ece Koyuncu'],
+   ['Yenidoğan sepsis ve menenjiti','Ece Koyuncu']]},
+  {k:'Çocukluk Çağı Enfeksiyon ve Onkoloji Hastalıkları · Pediatri 2. blok',kw:['enfeksiyon','onkoloji'],bl:'pediatri',rows:[
+   ['Çocukluk Çağının Solid Tümörleri -1','S Yakarışık'],
+   ['Çocukluk Çağının Solid Tümörleri -2','S Yakarışık'],
+   ['Çocukluk Çağı Baş boyun Tümörleri','Osman UZUNLU'],
+   ['Tümörlü çocuk/ailesine psikolojik yaklaşım','Erdal Görkem GAVCAR','Pratik'],
+   ['Nükleer tıp pratiği','Fikri Selçuk ŞİMŞEK','Pratik'],
+   ['Çocukluk Çağında Sepsis','Ümüt ALTUĞ'],
+   ['Çocukluk Çağı Akciğer Tüberkülozu','Dicle Şener Okur'],
+   ['Çocukluk çağı tümörleri patolojisi','NagihanYALÇIN'],
+   ['Kemoterapi ve Radyoterapi Uygulamaları','Bahar BALTALARLI'],
+   ['Çocukluk Çağında Şoka Yaklaşım','Ümüt ALTUĞ'],
+   ['Çocukluk Çağı Pnömonileri','Dicle Şener Okur'],
+   ['Ekstrapulmoner Tüberküloz','Dicle Şener Okur'],
+   ['Patoloji Pratiği','Nagihan YALÇIN','Pratik'],
+   ['Kemoterapi ve Radyoterapi Uygulamaları 1','Bahar BALTALARLI','Pratik'],
+   ['Ateşli Hastaya Yaklaşım','Dicle Şener Okur'],
+   ['Aşılar Sunum','Gürbüz AKÇAY'],
+   ['Çocukluk çağı tümörleri, biyolojisi, genetiği ve klinik önemi','Ozan ÇETİN'],
+   ['Kemoterapi ve Radyoterapi Uygulamaları 2','Bahar BALTALARLI','Pratik'],
+   ['Aşı pratiği','Gürbüz AKÇAY','Pratik'],
+   ['Santral sinir sistemi enfeksiyonları','Dicle Şener Okur'],
+   ['Teratomlar ve diğer germ hücreli tümörler','Nergül Çördük'],
+   ['Servikal kitleler','Osman Uzunlu']]},
+  {k:'Çocukluk Çağı Kardiyolojik Hastalıklar · Pediatri 2. blok',kw:['kardiyolojik'],bl:'pediatri',rows:[
+   ['KVS muayenesi','M Yılmaz'],
+   ['Kalbin fizyolojisi ve EKG temelleri','M Küçükatay'],
+   ['Çocuklarda Temel ve İleri Yaşam Desteği','Ş Bardak'],
+   ['Fizik Muayene','M Yılmaz','Pratik'],
+   ['Kardiyoversiyon','E Aslan','Pratik'],
+   ['KKH giriş-VSD','E Aslan'],
+   ['Obstrüktif KKH','E Aslan'],
+   ['Konjestif Kalp Yetmezliği','M Yılmaz'],
+   ['Pediatrik Kardiyolojide aciller- aritmiler,','M Yılmaz'],
+   ['Ara','Mustafa Yılmaz'],
+   ['Sol-sağ şantlı asiyanotik KKH','E Aslan'],
+   ['Siyanoz','E Aslan'],
+   ['Çocuklarda Zehirlenmelere İlk Yaklaşım','Ş Bardak'],
+   ['Siyanotik KKH','E Aslan']]},
+  {k:'Toraks Havayolu Hastalıkları · Toraks Bloğu',kw:['havayolu','hava yolu'],bl:'toraks',bn:'Toraks Bloğu',d:5,rows:[
+   ['Solunum sistemi anatomisi','BARIŞ ÖZGÜR DÖNMEZ'],
+   ['Astım tanım-patogenez','NEŞE DURSUOĞLU'],
+   ['Koah- tanım- patogenez','NEŞE DURSUOĞLU'],
+   ['Öğrenci semineri','NEŞE DURSUOĞLU'],
+   ['Astım tanı koyma sürecinde algoritm','NEŞE DURSUOĞLU'],
+   ['Koah- tanı koyma süreci ve ayırıcı tanıs)','NEŞE DURSUOĞLU'],
+   ['Astım- tedavi-korunma','NEŞE DURSUOĞLU'],
+   ['Toraks radyolojisi-ayırıcı tanı','NEŞE DURSUOĞLU'],
+   ['Koah- tedavi-korunma','NEŞE DURSUOĞLU'],
+   ['Kronik obstrüktif akciğer hastalığı(koah)tanı ve tedavisi','GÖKSEL ALTINIŞIK ERGUR'],
+   ['Bronşial astım tanı ve tedavisi','GÖKSEL ALTINIŞIK ERGUR'],
+   ['Bronşektazi tanı ve tedavisi','GÖKSEL ALTINIŞIK ERGUR'],
+   ['Ses kısıklığı','Bülent Topuz'],
+   ['Çocuklarda adenotonsiller hipertrofi','Cüneyt Orhan Kara'],
+   ['Obstrüktif uyku apne sendromu (OSAS)','Sibel Özkurt']]},
+  {k:'Toraks-Plevra ve Mediasten Hastalıkları · Toraks Bloğu',kw:['plevra','mediasten'],bl:'toraks',bn:'Toraks Bloğu',d:5,rows:[
+   ['öğrenci semineri 2','Gökhan Öztürk'],
+   ['öğrenci semineri 1','Gökhan Öztürk'],
+   ['Torasik Onkoloji Konseyi','M. Arif Haberal'],
+   ['Bronşektazi 1','Gökhan Öztürk'],
+   ['Göğüs Duv. Deformiteleri','M. Arif Haberal'],
+   ['pnömotoraks','M. Arif Haberal'],
+   ['Bronşektazi 2','Gökhan Öztürk'],
+   ['akciğer hidatik kisti','Argün Kış'],
+   ['MD uygulama trakeobronşial yabancı cisim aspirasyonları','Argün Kış','Pratik'],
+   ['travmalı hastaya yaklaşım 1','M. Arif Haberal','Pratik'],
+   ['multidisipliner uygulama özefagus tümörleri 1','Gökhan Öztürk'],
+   ['soliter pulmoner nodül','M .Arif Haberal'],
+   ['Posterior Mediasten Tümörleri 1','M .Arif Haberal'],
+   ['hemoptizi','Argün Kış'],
+   ['multidisipliner uygulama özefagus tümörleri 2','Gökhan Öztürk'],
+   ['Posterior Mediasten Tümörleri 2','M .Arif Haberal'],
+   ['göğüs cerrahisinde hastanın radyolojik değerlendirilmesi','Argün Kış','Pratik'],
+   ['travmalı hastaya yaklaşım 2','M. Arif Haberal','Pratik'],
+   ['Gastro-Özefagial Reflü Hastalalığı 1','Gökhan Öztürk'],
+   ['malign plevra hastalıkları ve mezotelyoma 1','Argün Kış'],
+   ['Göğüs Duvarı Tümörleri 1','Gökhan Öztürk'],
+   ['trakea hastalıklarında tanı ve tedavi','Argün Kış'],
+   ['ampiyem 1','Argün Kış'],
+   ['Gastro-Özefagial Reflü Hastalalığı 2','Gökhan Öztürk'],
+   ['malign plevra hastalıkları ve mezotelyoma 2','Argün Kış'],
+   ['Göğüs Duvarı Tümörleri 2','Gökhan Öztürk'],
+   ['Anterior Mediasten Tümörleri','M .Arif Haberal'],
+   ['ampiyem 2','Argün Kış']]},
+  {k:'Göğüs Ağrısına Yaklaşım · Toraks Bloğu',kw:['göğüs ağrısı'],bl:'toraks',bn:'Toraks Bloğu',d:5,rows:[
+
+
+   ['Göğüs ağrısına genel yaklaşım','Dursun DURSUNOĞLU'],
+   ['Klinik beceri uygulaması ekg okuma','M. Koray ADALI','Pratik'],
+   ['Efor testi ve holter lab','M. Koray ADALI','Pratik'],
+   ['Göğüs ağrısına yol açan romatolojik hastalıklar','Murat YİĞİT'],
+   ['Perikard hastalıkları','Halil TANRIVERDİ'],
+   ['İskemik kalp hastalıklarında nükleer tıp yöntemleri','Aziz GÜLTEKİN'],
+   ['Kardiyak rehabilitasyon','Gülin FINDIKOĞLU ERGİN'],
+   ['KLİNİK BECERİ UYGULAMASI EKG okuma Akut koroner sendromlar-1','Dursun DURSUNOĞLU','Pratik'],
+   ['Miyokard enfarktüsü tanım, sınıflama ve st segment elevasyonlu miyokard enfarktüsü','İ. Doğu KILIÇ'],
+   ['Unstable angina ve non-st segment elevasyonlu miyokard enfarktüsü','İ. Doğu Kılıç'],
+   ['KLİNİK BECERİ UYGULAMASI EKG okuma Akut koroner sendromlar-2','Dursun DURSUNOĞLU','Pratik'],
+   ['Miyokard enfarktüsü komplikasyonları','M. Koray ADALI'],
+   ['Klinik beceri uygulaması','M. Koray ADALI','Pratik'],
+   ['Kronik koroner sendromlar','İpek Büber'],
+   ['KLİNİK BECERİ UYGULAMASI (Hasta Sunumu) Dr. Y. Tolga YAYLALI','M. Koray ADALI']]},
+  {k:'Dispneli Hastaya Yaklaşım · Toraks Bloğu',kw:['dispne'],bl:'toraks',bn:'Toraks Bloğu',d:5,rows:[
+   ['Dispnesi Olan Hastaya Genel Yaklaşım','Dursun Dursunoğlu'],
+   ['Mitral Kapak Hastalıkları: Tanı, Sınıflandırma, Klinik Ve Tedavisi','Mehmet Kılınç'],
+   ['Kardiyomyopatiler','Halil Tanriverdi'],
+   ['Akut Akciğer Ödemi Ve Kardiyojenik Şok: Tanı, Klinik Bulgular Ve Tedavi İlkeleri','Samet Yılmaz'],
+   ['Aort Kapak Hastalıkları: Tanı, Sınıflandırma, Klinik Ve Tedavisi','Mehmet Kılınç'],
+   ['Pulmoner Hipertansiyon','Tolga Yaylalı'],
+   ['Temel Ekg','Samet Yılmaz'],
+   ['Düşük EF’li Kalp Yetersizliği','Işık Tekin'],
+   ['Infektıf endokardıt','Mehmet Kılınç'],
+   ['Hipertansiyon','Asuman Kaftan'],
+   ['Korunmuş EF’li Kalp Yetersizliği','Işık Tekin'],
+   ['Dispneye Yol Açan Akciğer Hastalıkları','Neşe Dursunoğlu'],
+   ['Pulmoner Emboli','Neşe Dursunoğlu'],
+   ['Aort kapak hastalığı','Mehmet Kılınç'],
+   ['Dispneye neden olan akciğer hastalıkları','Neşe Dursunoğlu'],
+   ['Hipertansif kalp hastalığı','Asuman Kaftan'],
+   ['Kalp yetersizliği: tanım, sınıflama, fizyopatolojisi','Işık Tekin'],
+   ['Mitral kapak hastalığı','İsmail Doğu KILIÇ'],
+   ['Pulmoner tromboemboli','Yalın Tolga Yaylalı']]},
+  {k:'Akciğer Parankim Hastalıkları · Toraks Bloğu',kw:['parankim'],bl:'toraks',bn:'Toraks Bloğu',d:5,rows:[
+
+
+   ['Diffüz intersitisyel Akciğer Hastalıklarına yaklaşım','G. Altınışık Ergur'],
+   ['İdyopatik fibrozis patolojisi 1','Ferda Bir'],
+   ['Akciğer filmi okunması pratiği','Sevin Başer Öncel'],
+   ['İdyopatik fibrozis patolojisi 2','Ferda Bir'],
+   ['İdiopatik İntersitisyel Pnömoniler','G. Altınışık Ergur'],
+   ['Akciğer kanserinde klinik','Sevin BAŞER ÖNCEL'],
+   ['İdyopatik fibrozis radyolojisi','Duygu Herek'],
+   ['Akciğer kanserinde evrelendirme ve tedavi yaklaşımları','Sevin BAŞER ÖNCEL'],
+   ['Akciğer Kanseri tedavisi','Bahar Baltalarlı'],
+   ['Organik ve İnorganik tozlar ve akciğer','Sevin Başer Öncel'],
+   ['Akciğer Kanseri radyolojisi','Duygu Herek'],
+   ['Akciğer Kanseri tedavisinde Yenilikler','Gamze Gökoz Doğu'],
+   ['Sarkoidozis','Erhan Uğurlu'],
+   ['Akciğer Kanseri patolojisi 1','Ferda Bir'],
+   ['Ards','Erhan Uğurlu'],
+   ['Akciğer Kanseri patolojisi 2','Ferda Bir']]},
+  {k:'Kırmızı Göz · Multi Sistem 1 Bloğu',kw:['kırmızı göz'],bl:'multi sistem 1',bn:'Multi Sistem 1 Bloğu',d:5,rows:[
+
+   ['Glokom; sınıflandırma, klinik seyir','Avni Murat AVUNDUK'],
+   ['ÖĞRENCİ SEMİNERİ Konjonktivitler','Hüseyin Kaya'],
+   ['Kapak hastalıkları','Osman PARÇA'],
+   ['Acil Göz hastalıkları','Uğur YILMAZ'],
+   ['Tiroid oftalmopati Proptozisler','Hüseyin KAYA'],
+   ['Keratitler','Uğur YILMAZ'],
+   ['Glokomlarda tedavi','Avni Murat AVUNDUK'],
+   ['Kornea distrofileri ve dejenerasyoları','Uğur YILMAZ'],
+   ['Epifora','Avni Murat AVUNDUK'],
+   ['Glokom; tanım, patogenez, sınıflandırma, klinik seyir','Avni AVUNDUK']]},
+  {k:'İlerleyici Görme Azalması · Multi Sistem 1 Bloğu',kw:['görme azalması','görme'],bl:'multi sistem 1',bn:'Multi Sistem 1 Bloğu',d:5,rows:[
+
+   ['Lens hastalıkları','H. KAYA'],
+   ['Korneal ektaziler','U. YILMAZ'],
+   ['Ybmd','O.PARÇA'],
+   ['Retina dekolmanı','A. AVUNDUK'],
+   ['Retina damar hastalıkları-1','A. AVUNDUK'],
+   ['Papilödem','Tunahan AKYOL'],
+   ['Oküler yüzey hastalıkları','H. KAYA'],
+   ['Şaşılıklar','O. PARÇA'],
+   ['Optik nöropatiler','Tunahan AKYOL'],
+   ['Retina damar hastalıkları-2','A. AVUNDUK'],
+   ['Sistemik hastalıklar ve göz','Tunahan AKYOL'],
+   ['Çocuklarda az görme nedenleri','O.PARÇA'],
+   ['Öğrenci semineri kırma kusurları','H. KAYA'],
+   ['Task tanıtımı 2. oturum','O.PARÇA']]},
+  {k:'Kulak ve Boyunda Kitle · Multi Sistem 1 Bloğu',kw:['kulak','boyun'],bl:'multi sistem 1',bn:'Multi Sistem 1 Bloğu',d:5,rows:[
+   ['Dış Kulak Yolu Hastalıkları İşitme Kayıpları KBB ‘de Ayırıcı Tanı','Funda Tümkaya'],
+   ['Patoloji','Ferda Bir'],
+   ['Beceri Uygulaması Boyun ve Kulak Anatomisi','Şahika Pınar AKYER','Pratik'],
+   ['Fasiyal paralizili Hastaya Yaklaşım','Erdem Mengi'],
+   ['Fasiyal Paralizi','Erdem Mengi'],
+   ['İşitme Kaybı','Funda TÜMKAYA'],
+   ['Boyun Kitleleri','Bülent Topuz']]},
+  {k:'Ateş · Multi Sistem 1 Bloğu',kw:['ateş'],bl:'multi sistem 1',bn:'Multi Sistem 1 Bloğu',d:5,rows:[
+
+   ['Kırım Kongo Kanamalı Ateşi','Tuğba SARI'],
+   ['İnterdisipliner Beceri Uygulaması Nedeni Bilinmeyen Ateşin Ayırıcı Tanısında Nükleer Tıp Uygulamaları','Aziz GÜLTEKİN','Pratik'],
+   ['Boğmaca','Seçil DENİZ'],
+   ['Ateş','Selda Sayın KUTLU'],
+   ['E. Mononükleosiz','Selda Sayın KUTLU'],
+   ['Bruselloz','Seçil Deniz'],
+   ['Öğrenci semineri Lyme Hastalığı','Seçil DENİZ'],
+   ['Şarbon','Selda Sayın KUTLU'],
+   ['Erişkin İmmunizasyonu','Tuğba SARI'],
+   ['İnfluenza','Murat KUTLU'],
+   ['Olgu sunumu','Seçil Deniz'],
+   ['Kuduz','Tuğba SARI'],
+   ['Sepsis, Bakteriyemi','Murat KUTLU'],
+   ['Endokarditler','Seçil Deniz'],
+   ['Difteri','Seçil DENİZ'],
+   ['İnfeksiyon Hastalıklarında Klinik Belirtiler, Tanı ve Tedavi Yaklaşımları','Seçil Deniz'],
+   ['Öğrenci semineri COVİD 19','Seçil DENİZ'],
+   ['Task oturumu II','Seçil Deniz']]},
+  {k:'Çocukluk Çağı Kas İskelet Sistemi (Pediatrik Ortopedi) · Multi Sistem 2 Bloğu',kw:['kas iskelet','ortopedi'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+   ['ÖĞRENCİ SEMİNERİ (Çocuklarda kırık iyileşmesi','Murat Oto']]},
+  {k:'Spor Travmatolojisi · Multi Sistem 2 Bloğu',kw:['spor'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+   ['Diz ve ayak bileği yaralanmaları','Nusret ÖK']]},
+  {k:'El Hastalıkları · Multi Sistem 2 Bloğu',kw:['el hastal'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+   ['Replantasyon için hasta yönlendirme','R. Hakan Özcan'],
+   ['El travmasına yaklaşım','R. Hakan Özcan'],
+   ['Mikrocerrahi Uygulamaları','R. Hakan Özcan'],
+   ['El Rehabilitasyomu','Meltem Güneş AKINCI'],
+   ['Elin Fonksiyonel Anatomisi','M Bülent ÖZDEMİR'],
+   ['Doğumsal el anomalileri','R. Hakan Özcan'],
+   ['ÖĞRENCİ SEMİNERİ Moderatör: (R. Hakan Özcan','I.El enfeksiyonlarına yaklaşım'],
+   ['ÖĞRENCİ SEMİNERİ Moderatör:(R. Hakan Özcan) II.Yaraiyileşmesi','III.Kronik yaralar'],
+   ['Yanık ve Yanık El','R. Hakan Özcan']]},
+  {k:'Yüz Deformiteleri · Multi Sistem 2 Bloğu',kw:['yüz deform'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+
+   ['Plastik cerrahi poliklinik ve işlem odası uygulamaları izlem','İnci Gökalan KARA','Pratik'],
+   ['Plastik cerrahi poliklinik beceri uygulaması','İnci Gökalan Kara','Pratik'],
+   ['TASK Yüz deformiteleri ile ilgili olgu örnekleri','İnci GÖKALAN KARA'],
+   ['Doğumsal Yüz anomalileri ve İlgili Sendromlar','Kadri KARAER'],
+   ['Dogumsal kulak deformiteleri','İnci Gökalan Kara'],
+   ['Doku onarım teknikleri Primer onarım, Greftler , Flepler','İnci Gökalan Kara'],
+   ['Yüz Embriyolojisi','Saim ÖZDAMAR'],
+   ['2. oturum','İnci GÖKALAN KARA'],
+   ['Yarık Dudak ,Yarık Damak Deformitesi','İnci GÖKALAN KARA']]},
+  {k:'Anestezi · Multi Sistem 2 Bloğu',kw:['anestezi'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+
+   ['Temel Yaşam DesteğindeFarklılıklar İleri Yaşam Desteği','Erkan TOMATIR'],
+   ['KLİNİK BECERİ UYGULAMA Rejyonel Anestezi','Turan EVRAN','Pratik'],
+   ['KLİNİK BECERİ UYGULAMA Airway ve Maske Kullanımı Üçlü Tutuş Manevrası Trakeal Entübasyon Aspirasyon','Aslı METE YILDIZ','Pratik']]},
+  {k:'Ağrı · Multi Sistem 2 Bloğu',kw:['ağrı'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+
+   ['Hasta Başı Uygulama Ağrılı Hastanın Değerlendirilmesi','Seher İlhan','Pratik'],
+   ['Kronik Ağrı ve Girişimsel Ağrı Tedavisi','Seher İlhan'],
+   ['Akut Ağrıda Yaklaşım','Seher İlhan']]},
+  {k:'Yoğun Bakım · Multi Sistem 2 Bloğu',kw:['yoğun bakım'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+
+   ['YB kabul endikasyonları','Turan Evran'],
+   ['Zehirlenmeye Yaklaşım','Turan Evran'],
+   ['El yıkama, Damar yolu açma Trakeal aspirasyon','Habip Atalay','Pratik'],
+   ['Klinik Nütrisyon','Hülya Sungurtekin'],
+   ['Asit baz dengesi ve kan gazlarının yorumlanması Rıza Hakan Erbay ÖĞRENCİ SEMİNERİ','Rıza Hakan Erbay'],
+   ['Solunum Yetmezliği','Hülya Sungurtekin']]},
+  {k:'Epilepsi ve Enfeksiyon Hastalıkları · Nöropsikiyatri Bloğu',kw:['epilepsi'],bl:'nöropsikiyatri',bn:'Nöropsikiyatri Bloğu',d:5,rows:[
+
+   ['Epilepsili Hastaya Yaklaşım','Nesrin Ergin'],
+   ['Nöroloji Kliniği 6. Kat) SERVİS VİZİTİ Nöro. Muayene-anamnez S.Tekin N.Ergin','E ve F Grubu','Pratik'],
+   ['Epilepsinin tanımı, sınıflaması ve diğer nöbetli hastalıklar','Nesrin Ergin'],
+   ['Epilepside Medikal Tedavi','Nesrin Ergin'],
+   ['Kronik Menenjitler','Murat Kutlu'],
+   ['Nöbet Bozukluklarının Nörobiyolojisi','Nesrin Ergin'],
+   ['Staus Epileptikus ve Tedavisi','Nesrin Ergin'],
+   ['Olgu Sunumu','Murat Kutlu'],
+   ['Nörolojik Hastalıklarda Nükleer Tıp','Fikri Selçuk Şimşek'],
+   ['Akut menenjitler','Selda Sayın Kutlu'],
+   ['Öğrenci semineri','Nesrin Ergin'],
+   ['Ensefalitler','Murat Kutlu'],
+   ['Epilepside Cerrahi Tedavi','Ümit Akın Dere'],
+   ['Kronik Menenjitler ve Ensefalitler','Selda Sayın Kutlu']]},
+  {k:'Omurga-Omurilik Hastalıkları · Nöropsikiyatri Bloğu',kw:['omurga','omurilik'],bl:'nöropsikiyatri',bn:'Nöropsikiyatri Bloğu',d:5,rows:[
+   ['Spinal degeneratif hastalıklar','M. Erdal COŞKUN'],
+   ['Spinal travmalar','İlker KİRAZ'],
+   ['Spinal nörolojik hastalıklar','Nesrin ERGİN'],
+   ['Servikal disk muayenesi','M. Erdal COŞKUN'],
+   ['Spinal tümörler','İlker KİRAZ'],
+   ['Radyoloji görüntüleme değerlendirme','Nuran A. SABİR AKKOYONLU'],
+   ['Spinal patolojilerde perkütan girişimler','Ümit Akın DERE'],
+   ['Lomber disk muayenesi','Barış ALBUZ'],
+   ['Nöroşirürji de ağrıya yönelik minimal invaziv işlemler','Veli ÇITIŞLI'],
+   ['Kifoskolyoz','Nusret ÖK'],
+   ['Servikal ve lomber bölge spondilolistezis ve dar kanal','İlker KİRAZ']]},
+  {k:'Baş Ağrısı (KİBAS) · Nöropsikiyatri Bloğu',kw:['baş ağrısı','kibas'],bl:'nöropsikiyatri',bn:'Nöropsikiyatri Bloğu',d:5,rows:[
+   ['Kibas beyin ödemi herniasyon','M. Erdal COŞKUN'],
+   ['Baş ağrısı ve kraniofasial ağrılar','Nesrin ERGİN'],
+   ['Mrı ve bt değerlendirme doç dr pınar çakmak','M. Erdal COŞKUN'],
+   ['Radyoterapi','Bahar BALTALARLI'],
+   ['Erişkin beyin tümörleri ve sınıflaması','Serkan CİVLAN'],
+   ['Beyin tümörlerine genetik yaklaşım','Barış ALBUZ'],
+   ['Onkolojik tedavi','Arzu YAREN'],
+   ['Kibas koma ayırıcı tanı ve tedavi','Fatih YAKAR'],
+   ['Çocukluk çağı beyin tümörleri','Emrah EGEMEN'],
+   ['Beyin tümörleri patolojisi','Nagihan YALÇIN'],
+   ['Hidrosefali','Emrah EGEMEN'],
+   ['İnterdisipliner beceri uygulaması','Nagihan YALÇIN','Pratik'],
+   ['KİBAS ve Herniasyonlar','Erdal COŞKUN']]},
+  {k:'Duygudurum Bozuklukları · Nöropsikiyatri Bloğu',kw:['duygudurum'],bl:'nöropsikiyatri',bn:'Nöropsikiyatri Bloğu',d:5,rows:[
+
+   ['Duygudurum bozuklukları_Oluş nedenleri','Ayşe Nur İnci Kenar'],
+   ['Duygudurum bozukluklarının Adli boyutu','Hatice Kübra Ata Öztürk'],
+   ['Zihinsel Yetersizlik','Ömer Başay'],
+   ['Duygudurum bozuklukları_Sınıflandırma','Ayşe Nur İnci Kenar'],
+   ['Bipolar bozukluk_ Tanı','Melike Ceyhan Balcı'],
+   ['Otizm Spektrum Bozuklukları','Ömer Başay'],
+   ['Psikiyatrik muayene','Selim Tümkaya'],
+   ['Depresif Bozukluklar_Ayırıcı tanı','Bengü Yücens'],
+   ['Bipolar bozukluk_ Klinik','Melike Ceyhan Balcı'],
+   ['Öğrenci semineri','Osman Zülkif TOPAK'],
+   ['Depresif Bozukluklar_Klinik görünüm','Osman Zülkif TOPAK'],
+   ['Manik atak tedavi yaklaşımları','Bengü Yücens'],
+   ['Depresyonda tedavi yaklaşımları','Osman Zülkif TOPAK'],
+   ['Duygudurum (duygulanım) bozuklukları ve oluş nedenleri','Ayşe Nur İnci Kenar'],
+   ['Depresif bozukluk ve klinik özellikleri','Osman Zülkif Topak'],
+   ['Depresif bozuklukta tedavi ilkeleri','Osman Zülkif Topak'],
+   ['Bipolar Bozukluk (İki uçlu duygudurum bozukluğu)','Ceyhan Balcı Şengül'],
+   ['Manik atakta tedavi','Bengü Yücens']]},
+  {k:'Akciğer Enfeksiyonları · Toraks Bloğu',kw:['enfeksiyon','pnömoni','tüberküloz'],bl:'toraks',bn:'Toraks Bloğu',d:5,rows:[
+   ['Pnömonilerin sınıflandırılması, etiyolojisi','Erhan Uğurlu'],
+   ['Pnömoni tanı ve takibi','Erhan Uğurlu'],
+   ['Tüberküloz kliniği','Neşe Dursunoğlu'],
+   ['Pnömoni tedavisi','Erhan Uğurlu'],
+   ['Hastanede gelişen pnömonilerde tanı','Erhan Uğurlu'],
+   ['Tüberküloz tedavisi','Neşe Dursunoğlu'],
+   ['Pnömoniler','Sibel Pekcan'],
+   ['Bronkoskopi, girişimsel pulmonoloji','Erhan Uğurlu','Pratik']]},
+  {k:'Çarpıntılı Hastaya Yaklaşım · Toraks Bloğu',kw:['çarpıntı','çarpıntılı'],bl:'toraks',bn:'Toraks Bloğu',d:5,rows:[
+   ['Kardiyojenik senkop','Asuman Kaftan'],
+   ['Nörojenik senkoplar','Çağatay Öncel']]},
+  {k:'Periferik Vasküler Hastalıklar · Toraks Bloğu',kw:['vasküler','damar'],bl:'toraks',bn:'Toraks Bloğu',d:5,rows:[
+   ['Damar hastalıklarında anamnez alma ve fizik muayene','Mustafa Çağdaş Çayır'],
+   ['Kronik venöz yetmezlik','Ahmet Baltalarlı'],
+   ['Kalp ve büyük damar cerrahisi teknikleri','Mustafa Çağdaş Çayır','Pratik'],
+   ['Vasküler hastalıklarda radyolojik tanı','Baki Yağcı'],
+   ['Derin ven trombozu','Ahmet Baltalarlı'],
+   ['Aterosklerozis obliterans','Zihni Mert Duman'],
+   ['Karotid arter hastalıkları','İbrahim Gökşin'],
+   ['Aort anevrizmaları','Gökhan Önem'],
+   ['Vasküler aciller ve akut arter tıkanması','Mustafa Çağdaş Çayır'],
+   ['Damar hastalıklarında girişimsel tedaviler','İbrahim Gökşin'],
+   ['Aort disseksiyonları','Gökhan Önem'],
+   ['Lenf sistemi hastalıkları','Mohammad Alşalaldeh'],
+   ['Vaskülitler, vazospastik hastalıklar','Murat Yiğit'],
+   ['Periferik arter hastalıkları 2 (ASO)','Ali Vefa Özcan'],
+   ['Romatizmal hastalıklarda damar tutulumu','Veli Çobankara']]},
+  {k:'Gastrointestinal Enfeksiyonlar · Multi Sistem 1 Bloğu',kw:['gastro'],bl:'multi sistem 1',bn:'Multi Sistem 1 Bloğu',d:5,rows:[
+   ['Besin zehirlenmeleri','Tuğba Sarı Özdemir'],
+   ['Salmonella infeksiyonları ve tifo','Seçil Deniz'],
+   ['Tularemi','Seçil Deniz'],
+   ['Kolera','Tuğba Sarı Özdemir'],
+   ['Viral hepatitler','Tuğba Sarı Özdemir'],
+   ['Dizanteri','Tuğba Sarı Özdemir'],
+   ['Antibiyotiklerin rasyonel kullanımı','Seçil Deniz'],
+   ['Viral gastroenteritler','Tuğba Sarı Özdemir'],
+   ['Olgularla infeksiyon','Tuğba Sarı Özdemir'],
+   ['Tetanoz','Tuğba Sarı Özdemir'],
+   ['Botulismus','Tuğba Sarı Özdemir']]},
+  {k:'Vezikül-Bül Hastalıkları · Multi Sistem 1 Bloğu',kw:['vezikül','bül'],bl:'multi sistem 1',bn:'Multi Sistem 1 Bloğu',d:5,rows:[
+   ['Otoimmün büllöz hastalıklar','Şule Gökşin'],
+   ['Ekrin ter bezi hastalıkları','Gökhan Çınar'],
+   ['Ağızda yara','Şule Gökşin'],
+   ['Bakteriyel deri hastalıkları','Gökhan Çınar'],
+   ['Reaktif dermatozlar','Şule Gökşin'],
+   ['Topikal steroidler','Gökhan Çınar'],
+   ['İlaç erüpsiyonları','Şule Gökşin'],
+   ['Uygulama: vezikül, bül, ülser pansumanı','Gökhan Çınar','Pratik'],
+   ['Mikobakteriyel deri hastalıkları','Ahmet Metin'],
+   ['Tırnak hastalıkları','Ahmet Metin'],
+   ['Paraziter deri hastalıkları','Şule Gökşin'],
+   ['Grube veziküller','Ahmet Metin']]},
+  {k:'Makül-Skuamöz Hastalıklar · Multi Sistem 1 Bloğu',kw:['makül','skuam'],bl:'multi sistem 1',bn:'Multi Sistem 1 Bloğu',d:5,rows:[
+   ['İyonlaştırıcı olan ve olmayan radyasyon maruziyeti 1','Ahmet Metin'],
+   ['İyonlaştırıcı olan ve olmayan radyasyon maruziyeti 2','Ahmet Metin'],
+   ['Ürtiker','Gökhan Çınar'],
+   ['Deri hastalıklarında topikal sağaltım','Şule Gökşin'],
+   ['Papüloskuamöz hastalıklar','Şule Gökşin'],
+   ['Sikatrisyel alopesiler','Gökhan Çınar'],
+   ['Derinin yüzeyel mantar enfeksiyonları','Gökhan Çınar'],
+   ['Dermatoloji 1 (seboreik dermatit, atopik dermatit)','Şule Gökşin'],
+   ['Uygulama: deri yama testi, insizyonel biyopsi','Şule Gökşin','Pratik'],
+   ['Non-sikatrisyel alopesiler','Gökhan Çınar'],
+   ['Uygulama: deri döküntülerinde mantar araması','Gökhan Çınar','Pratik'],
+   ['Dermatoloji 2 (kontakt dermatit, diaper dermatit)','Şule Gökşin'],
+   ['Antihistaminikler','Metin Deniz Karakoç'],
+   ['Akne vulgaris','Gökhan Çınar'],['Rozase','Gökhan Çınar'],
+   ['Renk bozuklukları','Ahmet Metin'],
+   ['Uygulama: Wood ışığı muayenesi','Şule Gökşin','Pratik']]},
+  {k:'Cinsel Yolla Bulaşan Hastalıklar · Multi Sistem 1 Bloğu',kw:['cinsel','cybh','bulaşan'],bl:'multi sistem 1',bn:'Multi Sistem 1 Bloğu',d:5,rows:[
+   ['CTBH\'da tanısal yaklaşım','İlknur Kaleli'],
+   ['CTBH önemi, risk faktörleri ve sosyoekonomik sonuçları','Selda Sayın Kutlu'],
+   ['CTBH\'da sendromik yaklaşım','Selda Sayın Kutlu'],
+   ['CTBH\'da öykü','Murat Kutlu','Pratik'],
+   ['Gonokoksik ve non-gonokoksik üretrit','Murat Kutlu'],
+   ['Sürekli tekrarlayan vajinal akıntı','Selda Sayın Kutlu'],
+   ['CTBH\'da profilaksi uygulamaları','Murat Kutlu'],
+   ['Sifiliz','Selda Sayın Kutlu'],
+   ['AIDS','Selda Sayın Kutlu'],
+   ['Pelvik inflamatuvar hastalık','Seçil Deniz'],
+   ['Genital bölge papüler lezyonda ayırıcı tanı','Ahmet Uğur Atılan','Pratik'],
+   ['Chlamydia trachomatis infeksiyonları','Murat Kutlu'],
+   ['CTBH\'da fizik muayene','Selda Sayın Kutlu','Pratik'],
+   ['CTBH\'ın önlenmesi','Murat Kutlu'],
+   ['Genital ülserli hastaya yaklaşım','Ahmet Uğur Atılan'],
+   ['Genital yara: klinik, ayırıcı tanı, tedavi','Ahmet Uğur Atılan','Pratik'],
+   ['AIDS\'de deri bulguları','Ahmet Uğur Atılan']]},
+  {k:'Deri Kitleleri · Multi Sistem 1 Bloğu',kw:['kitle','deri'],bl:'multi sistem 1',bn:'Multi Sistem 1 Bloğu',d:5,rows:[
+   ['Melanom dışı deri kanserleri','Ahmet Uğur Atılan'],
+   ['Dermoskopi','Ahmet Uğur Atılan','Pratik'],
+   ['Prekanseröz hastalıklar','Ahmet Uğur Atılan'],
+   ['Melanom: immuno-kemoterapi','Arzu Yaren'],
+   ['Melanom: cerrahi yaklaşım','R. Hakan Özcan'],
+   ['Nörokutan hastalıklar','Ahmet Metin'],
+   ['Mikozis fungoides','Ahmet Metin'],
+   ['Paraneoplastik hastalıklar','Ahmet Uğur Atılan'],
+   ['Melanom: klinik','Ahmet Uğur Atılan'],
+   ['Melanom: histopatoloji','Erdem Çomut'],
+   ['Deri tümörlerinde histopatoloji','Erdem Çomut']]},
+  {k:'Dejeneratif ve Eklem Hastalıkları · Multi Sistem 2 Bloğu',kw:['dejeneratif','eklem'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+   ['Yumuşak doku hastalıkları','Alev Atıgan'],
+   ['FTR uygulamaları izlem','Necmettin Yıldız','Pratik']]},
+  {k:'Romatizmal Hastalıklar · Multi Sistem 2 Bloğu',kw:['romatizmal'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+   ['Sjögren hastalığı','Firdevs Ulutaş'],
+   ['Behçet hastalığı','Firdevs Ulutaş'],
+   ['Ailevi Akdeniz ateşi','Firdevs Ulutaş']]},
+  {k:'Kas-İskelet Sistemi Tümörleri · Multi Sistem 2 Bloğu',kw:['tümör','kas iskelet'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+   ['Sintigrafik değerlendirme','Tarık Şengöz'],
+   ['Yumuşak doku tümörleri','Emre Atmaca'],
+   ['Kas-iskelet tümörleri patolojisi','Ferda Bir'],
+   ['Kemik tümörleri (habis tümörler)','Emre Atmaca'],
+   ['Kemik tümörlerinde radyolojik değerlendirme','N. Sabir Akkoyunlu'],
+   ['Kemik tümörleri (selim tümörler)','Emre Atmaca'],
+   ['Kemik tümörleri (tümöre benzeyen lezyonlar)','Emre Atmaca'],
+   ['Kas-iskelet sistemi tümörleri','Esat Kıter'],
+   ['Kemik tümörleri','Fahir Demirkan']]},
+  {k:'Kas-İskelet Sistemi Yaralanmaları · Multi Sistem 2 Bloğu',kw:['yaralanma'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+   ['Kırık rehabilitasyonu','Oya Topuz'],
+   ['El yaralanmaları','Fahir Demirkan'],
+   ['Üst ekstremite kırıkları','Fahir Demirkan']]},
+  {k:'Adli Tıp · Multi Sistem 2 Bloğu',kw:['adli'],bl:'multi sistem 2',bn:'Multi Sistem 2 Bloğu',d:5,rows:[
+   ['Yaralar','K. Acar'],
+   ['Çocuk istismarı ve ihmali','H. Kübra Ata Öztürk'],
+   ['Ölüm ve postmortem interval','K. Acar'],
+   ['Adli olguya yaklaşım ve adli raporlar','H. Kübra Ata Öztürk'],
+   ['Uygulama: ateşli silah yaraları','K. Acar','Pratik'],
+   ['Olay yeri incelemesi','K. Acar'],
+   ['Doğal nedenli ansızın ölümler','A. Kurtuluş Dereli'],
+   ['Cinsel saldırılar','H. Kübra Ata Öztürk'],
+   ['Adli tıpta kimliklendirme','A. Kurtuluş Dereli'],
+   ['Asfiksili ölümler','A. Kurtuluş Dereli'],
+   ['Adli tıpta laboratuvar ve paternite','A. Kurtuluş Dereli'],
+   ['Uygulama: adli raporlar','H. Kübra Ata Öztürk','Pratik'],
+   ['Sudan çıkarılan cesetler','A. Kurtuluş Dereli'],
+   ['Adli psikiyatri','H. Kübra Ata Öztürk'],
+   ['Hekimin yasal sorumlulukları, aile içi şiddet','H. Kübra Ata Öztürk'],
+   ['İnsan hakları ve adli tıp','H. Kübra Ata Öztürk'],
+   ['Çocuk ölümleri','A. Kurtuluş Dereli'],
+   ['Trafik kazaları ve adli tıp','A. Kurtuluş Dereli'],
+   ['Bilirkişilik','H. Kübra Ata Öztürk'],
+   ['Madde bağımlılığı','K. Acar'],
+   ['Uygulama: ölü muayenesi','H. Kübra Ata Öztürk','Pratik'],
+   ['Zehirlenmeler','K. Acar'],
+   ['Alkol ve adli tıp','K. Acar']]},
+  {k:'Anksiyete Bozuklukları · Nöropsikiyatri Bloğu',kw:['anksiyete'],bl:'nöropsikiyatri',bn:'Nöropsikiyatri Bloğu',d:5,rows:[
+   ['Anksiyete bozuklukları: klinik ve ayırıcı tanı','Selim Tümkaya'],
+   ['Anksiyete bozuklukları: etiyoloji','Bengü Yücens'],
+   ['Uygulama: anksiyete bozukluklarında görüşme ve ölçekler','Selim Tümkaya','Pratik'],
+   ['Dikkat eksikliği hiperaktivite bozukluğu','Ahmet Büber'],
+   ['Dışa atım bozuklukları (psikiyatrik yönü)','Ahmet Büber'],
+   ['Alkol ve madde kullanım bozuklukları','Tuğçe Toker Uğurlu'],
+   ['Anksiyolitik ilaçlar','Selim Tümkaya'],
+   ['Travma ve sonuçları','Nilgün Oktar Erdoğan']]},
+  {k:'Periferik Sinir ve Kas-Kavşak Hastalıkları · Nöropsikiyatri Bloğu',kw:['periferik sinir','kas'],bl:'nöropsikiyatri',bn:'Nöropsikiyatri Bloğu',d:5,rows:[
+   ['Periferik sinir ve kas sisteminin anatomisi, fizyolojisi','Selma Tekin'],
+   ['Periferik sinir ve kas hastalıklarında tanıya klinik yaklaşım 1','Selma Tekin'],
+   ['Kranyal ve periferik nöropatiler','Selma Tekin'],
+   ['Periferik sinir ve kas hastalıklarında tanıya klinik yaklaşım 2','Selma Tekin'],
+   ['Sinir-kas kavşağı iletim bozukluğu hastalıkları','Selma Tekin'],
+   ['Nöromüsküler hastalıklarda tanı yöntemleri','N. Yalçın'],
+   ['Akut ve kronik polinöropatiler','Selma Tekin'],
+   ['Kas hastalıkları','Eylem Teke'],
+   ['Nöromüsküler hastalıkların ayırıcı tanısı','Eylem Teke'],
+   ['Sinir-kas kavşağı hastalıkları','Eylem Teke']]},
+  {k:'Demiyelinizan ve Dejeneratif Hastalıklar · Nöropsikiyatri Bloğu',kw:['demiyelin','demyelin','dejeneratif'],bl:'nöropsikiyatri',bn:'Nöropsikiyatri Bloğu',d:5,rows:[
+   ['Serebellumu tutan hastalıklar','Nesrin Ergin'],
+   ['MS ve diğer demiyelinizan hastalıklar','Selma Tekin'],
+   ['Dejeneratif hastalıklar 1 (genel kavramlar ve parkinsonizm)','Selma Tekin'],
+   ['Dejeneratif hastalıklar 2 (demans)','Çağdaş Öncel'],
+   ['MS\'li bir hastada nörolojik muayene','Selma Tekin','Pratik'],
+   ['Diskinetik hareket bozuklukları (videolarla)','Selma Tekin'],
+   ['Nörogenetik','Kadri Karaer']]},
+  {k:'Serebrovasküler Hastalıklar · Nöropsikiyatri Bloğu',kw:['serebrovask','svh'],bl:'nöropsikiyatri',bn:'Nöropsikiyatri Bloğu',d:5,rows:[
+   ['SVH rehabilitasyonu','Necmettin Yıldız'],
+   ['İskemik SVH 1','Çağatay Öncel'],
+   ['Bilinç bozukluğu olan hastaya yaklaşım','Çağatay Öncel'],
+   ['Genç yaş SVH','Selma Tekin'],
+   ['İskemik SVH 2','Çağatay Öncel'],
+   ['İntraserebral hematomlar','Çağatay Öncel'],
+   ['SVH\'de tedavi','Çağatay Öncel'],
+   ['SVH radyolojisi (bölümler arası toplantı)','Kadir Han Alver'],
+   ['Trombolitik tedavi','Çağatay Öncel'],
+   ['SAK ve intrakraniyal anevrizmalar','Çağatay Öncel'],
+   ['Subaraknoid kanama ve intraserebral anevrizmalar','Eylem Değirmenci'],
+   ['İskemik inme','Çağatay Öncel'],
+   ['Spontan intraserebral hematomlar','Eylem Değirmenci'],
+   ['İnme komplikasyonları ve koma','Çağatay Öncel']]},
+  {k:'Somatoform ve Psikiyatrik Bozukluklar · Nöropsikiyatri Bloğu',kw:['somatoform'],bl:'nöropsikiyatri',bn:'Nöropsikiyatri Bloğu',d:5,rows:[
+   ['Kişilik bozuklukları ve tedavi','Osman Özdel'],
+   ['Şizofreni','Ayşe Nur İnci Kenar'],
+   ['Kişilik gelişimi','Osman Özdel'],
+   ['Somatoform bozukluklar ve ayırıcı tanı','Gülfizar Varma'],
+   ['Şiddet','Tuğçe Toker Uğurlu'],
+   ['Yeme bozuklukları','Osman Z. Topak'],
+   ['Dissosiyatif bozukluklar','Gülfizar Varma'],
+   ['Cinsel yönelim bozuklukları','Osman Özdel']]}
+];
+ var META=[[4,'Pediatri Bloğu'],[4,'Cerrahi Bloğu'],[4,'Dahiliye Bloğu'],[4,'Kadın Genital Bloğu']];
+ G.forEach(function(g){var b=g.bl;g.d=g.d||4;g.bn=g.bn||(b==='pediatri'?'Pediatri Bloğu':b==='cerrahi'?'Cerrahi Bloğu':b==='dahili'?'Dahiliye Bloğu':'Kadın Genital Bloğu')});
+
+ function z(t){return String(t||'').toLocaleLowerCase('tr').replace(/[^a-z0-9ğüşıöçâî ]/g,' ').replace(/\s+/g,' ').trim()}
+ function toks(n){return z(n).split(' ').filter(function(x){return x&&!/^(dr|prof|doç|doc|uzm|öğr|üyesi|arş|gör)$/.test(x)&&x.length>1})}
+ function profList(){return Object.entries(professors||{}).filter(function(e){return e[1]}).map(function(e){return {id:e[0],p:e[1],nm:profFullName(e[1])||e[1].name||e[1].email||''}}).sort(function(a,b){return a.nm.localeCompare(b.nm,'tr')})}
+ function matchProf(name,list){
+  var t=toks(name),best=null,bs=0;
+  list.forEach(function(x){var pt=toks(x.nm),s=0;t.forEach(function(w){if(pt.indexOf(w)>=0)s++});
+   if(t.length&&s===t.length&&s>bs){bs=s;best=x}});
+  if(best)return best;
+  list.forEach(function(x){var pt=toks(x.nm);if(pt.length&&t.length&&pt[pt.length-1]===t[t.length-1]&&pt[0][0]===t[0][0]&&bs===0){best=x}});
+  if(!best&&t.length===1){var c=list.filter(function(x){var pt=toks(x.nm);return pt.length&&pt[pt.length-1]===t[0]});if(c.length===1)best=c[0]}
+  return best;
+ }
+ function matchTask(g){
+  var best='',bs=0;
+  Object.entries(tasks||{}).forEach(function(e){var t=e[1];if(!t||!new RegExp(String(g.d||4)).test(t.donem||''))return;var n=z(t.name),b=z(t.blokName),s=0;
+   g.kw.forEach(function(k){if(n.indexOf(z(k))>=0)s+=2});if(b.indexOf(g.bl)>=0)s+=1;if(s>bs){bs=s;best=e[0]}});
+  return best;
+ }
+ var DONE={};
+ function sibs(tid){var t=(tasks||{})[tid];if(!t)return [];var n=z(t.name),b=z(t.blokName),d=String(t.donem||'');var r=[];Object.entries(tasks||{}).forEach(function(e){var u=e[1];if(u&&z(u.name)===n&&z(u.blokName)===b&&String(u.donem||'')===d)r.push(e[0])});return r.length?r:[tid]}
+ function grpNames(tid){return sibs(tid).map(function(i){var u=tasks[i];return (u&&(u.ekipAdi||u.ekipId))||'grup yok'}).join(', ')}
+ function render(box){
+  var list=profList(),tl=Object.entries(tasks||{}).filter(function(e){return e[1]&&/[45]/.test(e[1].donem||'')}).sort(function(a,b){return String(a[1].blokName).localeCompare(String(b[1].blokName),'tr')||String(a[1].name).localeCompare(String(b[1].name),'tr')});
+  var popt=function(sel){return '<option value="">— hoca seç —</option>'+list.map(function(x){return '<option value="'+x.id+'"'+(x.id===sel?' selected':'')+'>'+esc(x.nm)+'</option>'}).join('')};
+  var h='<style>#pk109-box input[type=checkbox]{width:auto!important;flex:none;margin:0}#pk109-box input[type=text]{width:auto!important;box-sizing:border-box}#pk109-box select,#pk109-box input[type=text]{padding:3px 8px!important;min-height:0!important;height:auto!important;font-size:.84rem!important;border-radius:8px!important}#pk109-box select{width:auto!important}#pk109-box select[id$=h]{width:170px!important}#pk109-box select[id$=u]{width:92px!important}#pk109-box .pk109-b{padding:3px 9px!important;min-height:0!important}#pk109-box .pk109-row{flex-wrap:nowrap}#pk109-box .pk7-w{flex:0 0 190px!important;width:190px!important;min-width:0}#pk109-box .pk7-w .pk7-in{width:100%!important;box-sizing:border-box;padding:3px 8px!important;font-size:.84rem!important}#pk109-box .pk109-t,#pk109-box .pk109-m{max-width:100%}#pk109-box .pk109-row small,#pk109-box .pk109-row>span{flex:none}@media(max-width:760px){#pk109-box .pk109-row{flex-wrap:wrap}#pk109-box .pk7-w{flex:1 1 150px!important;width:auto!important}#pk109-box .pk109-row input[type=text]{flex:1 1 100%}}#pk109-box .pk109-b{width:auto!important;white-space:nowrap}</style><h3 style="margin:0 0 6px">📋 Program onayı</h3><div style="font-size:.82rem;color:var(--fg3);margin-bottom:8px">Programlardan okunan dersler (gün/saat yok). Ders adını, türünü, hocayı ve TASK\'ı değiştirebilirsiniz; istemediğinizin işaretini kaldırın. Siz onaylayana kadar hiçbir şey sisteme yazılmaz. Sonra "Seçilenleri ekle"ye basın. Sunum = Teorik. Aynı ders bir TASK\'a ikinci kez eklenmez.</div>';
+  var order=G.map(function(g,i){return i}).sort(function(x,y){var A=G[x],B=G[y];return (A.d-B.d)||A.bn.localeCompare(B.bn,'tr')||A.k.localeCompare(B.k,'tr')}),lastD=null,lastB=null;
+  order.forEach(function(gi){var g=G[gi];
+   var ts=matchTask(g),ex=g.rows.map(function(r){if(!ts)return false;var tr=r[2]==='Pratik'?'Pratik':'Teorik';return sibs(ts).every(function(sid){return Object.values(courses||{}).some(function(c){return c&&c.taskId===sid&&z(c.name)===z(r[0])&&(!c.tur||c.tur===tr)})})});if(ex.every(Boolean))return;var tlg=tl.filter(function(e){return new RegExp(String(g.d)).test(e[1].donem||'')});
+   if(g.d!==lastD){h+='<div style="font-weight:900;font-size:1.05rem;margin:14px 0 2px;padding:4px 8px;background:var(--bg3);border-radius:8px">Dönem '+g.d+' <button type="button" class="pk109-b" data-act="d" data-d="'+g.d+'" style="float:right;font:inherit;font-size:.8rem;font-weight:800;padding:3px 10px;border-radius:8px;border:1px solid var(--border);cursor:pointer">✅ Dönem '+g.d+'\'i ekle</button></div>';lastD=g.d;lastB=null}
+   if(g.bn!==lastB){h+='<div style="font-weight:800;margin:10px 0 0 4px;color:var(--fg2)">▸ '+esc(g.bn)+' <button type="button" class="pk109-b" data-act="b" data-d="'+g.d+'" data-bn="'+esc(g.bn)+'" style="margin-left:8px;font:inherit;font-size:.78rem;font-weight:800;padding:2px 8px;border-radius:8px;border:1px solid var(--border);cursor:pointer">✅ Bu bloğu ekle</button></div>';lastB=g.bn}
+   h+='<details style="border:1px solid var(--border);border-radius:10px;padding:8px;margin:8px 0"><summary style="font-weight:800;cursor:pointer;margin-bottom:4px">'+esc(g.k)+' <span style="font-weight:400;color:var(--fg3)">('+ex.filter(function(x){return !x}).length+' ders)</span> <span id="pk109-s'+gi+'" style="color:#16a34a;font-weight:800"></span></summary>'+
+    '<div style="margin-bottom:6px">TASK: <select data-g="'+gi+'" class="pk109-t" style="font:inherit;max-width:100%"><option value="">— TASK seç —</option>'+tlg.map(function(e){return '<option value="'+e[0]+'"'+(e[0]===ts?' selected':'')+'>'+esc((e[1].blokName||'')+' · '+e[1].name+' ('+(e[1].ekipAdi||e[1].ekipId||'grup yok')+')')+'</option>'}).join('')+'</select> <select data-g="'+gi+'" class="pk109-m" style="font:inherit"><option value="all">Tüm gruplara ekle</option><option value="one">Sadece seçili gruba ekle</option></select> <span class="pk109-i" id="pk109-i'+gi+'" style="font-size:.74rem;color:var(--fg3)">'+(ts?esc(sibs(ts).length+' grup: '+grpNames(ts)):'')+'</span></div>'+
+    g.rows.map(function(r,ri){if(ex[ri])return '';var m=matchProf(r[1],list),id='pk109-'+gi+'-'+ri;
+     return '<div class="pk109-row" style="display:flex;gap:6px;align-items:center;padding:3px 0;border-top:1px dashed var(--border)"><input type="checkbox" id="'+id+'c" checked><input id="'+id+'n" type="text" value="'+esc(r[0])+'" style="flex:1 1 0;min-width:120px;font:inherit;padding:3px 6px"><select id="'+id+'u" style="font:inherit;flex:none"><option value="Teorik"'+(r[2]==='Pratik'?'':' selected')+'>Sunum</option><option value="Pratik"'+(r[2]==='Pratik'?' selected':'')+'>Uygulama</option></select><select id="'+id+'h" style="font:inherit;max-width:200px;flex:none" title="'+esc(r[1])+'">'+popt(m&&m.id)+'</select>'+(m?'':'<span style="font-size:.72rem;color:#dc2626">'+esc(r[1])+' bulunamadı</span>')+'<button type="button" class="pk109-b" id="'+id+'x" data-act="r" data-gi="'+gi+'" data-ri="'+ri+'" style="font:inherit;font-weight:800;padding:3px 10px;border-radius:8px;border:1px solid var(--border);background:var(--bg3);cursor:pointer">➕ Ekle</button></div>'}).join('')+'<div style="margin-top:8px"><button type="button" class="pk109-b" data-act="g" data-gi="'+gi+'" style="font:inherit;font-weight:800;padding:4px 10px;border-radius:8px;border:1px solid var(--border);background:var(--bg3);cursor:pointer">✅ Bu task\'ı onayla ve ekle</button></div></details>';
+  });
+  h+='<button class="btn bp" id="pk109-go" type="button">✅ Hepsini ekle (tüm seçililer)</button> <span id="pk109-msg" style="font-size:.82rem"></span>';
+  box.innerHTML=h;
+  $('pk109-go').onclick=function(){go(null,'Tüm programlar')};
+  box.onchange=function(ev){var e=ev.target;if(e&&e.classList&&e.classList.contains('pk109-t')){var gi=e.getAttribute('data-g'),i=$('pk109-i'+gi);if(i)i.textContent=e.value?(sibs(e.value).length+' grup: '+grpNames(e.value)):''}};
+  box.onclick=function(ev){var b=ev.target.closest&&ev.target.closest('.pk109-b');if(!b)return;var a=b.getAttribute('data-act'),gis=[],lbl='';
+   if(a==='r'){var gi1=+b.getAttribute('data-gi'),ri1=+b.getAttribute('data-ri');go([gi1],G[gi1].k,{gi:gi1,ri:ri1});return}
+   if(a==='g'){var gi=+b.getAttribute('data-gi');gis=[gi];lbl=G[gi].k}
+   else if(a==='b'){var d=+b.getAttribute('data-d'),bn=b.getAttribute('data-bn');G.forEach(function(g,i){if(g.d===d&&g.bn===bn)gis.push(i)});lbl='Dönem '+d+' · '+bn}
+   else{var d2=+b.getAttribute('data-d');G.forEach(function(g,i){if(g.d===d2)gis.push(i)});lbl='Dönem '+d2}
+   go(gis,lbl)};
+ }
+ function prune(){
+  var box=$('pk109-box');if(!box)return;
+  box.querySelectorAll('details').forEach(function(d){var n=d.querySelectorAll('input[type=checkbox]').length;if(!n){d.remove();return}var sp=d.querySelector('summary span');if(sp)sp.textContent='('+n+' ders)'});
+  var ch=[].slice.call(box.children);
+  for(var i=0;i<ch.length;i++){var e=ch[i];
+   var isB=e.getAttribute&&e.querySelector&&e.querySelector('[data-act=b]')&&e.tagName==='DIV'&&e.parentNode===box&&!e.matches('details');
+   var isD=e.querySelector&&e.querySelector('[data-act=d]')&&e.tagName==='DIV';
+   if(!isB&&!isD)continue;
+   var has=false;for(var k=i+1;k<ch.length;k++){var f=ch[k];if(f.tagName==='DETAILS'){if(f.parentNode){has=true;break}continue}if(f.querySelector&&(f.querySelector('[data-act=b]')||f.querySelector('[data-act=d]')))break;if(f.id==='pk109-go')break}
+   if(!has)e.remove()}
+ }
+ async function go(gis,lbl,only){
+  var msg=$('pk109-msg'),add=0,dup=0,skip=0,errs=[];
+  var jobs=[],okk=[],failed={};
+  var GL=gis||G.map(function(_,i){return i});
+  GL.forEach(function(gi){var g=G[gi];
+   var sel=document.querySelector('.pk109-t[data-g="'+gi+'"]'),tid=sel&&sel.value;
+   g.rows.forEach(function(r,ri){var id='pk109-'+gi+'-'+ri,cb=$(id+'c');if(only&&(only.gi!==gi||only.ri!==ri))return;if(!cb||cb.disabled||(!only&&!cb.checked))return;
+    if(!tid){skip++;return}
+    var ms=document.querySelector('.pk109-m[data-g="'+gi+'"]'),tids=(!ms||ms.value==='all')?sibs(tid):[tid];
+    tids.forEach(function(tt){jobs.push({gi:gi,ri:ri,tid:tt,name:(($(id+'n')||{}).value||r[0]).trim(),tur:($(id+'u')||{}).value==='Pratik'?'Pratik':'Teorik',pid:($(id+'h')||{}).value||''})})});
+  });
+  if(!jobs.length){msg.textContent='Eklenecek seçili ders yok (TASK seçili mi?).';return}
+  var _run=async function(){
+   msg.textContent='Ekleniyor…';
+   for(var i=0;i<jobs.length;i++){
+    var j=jobs[i],t=(tasks||{})[j.tid];if(!t)continue;
+    var exists=Object.values(courses||{}).some(function(c){return c&&c.taskId===j.tid&&z(c.name)===z(j.name)&&(!c.tur||c.tur===j.tur)&&(!j.pid||!c.sorumlulUid||c.sorumlulUid===j.pid)});
+    if(exists){dup++;okk.push(j);continue}
+    var p=j.pid&&professors[j.pid];
+    var students={};
+    if(t.ekipId&&t.donem){try{var gg=await fbGet('/donem-groups/'+_dk(t.donem)+'/'+t.ekipId);students=(gg&&gg.students)||{}}catch(e){}}
+    var id='c'+Date.now()+'_'+i;
+    var data={name:j.name,code:null,tur:j.tur,dept:(curUser&&curUser.dept)||null,faculty:(typeof curUserFaculty!=='undefined'&&curUserFaculty)||'tip',donem:t.donem||null,blokName:t.blokName||null,taskId:j.tid,modul:t.modul||null,sorumlulUid:j.pid||null,sorumlulName:p?(profFullName(p)||p.name||p.email):'',sorumlulEmail:p?(p.email||null):null,classroom:null,attDur:t.attDur||5,dur:t.dur||90,pinreq:t.pinReq!==false,idreq:!!t.idReq,notify:true,students:students};
+    try{await fbPut('/courses/'+id,data);courses[id]=data;add++;okk.push(j)}catch(e){errs.push(j.name);failed[j.gi+'-'+j.ri]=1}
+   }
+   okk.filter(function(j){return !failed[j.gi+'-'+j.ri]}).forEach(function(j){var c=$('pk109-'+j.gi+'-'+j.ri+'c');if(c&&c.parentNode)c.parentNode.remove()});
+   prune();
+   try{populateCourseSelect()}catch(e){}try{renderCourses()}catch(e){}try{renderTaskPanel()}catch(e){}
+   msg.textContent='Eklendi: '+add+' · zaten vardı: '+dup+(errs.length?' · hata: '+errs.length:'');
+   showToast(errs.length?'⚠️':'✅','Program işlendi','Eklendi '+add+', zaten vardı '+dup,errs.length?'warn':'ok',4500);
+  };
+  if(only)_run();else showConfirm('📋','Dersler eklensin mi?',(lbl?lbl+': ':'')+jobs.length+' kayıt (ders × grup) ilgili TASK\'lara eklenecek.'+(skip?' ('+skip+' ders TASK seçilmediği için atlanacak.)':''),'Evet, ekle',_run);
+ }
+ var SIG='';
+ function inj(){
+  var tabs=document.querySelector('#view-settings .st-tabs');
+  if(tabs&&!$('sttab-progonay')){var b=document.createElement('button');b.className='st-tab';b.id='sttab-progonay';b.style.display='none';b.textContent='📋 Program Onayı';b.onclick=function(){window.switchStTab('progonay')};tabs.appendChild(b)}
+  var anchor=$('stpanel-yedek')||$('stpanel-donem');
+  if(anchor&&!$('stpanel-progonay')){var p=document.createElement('div');p.id='stpanel-progonay';p.style.display='none';anchor.parentNode.insertBefore(p,anchor.nextSibling)}
+ }
+ function mount(){
+  var p=$('stpanel-progonay');if(!p)return;
+  var sig=Object.keys(tasks||{}).length+'/'+Object.keys(professors||{}).length;
+  if($('pk109-box')&&sig===SIG)return;
+  var old=$('pk109-box');if(old)old.remove();
+  var d=document.createElement('div');d.id='pk109-box';d.className='card';p.appendChild(d);render(d);SIG=sig;
+ }
+ inj();
+ var _o=window.switchStTab;
+ window.switchStTab=function(t){
+  inj();var r=_o.apply(this,arguments);
+  var p=$('stpanel-progonay'),b=$('sttab-progonay');
+  if(p)p.style.display=(t==='progonay')?'':'none';if(b)b.classList.toggle('active',t==='progonay');
+  if(t==='progonay'&&typeof isAdmin!=='undefined'&&isAdmin){try{mount()}catch(e){console.warn('pk109',e)}}
+  return r;
+ };
+ setInterval(function(){try{inj();var b=$('sttab-progonay');if(b)b.style.display=(typeof isAdmin!=='undefined'&&isAdmin)?'':'none'}catch(e){}},1500);
+})();
+</script>
+
+
+<script id="pk-pack110">
+/* pack110 — projeksiyon ekranlarında alt şerit (logo + Tasarım ve geliştirme yazısı) */
+(function(){
+ var $=function(i){return document.getElementById(i)};
+ function css(){
+  if($('pk110-css'))return;var src=$('pk-pack69-css');if(!src)return;
+  var t=src.textContent.replace(/#pk69-band/g,'#pk110-band').replace(/@keyframes pk69/g,'@keyframes pk69b').replace(/animation:pk69 /g,'animation:pk69b ');
+  var st=document.createElement('style');st.id='pk110-css';
+  st.textContent=t+'#pk110-band{position:fixed;left:50%;bottom:8px;transform:translateX(-50%);width:min(760px,70vw);height:34px;margin:0;z-index:10001;pointer-events:auto;cursor:pointer;display:none;opacity:.9;box-shadow:0 2px 14px rgba(0,0,0,.35)}#pk110-band{--b-bd:#2c4d75;--b-bg:linear-gradient(180deg,#10223a,#0b1a2e);--b-tx:#bcdcff;--b-tb:#e8f3ff;--b-dot:#4da3e8;--b-chip:#14304f;--b-chipt:#9fd0ff;--b-fade:#0e1f35}#pk110-band.on{display:flex}#pk110-band .gr{font-size:12.5px}#proj-credit{display:none!important}#pk69-card{z-index:10050!important}';
+  document.head.appendChild(st);
+ }
+ function mk(){
+  var b=$('pk110-band');if(b)return b;var src=$('pk69-band');if(!src||!src.dataset.ok)return null;
+  b=src.cloneNode(true);b.id='pk110-band';b.removeAttribute('data-ok');b.className='';
+  b.style.setProperty('--lw','110px');
+  b.addEventListener('click',function(e){e.stopPropagation();if(window.pk69Open)window.pk69Open()});
+  document.body.appendChild(b);return b;
+ }
+ setInterval(function(){
+  try{
+   css();var b=mk();if(!b)return;
+   var on=($('proj-fullscreen')&&$('proj-fullscreen').classList.contains('open'))||($('qr-fullscreen')&&$('qr-fullscreen').classList.contains('open'));
+   b.classList.toggle('on',!!on);
+  }catch(e){}
+ },600);
 })();
 </script>
 
